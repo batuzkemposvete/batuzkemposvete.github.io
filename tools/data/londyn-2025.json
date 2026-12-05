@@ -1,0 +1,1251 @@
+{
+ "title": "Londýn 2025",
+ "dates": "6.–9. 2. 2025",
+ "flights": "Letenky Praha – Luton tam i zpět: 2 745 Kč za oba",
+ "intro": "Londýn je velmi hezký s velmi nevyzpytatelným počasím, velmi se nám líbily všechny místní markety, většinou jsme je dvakrát prošli dokola a ze všech ochutnávek, co jsme dostávali, jsme se najedli, a nebo už jsme si pak jen koupili jedno jídlo a byli jsme plní.\nProšli jsme se po známých i méně známých místech a určitě bychom se sem rádi vrátili.",
+ "notes": "Z letiště Luton jsme jeli vlakem, lístek jsme kupovali dopředu.\nV autobusech i v metru se platí kartou (TFL).\nStaré anglické bankovky se dají vyměnit za nové na poště.\nNa trzích dávají hodně ochutnávek, najíst se dá i z nich.\nUbytovat jsme se mohli až od 15 hodin.",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "Čt 6. 2. 2025",
+   "title": "Přílet a první procházka po Londýně",
+   "stay": "Londýn",
+   "intro": "Dnes jsme ráno vyrazili na letiště a letěli do Londýna, let byl celkem krátký a měli jsme spoustu místa na nohy, takže nám to uteklo.\nZ letiště jsme se dostali velmi jednoduše vlaky, lístek jsme si kupovali dopředu.\nHned po příjezdu jsme se šli projít po Londýně, protože ubytovat jsme se mohli až od 15 hodin.\nMetrem jsme dojeli na ubytování. Bydleli jsme ve sdíleném ubytování, byla tam velká společná kuchyň a koupelna. Překvapilo nás, kolik tam je pokojů a jaké tam bylo ticho. S ubytováním jsme byli velmi spokojení, je blízko metra a v porovnání s ostatním ubytováním bylo velmi levné.",
+   "places": [
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/jarn32iiv3qm-20250206-091703.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/h7xw5hx5onyw-20250206-082947.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Luton Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.8747,
+     "lng": -0.3683,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/055xm609acjs-20250206-112213.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/w1i6zec99n4x-20250206-122202.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "St Pancras International",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5313,
+     "lng": -0.1262,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/x23jex8wgjry-20250206-122706.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/hdh9guz91gwl-20250206-111657.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/m1cbfh6s6o0w-20250206-111725.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Platform 9¾",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Kouzelné vlakové nástupiště na nádraží King's Cross v Londýně, které se objevuje v sérii knih o Harrym Potterovi. Slouží jako výchozí bod pro Hogwarts Express, vlak, který přepravuje studenty do a ze školy čar a kouzel v Bradavicích. Nástupiště je skryto před očima mudlů (nemagických lidí) a je přístupné přímým vstupem do cihlové zdi mezi nástupišti 9 a 10.\nHned vedle je také obchod, kde můžete zakoupit různé předměty z filmu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5322,
+     "lng": -0.124,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/7etp2t2erwkf-20250206-123714.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Pentonville Road",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Došli jsme z nádraží sem na autobusovou zastávku, abychom se dostali do centra. Lístek jsme si koupili v autobuse kartou.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.531,
+     "lng": -0.115,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/me03uf3w6oqn-20250206-130046.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/k86ojey39wd6-20250206-130809.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/9vde82tq716x-20250206-142659.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Chinatown",
+     "cat": "Město",
+     "time": "",
+     "desc": "Všude měli krásné lampiony, dali jsme si bubble tea a šli dál.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5116,
+     "lng": -0.1312,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/lyghasy6eu2y-20250206-135110.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0czuusiuztb0-img-2303.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/du8lqq6h6bq6-img-2307.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "The Horses of Helios",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Bronzová socha 4 koní od Rudyho Wellera, je to polovina zakázky instalované v roce 1992, kdy bylo zrekonstruováno sousední divadlo Criterion.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5098,
+     "lng": -0.134,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/mhcnu56nty1x-20250206-141853.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Národní galerie",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Národní galerie v Londýně je sbírka obrazů starých mistrů. Národní galerie byla založena roku 1824. Najdeme zde více než 2300 obrazů z období mezi lety 1250 a 1900 z národní umělecké sbírky Velké Británie.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5089,
+     "lng": -0.1283,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/6t5ksh5jbxrp-img-2316.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Trafalgarské náměstí",
+     "cat": "Město",
+     "time": "",
+     "desc": "Připomíná bitvu u Trafalgaru z roku 1805, vítězství britského námořnictva v napoleonských válkách. Původně se mělo jmenovat Náměstí krále Viléma IV., autorem názvu s výše zmíněnou bitvou je G. L. Taylor.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.508,
+     "lng": -0.1281,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/u3kjnyhu5kzw-20250206-143828.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/v51x7hmejkra-20250206-143512.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/1rdi0e27pdfa-20250206-143522.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "St. James's Park",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5025,
+     "lng": -0.1348,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/1t3e7dxrzppf-20250206-150020.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/aycm6nl4j7gr-20250206-145139.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/sh41lqfzdw74-20250206-145245.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Buckinghamský palác",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Buckinghamský palác je domovem královské rodiny a hlavy státu krále Karla III. Do paláce se dá v určitou dobu jít, my na prohlídku nešli, ale podívali jsme se na výměnu stráží, která byla v 11.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5014,
+     "lng": -0.1419,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/irx4110siahi-20250206-151115.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/t9te0h3xzg2y-20250206-151211.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/lhohop00ugzb-20250206-151310.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Parliament",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Westminsterský palác označovaný také Houses of Parliament je sídlo Parlamentu Spojeného království – Sněmovny lordů a Dolní sněmovny. Palác se nachází na severním nábřeží řeky Temže v sousedství dalších vládních budov na Whitehallu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.4995,
+     "lng": -0.1248,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/2dox6y0z2czm-20250206-153802.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/7woihr2mt15a-20250206-153830.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/4zzpksglnsba-20250206-153859.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Big Ben",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5007,
+     "lng": -0.1246,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/92dk0ewca8kk-20250206-160024.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/mx8r130cr5oz-20250206-162922.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/8ffkumcjbn5c-20250206-155805.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Londýnské oko",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "London Eye je velké ruské kolo, známé také jako Millennium Wheel. Je vysoké 135 metrů (443 stop) a nabízí 360stupňový panoramatický výhled na Londýn. Každá z jeho 32 high-tech skleněných kabin pojme až 25 osob a jedna kompletní otáčka trvá přibližně 30 minut.\nPřímo před ním je obchůdek, ve kterém se dají zakoupit vstupenky nahoru, společně s dalšími vstupy údajně vytvoří výhodnou nabídku.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5033,
+     "lng": -0.1196,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/jnmreaprhwdc-20250206-155347.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/f8uzolygzwjh-20250206-162502.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/rls1ummctoel-20250206-162525.jpg",
+       "o": "L"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 2",
+   "date": "Pá 7. 2. 2025",
+   "title": "Canary Wharf, Greenwich a Přírodopisné muzeum",
+   "stay": "Londýn",
+   "intro": "Dneska nám pršelo, tak jsme se vydali prohlédnout čtvrť s výškovými budovami, potom jsme si byli rozměnit na poště, podívali jsme se do jídelní ulice, velmi se nám líbilo, že nám každý stále dával něco ochutnat. Odpoledne už se velmi rozpršelo a byla nám zima, tak jsme se šli schovat do muzea přírodních věd, které bylo obrovské, a až do večera jsme se tam zabavili, velká nevýhoda byla, že před deštěm se tam šlo schovat spoustu dalších lidí.",
+   "places": [
+    {
+     "name": "Canary Wharf",
+     "cat": "Město",
+     "time": "",
+     "desc": "Canary Wharf, spadající do městského obvodu Tower Hamlets, je velké finanční centrum v Londýně, ležící na Isle of Dogs, v bývalých londýnských docích. Canary Wharf je novodobý následník londýnské City. Nacházejí se na něm do nedávna tři nejvyšší budovy Velké Británie: 1 Canada Square, HSBC Tower a Citigroup Centre.\nDojeli jsme sem metrem a taky jeden z důvodů navštívit tyto výškové budovy byla \"zahrada\" na střeše jednoho z nich.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5054,
+     "lng": -0.0235,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/c3l401iqkevf-20250207-094753.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/kzj1fmbn5opj-20250207-093618.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/h6qpmbj0e2dk-20250207-092950.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "The Old Royal Naval College",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Old Royal Naval College jsou budovy, které slouží jako architektonický středobod Maritime Greenwich, velmi nás zaujala architektura.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.4828,
+     "lng": -0.0081,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/fx5ay9hf0tkt-20250207-111126.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/eqesa7no00o3-20250207-110949.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/c76gelwc3b08-20250207-110128.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Prime Meridian",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Základní poledník nebo též nultý poledník je poledník, od kterého se počítá zeměpisná délka. Zemský základní poledník prochází Královskou observatoří v Greenwichi v Anglii, podle toho se nazývá též Greenwichský poledník.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.4779,
+     "lng": -0.0015,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/legs4skgb7aa-20250207-120854.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/mchjl5lzyy9a-20250207-120847.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/xbn7wq2fpo4v-20250207-120923.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Royal Observatory Greenwich",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Královská greenwichská observatoř byla zřízena roku 1675 králem Karlem II. V té době byl také zřízen úřad královského astronoma, aby řídil práci observatoře a podporu navigace. Nachází se na kopci v Greenwich Parku v londýnském obvodu Greenwich.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.4769,
+     "lng": -0.0005,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/66adrj6dhyk0-20250207-115517.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/hj4ev1bnyz2t-20250207-120020.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/3zmlbtdtov0e-20250207-120202.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "National Maritime Museum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Greenwich je od počátku 19. století domovem námořní umělecké galerie, Národní námořní muzeum bylo otevřeno králem Jiřím VI. dne 27. dubna 1937, přičemž název muzea navrhl Rudyard Kipling.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.481,
+     "lng": -0.0054,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/aewd1nj5y232-20250207-123554.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0aklekaw48cj-20250207-123224.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/udtkuecm1izv-20250207-123320.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Greenwich Tavern",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Viděli jsme tuto hezky vyzdobenou restauraci a dostali jsme hlad, ale potřebovali jsme dojet na nějakou poštu a vyměnit staré anglické peníze za nové, tak jsme nakonec jeli k poště a po cestě si dali fish & chips, ke kterému jsme dostali toto pití (nebylo moc dobré).",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.4815,
+     "lng": -0.009,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/4jjdza2m40an-20250207-124722.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/3dpajmx3kkgx-20250207-130300.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "St John's Church, Notting Hill",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.513,
+     "lng": -0.2046,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/h4lripyut2ul-20250207-141427.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/j4t1e43zk5ky-20250207-141522.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/3n4orves7mgs-20250207-141117.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Portobello Road Market",
+     "cat": "Trh",
+     "time": "",
+     "desc": "Velmi se nám líbily všechny tyto markety.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5155,
+     "lng": -0.205,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/12tdy6rocqi9-20250207-145931.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/dzxtys4zjpty-20250207-142611.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Přírodopisné muzeum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Taky jsme před výletem shlédli Noc v muzeu, abychom se mohli podívat do přírodopisného muzea. Muzeum obsahuje asi 80 miliónů předmětů, které jsou rozděleny do pěti hlavních kolekcí – botanika, entomologie, mineralogie, paleontologie a zoologie.\nPro naše sklamání jsme zjistili, že se Noc v muzeu nenatáčela jen tady, jen opravdu malé části filmu :(\nMuzeum bylo opravdu velké a strávili jsme tady velkou část deštivého dne.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.4967,
+     "lng": -0.1764,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/wy550alnqhzn-20250207-162454.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0138mft63uex-20250207-174922.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/8r40dfxl68ra-20250207-174532.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 3",
+   "date": "So 8. 2. 2025",
+   "title": "Tower Bridge a londýnské trhy",
+   "stay": "Londýn",
+   "intro": "Dneska jsme se jeli podívat ještě na poslední hlavní londýnskou atrakci Tower Bridge a potom jsme zbytek dne strávili na různých trzích, došli jsme si koupit knihu a neplánovanou cestou jsme došli až na bydlení.",
+   "places": [
+    {
+     "name": "Leadenhall Market",
+     "cat": "Trh",
+     "time": "",
+     "desc": "Tržnice v Londýně v Anglii, jedna z nejstarších v Londýně, doufali jsme, že se tady nasnídáme, ale většina stánků byla ještě zavřená, a tak jsme se jen prošli a jeli dál.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5128,
+     "lng": -0.0835,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/7lvaw2jwovhi-20250208-103318-001.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/iye4riv0nu17-20250208-103322.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/kfwbvox9jctt-20250208-103850.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Sky Garden",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Chtěli jsme i na nějaký výhled z místních mrakodrapů, nakonec jsme vybrali tento, ale zrovna byla celý den mlha, tak nic moc.\nNahoře je taková malá botanická zahrada s rostlinami, posezením a se vstupenkou dostanete poukázku na nápoj zdarma nahoře v baru.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5113,
+     "lng": -0.0836,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/zf9zi87oipwz-20250208-090554.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/ol6ywu94fft8-20250208-091017.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/ivhi90p25iel-20250208-142845.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "All Hallows by the Tower",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5098,
+     "lng": -0.0795,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/p100oszhmclh-20250208-094130.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/q1pg74d3jmoa-20250208-094112.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/fok9a26r52g3-20250208-094804.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Tower",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Palác a pevnost královské rodiny, poslední král, který ho používal jako palác, byl král Jakub I. Bílá tvrz, čtvercová budova s věžičkou na každém rohu, která dala této pevnosti jméno, je součástí komplexu budov u řeky Temže v Londýně.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5081,
+     "lng": -0.0759,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/5mdh1l9e80kx-20250208-091736.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/s8u85afua4ny-20250208-092929.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/onjbksg5cbg4-20250208-093641.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Tower Bridge",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Tower Bridge je nejznámější londýnský most. Unikátní je svým systémem zvedání, při průjezdu lodí se mostovky zvednou. Uvnitř je expozice o fungování mostu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5055,
+     "lng": -0.0754,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0wm5umdkq8x6-20250208-091708.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/d5v35gulk6wx-20250208-090747.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/ime4s9iyk8si-20250208-091611.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Southwark Cathedral",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Katedrála v Southwarku.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5062,
+     "lng": -0.09,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/11gxiz6wdhy0-20250208-143039.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Borough Market",
+     "cat": "Trh",
+     "time": "",
+     "desc": "Podle nás takový hlavní londýnský market, bylo tady spoustu lidí, že jsme ho ani nechtěli procházet víckrát. Každopádně jsme tam viděli obrovskou frontu a zajímalo nás, na co je, a byla na tenhle malý plněný koblížek, který byl extrémně dobrý. Mají i další pobočky v Londýně.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5055,
+     "lng": -0.091,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/tzttc8u5h3kq-20250208-141449.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/c1shnskj0adl-20250208-140632.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/kyshnj18f41c-20250208-140630.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Tate Modern",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum moderního umění, ohřáli jsme se tu a zase šli.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5076,
+     "lng": -0.0994,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/inc73uj3l3mz-20250208-121540.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/ibxq24ocbqec-20250208-122304.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/pd0aaiirfst3-20250208-121505.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Katedrála svatého Pavla",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Katedrála anglikánské církve, sídlo londýnského biskupa, současná stavba pochází ze 17. století a je všeobecně považována za pátou katedrálu svatého Pavla.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5138,
+     "lng": -0.0984,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/4n934prpnbyi-20250208-113955.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/5lurp5gic5tb-20250208-113106.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/m3mbp7awrwtt-20250208-112513.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Banksy \"I love London, Robbo.\"",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.523,
+     "lng": -0.079,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/4v2eqbws0az7-20250208-145822.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/7ihi87flt2uw-20250208-150323.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/hlappnl1rbjw-20250208-150408.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Brick Lane Market",
+     "cat": "Trh",
+     "time": "",
+     "desc": "Tady bylo lidí tak akorát a jídlo výborné, narazili jsme na tento market náhodou po cestě domů.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5216,
+     "lng": -0.0717,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/7gazcftwwu7q-img-2663.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/ctx32klajy8p-img-2662.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Beigel Bake Brick Lane Bakery",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Chtěli jsme také ochutnat nějaký bagel, tak jsme si našli, že tento má být výborný. Hned vedle byl i nějaký další a na oba se stála velká fronta zevnitř až ven.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5246,
+     "lng": -0.0718,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/g1w8fgbh0x39-20250208-153053.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/udx2ueeo1xei-20250208-153310.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/tkfgxzt7fdsr-20250208-152906.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 4",
+   "date": "Ne 9. 2. 2025",
+   "title": "Regent's Park, Camden a cesta domů",
+   "stay": "",
+   "intro": "Dnes jsme si ráno sbalili batůžek a šli jsme na posledních pár věcí a potom na letiště a letěli jsme domů.",
+   "places": [
+    {
+     "name": "Regent's Park",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Regent's Park je jedním z Královských parků v Londýně. Tvoří severní část centrálního Londýna, zasahuje do městských částí Westminster a Camden.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5313,
+     "lng": -0.157,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/t4pae3rw9jqu-20250209-105732.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/rj68i3wla43e-20250209-093109.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/j5csfneobojn-20250209-105212.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "The Sherlock Holmes Museum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5238,
+     "lng": -0.1585,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/7k531mxq3nu9-20250209-103842.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/vu1gugwjgu0q-20250209-103855.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Camden Market",
+     "cat": "Trh",
+     "time": "",
+     "desc": "Tady jsme strávili hodně času, prošli jsme si market 2× dokola, dali si ochutnávky a potom si koupili tohle výborné jídlo.\nNa každém marketu jsme viděli jahody s čokoládou, tak jsme je tady konečně ochutnali.\nPotom už jsme chtěli jít dál a procházeli jsme takovou hezkou uličkou a viděli schody, šli po nich nahoru a nahoře byly další pobočky stejných stánků jako dole, tak jsme dali druhé a třetí kolo ochutnávek (domy byly dva).",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5413,
+     "lng": -0.1466,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/jl2hcojam40w-img-2691.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/uh14ewxgdkmp-img-2685.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/bfaxdpyb3114-20250209-120809.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "St Pancras International",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Vrátili jsme se na toto velmi hezké vlakové nádraží a jeli zpátky na letiště.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.5313,
+     "lng": -0.1262,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/3qfmwg6wlv81-20250209-135957.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/3pw96s2onqoh-20250209-142846.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Luton Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 51.8747,
+     "lng": -0.3683
+    },
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26
+    }
+   ],
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "GBP": 31.35,
+   "CZK": 1
+  },
+  "actual": [
+   {
+    "cat": "Letenky",
+    "name": "Letenky Londýn",
+    "amount": "2745",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Pojištění a doklady",
+    "name": "Pojištění",
+    "amount": "287",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak letiště (tam i zpět)",
+    "amount": "1300",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Ubytování",
+    "name": "Ubytování Londýn (3 noci)",
+    "amount": "5202.44",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Voda na letišti",
+    "amount": "46",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Káva na letišti",
+    "amount": "119",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Pití Luton",
+    "amount": "4.45",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Doprava",
+    "name": "TFL (2×)",
+    "amount": "10.3",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Bubble tea",
+    "amount": "5.15",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Butterbeer biscuits",
+    "amount": "6.2",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Doprava",
+    "name": "TFL (2×)",
+    "amount": "17",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Tesco Canary Wharf",
+    "amount": "1.86",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Káva v muzeu",
+    "amount": "3.9",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "ASDA nákup",
+    "amount": "3.1",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Tesco",
+    "amount": "3.05",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Doprava",
+    "name": "TFL (2×)",
+    "amount": "8.9",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Atrakce a vstupy",
+    "name": "Location 6 – výhled",
+    "amount": "13",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Shuk London",
+    "amount": "10.75",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Crème brûlée",
+    "amount": "4.5",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Turnips",
+    "amount": "4",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Food in the Mi…",
+    "amount": "11.5",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Dotlines Food",
+    "amount": "16",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Dva obloučky",
+    "amount": "4.28",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Asda nákup",
+    "amount": "16.3",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Atrakce a vstupy",
+    "name": "Sherlock Holmes",
+    "amount": "1.2",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Magic Berry",
+    "amount": "9",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Smash burger",
+    "amount": "24",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Chai latte",
+    "amount": "3.5",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Káva na nádraží (Pret A Manger)",
+    "amount": "3.9",
+    "cur": "GBP"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Gin",
+    "amount": "22.59",
+    "cur": "GBP"
+   }
+  ],
+  "days": 4,
+  "nights": 3
+ },
+ "packing": {
+  "groups": [
+   {
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "text": "Pas (do Velké Británie je potřeba pas)"
+     },
+     {
+      "text": "Elektronické povolení ETA – ověřit"
+     },
+     {
+      "text": "Letenky"
+     },
+     {
+      "text": "Lístek na vlak z letiště"
+     },
+     {
+      "text": "Cestovní pojištění"
+     },
+     {
+      "text": "Platební karta na MHD"
+     }
+    ]
+   },
+   {
+    "name": "Na sebe",
+    "items": [
+     {
+      "text": "Nepromokavá bunda"
+     },
+     {
+      "text": "Deštník"
+     },
+     {
+      "text": "Pohodlné boty na celodenní chození"
+     },
+     {
+      "text": "Teplá vrstva"
+     }
+    ]
+   },
+   {
+    "name": "Do batohu",
+    "items": [
+     {
+      "text": "Batoh v rozměrech příručního zavazadla"
+     },
+     {
+      "text": "Adaptér na britské zásuvky (typ G)"
+     },
+     {
+      "text": "Powerbanka"
+     },
+     {
+      "text": "Láhev na vodu"
+     }
+    ]
+   },
+   {
+    "name": "Lékárnička",
+    "items": [
+     {
+      "text": "Náplasti"
+     },
+     {
+      "text": "Paralen a Ibalgin"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0wm5umdkq8x6-20250208-091708.jpg",
+ "budgetNote": "Libry, které jsme si vyměnili na poště, nepočítám zvlášť, výdaje placené hotově už v útratě jsou."
+}
