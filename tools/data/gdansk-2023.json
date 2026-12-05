@@ -1,0 +1,1161 @@
+{
+ "title": "Víkendový Gdaňsk 2023",
+ "dates": "18.–20. 11. 2023",
+ "flights": "Letenky z Prahy: 1 440 Kč na osobu tam i zpět",
+ "intro": "Chtěli jsme se podívat na barevné domečky v Gdaňsku a tak jsme tam vyrazili. Letenky jsme koupili tak, abychom měli půlden na Gdyni, půlden na Sopoty a jeden celý den na Gdaňsk. Nebyli jsme v žádném muzeu ani hradu/zámku, jen jsme si procházeli město a navštívili nějaké kostely. Za celý výlet jsme nepotřebovali mluvit anglicky, v pohodě jsme se dorozumněli i česky.\nCelkově je Gdaňsk moc pěkné místo na víkendový výlet. V trojměstí je toho spoustu k vidění, nenavštívili jsme ani žádné muzeum a stejně jsme nestihli projít úplně vše. Počasí nám vyšlo ideálně, výlet jsme si velmi užili.",
+ "notes": "Vlaky: mají internetové stránky POLREGIO – bilety.polregio.pl.\nLístky se kupují buď u okének jako u nás (jen na hlavnějších stanicích), nebo v automatech, které jsou na každé zastávce. Automat může být dost matoucí, proto bych se radši zeptala paní u okénka (k jízdence jsme navíc dostali lísteček i s časy vlaků, místem, kde máme přestoupit, a z jakého nástupiště máme jet).\nMapky: mapky jsou naše okruhy na Google mapách, podle kterých jsme šli/navigovali jsme se, jsou tam i nějaká další místa, která nejsou v tomhle itineráři.\nUbytování: Naše ubytování bylo přes známé, ale celkově ať už Airbnb nebo Booking jsou v Polsku velmi hezké a cenově dostupné. Radši bych možná bydlela v Gdaňsku a Sopoty a Gdyni navštívila jako jednodenní výlet. Myslím si, že Sopoty budou v létě ideální na koupání.",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "So 18. 11. 2023",
+   "title": "Přílet a Gdyně",
+   "stay": "Gdyně",
+   "intro": "Po snídani jsme vyrazili na letiště a letěli do Gdaňsku. Letěli jsme hodinku, na letišti jsme si koupili lístky na vlak a vyrazili směr Gdyně. Lístky na vlak se kupují v samoobslužném automatu u schodů k nástupišti nebo přímo na nástupišti.\nZastávky: Gdańsk Port Lotniczy – Gdynia Central Station.\nProšli jsme si Gdyni a jen zvenku jsme se podívali na muzea, protože jsme přijeli pozdě a už byly zavřené.",
+   "places": [
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/iksupkiqmisu-20231118-113345.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Gdansk Lech Walesa Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "Vlak – student: 4,00 zł/os.",
+     "tip": "",
+     "web": "",
+     "lat": 54.3776,
+     "lng": 18.4662,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/kgi249w2b7bm-1700336997287.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Gdynia",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.5203,
+     "lng": 18.53,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-24/620472/69yp3iif0159-c-437a-a5ab-1ddfb7f2ba3d-1700812440420.jpeg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Monument to Antoni Abraham",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.5218,
+     "lng": 18.5397,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/19gjb40mpkfc-20231118-150620.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Gdyńska Zapiekanka",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Gdaňská zapékanka, taková zapečená bagetka. Byl to první stánek, který jsme potkali, všechno měli napsané jen polsky, ale paní byla moc milá a vysvětlila nám, co si objednáváme, a bylo to výborné.",
+     "fee": "Zapiekanka 25 cm: 15,00 zł",
+     "tip": "",
+     "web": "",
+     "lat": 54.5193,
+     "lng": 18.544,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/t363id02kluo-1700336998612.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/620472/mjmw3v8gxvl1-d678938b-55ff-422d-b1e0-5ac1c926e117-41534-0000093ded1e138f.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/620472/y2vk28oon69d-3f26240b-9189-46fd-a464-dfe02ac1194f-41534-0000093de974061f.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Kościuszki Square",
+     "cat": "Město",
+     "time": "",
+     "desc": "Takové hlavní náměstíčko s fontánami, obchody atd. Došli jsme po něm až k vodě a všem muzeím.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.518,
+     "lng": 18.548,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/z0oli3bizeyn-20231118-160043.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/weu5ufz77k3n-20231118-153729.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/bvwx0a4c456w-20231118-153057.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Ship Museum ORP \"Błyskawica\"",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum o válce a o lodi, bylo zavřené kvůli rekonstrukci. Normálně se lístky dají spojit s NAVAL muzeem, info na stránkách.",
+     "fee": "",
+     "tip": "",
+     "web": "https://muzeummw.pl/en/price-list-and-openinghours/#godziny-otwarcia",
+     "lat": 54.5172,
+     "lng": 18.5535,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/jz6owxzy4a7i-20231118-153936.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/62kaet2fgo5h-20231118-155825.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Statek-muzeum \"Dar Pomorza\"",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Taky muzeum, nachází se v historické lodi. Loď byla původně postavena firmou Blohm & Voss a později byla darována Polsku jako odškodné první světové války. Loď ve 40. letech 20. století cestovala po celém světě a později se objevila na různých výstavách a soutěžích v plachtění.",
+     "fee": "",
+     "tip": "Otevírací doba: úterý, čtvrtek 11:00–15:00, středa 12:00–15:00, pátek, sobota, neděle 10:00–16:00",
+     "web": "https://nmm.pl/en/ticket-prices/",
+     "lat": 54.519,
+     "lng": 18.5505,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/3em4fkszqws0-20231118-154249.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/ljbv2fd3myc8-20231118-154035.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/bhn84307bnfn-20231118-154047.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Gdynia Film Centre",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.5155,
+     "lng": 18.543,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/7h11kv0ln6x4-20231118-163434.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Kamienna Góra",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Takový malý kopeček s názvem Kamenná hora, s vyhlídkou na Baltské moře a Gdyni. Na horu vede lanovka, která jezdí každé 2–3 minuty, a nebo můžete jít po schodech, není to náročné (dosahuje výšky pouze 96 m). Lanovka se neplatí, začíná asi šest set metrů od Jižního mola, horní stanice lanovky je u Kříže a je v provozu celý rok. Cestu nahoru jsme vyšli pěšky a dolů jeli lanovkou.",
+     "fee": "Lanovka zdarma",
+     "tip": "Lanovka: pondělí – pátek 10–20 hodin, sobota – neděle 10–22 hodin",
+     "web": "",
+     "lat": 54.5135,
+     "lng": 18.545,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/05pzhudcr7f2-20231118-162408.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/mlxp0l8yzuar-20231118-162923.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-18/620472/nswgjkb6tce4-20231118-162354.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Večeře z obchoďáku",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "A potom už jsme šli na ubytování, cestou jsme se ještě stavili v obchoďáku pro nějaké těstoviny k večeři. Našli jsme tyhle roztomilé a ty jsme museli mít, když k sobě měly i ladící kečup. Navečeřeli jsme se z nich 2 dny a akorát nám vyšly.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.5196,
+     "lng": 18.5357,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/620472/5p7effmue5yp-ae902fcf-a048-4135-ae3d-c07c695b3886-41534-0000092d23a9f5f3.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": [
+    "https://maps.app.goo.gl/2MHNQm8Pk1tV8bUu8"
+   ]
+  },
+  {
+   "label": "Den 2",
+   "date": "Ne 19. 11. 2023",
+   "title": "Barevné domečky v Gdaňsku",
+   "stay": "Gdyně",
+   "intro": "Dneska jsme vyrazili do centra Gdaňsku, konečně na ty barevné domečky. Ulice vypadaly přesně jako na fotkách, všechny domečky se nám velmi líbily, akorát byla trošku zima, takže jsme si museli dát horkou čokoládu po cestě.\nJeli jsme zase vlakem Gdynia Hill of St. Maxmilian – Gdańsk Główny.",
+   "places": [
+    {
+     "name": "Gdynia Hill of St. Maximilian",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "Vlak – student: 4,00 zł/os.",
+     "tip": "",
+     "web": "",
+     "lat": 54.5087,
+     "lng": 18.5292,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/6h719v6mivdi-20231119-093127.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Gdańsk Główny",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3557,
+     "lng": 18.644,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/4raf1k1shd41-20231119-102018.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/5s700faznln9-20231119-095945.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/643h11ji69c7-20231119-103331.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Amber Museum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum jantaru, všude na ulicích byly malé obchůdky z věcí z jantaru.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3497,
+     "lng": 18.648,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/1gp29w9ydhze-20231119-103038.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/uij79lzjzh0d-20231119-103326.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "St. Catherine's Church",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "V kostele zrovna probíhala mše, jelikož je neděle, ale dalo se aspoň nakouknout od vchodu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.353,
+     "lng": 18.651,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/h2nimp2pw102-20231119-103340.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Basilica of St. Bridget",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3541,
+     "lng": 18.6519,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/5tbc5s35ngpo-20231119-103443.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/c0we8nmtj3uf-20231119-102916.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Defenders of the Polish Post Office",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum a pomník k uctění památky obránců polské pošty.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3552,
+     "lng": 18.6576,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/oknxbc9h73o6-20231119-104435.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/hv3ikq3e26ge-20231119-104601.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/8iunfpawkl3b-20231119-104534.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Museum of the Second World War",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum druhé světové války.",
+     "fee": "",
+     "tip": "Otevírací doba září–červen: úterý 10:00–16:00, středa–neděle 10:00–18:00. Červenec–srpen: úterý 10:00–16:00, středa–neděle 10:00–8:00.",
+     "web": "https://muzeum1939.pl/en/buying-tickets.html",
+     "lat": 54.356,
+     "lng": 18.6602,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/olfci7meiy5l-20231119-105203.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/asvcwmvgpyil-20231119-105114.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Footbridge to Ołowianka – bascule bridge",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Zvedací most přes řeku. Půl hodiny je zvednutý, aby mohly projíždět lodě, pak se sklopí a půl hodiny po něm mohou chodit lidé.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.353,
+     "lng": 18.6612,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/xaj25678ahk5-20231119-110648.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/5zwyu0afqtqb-20231119-110356.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/wwd0i25m1499-20231119-112623.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "AmberSky",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3516,
+     "lng": 18.6628,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/v9sdmdt0fnh4-20231119-110638.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/cc33yx4f5jrp-20231119-105855.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/kv5jtstmqcwq-img-5141-1700434124782.jpeg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Marina Gdańsk",
+     "cat": "Město",
+     "time": "",
+     "desc": "Velmi pěkný přístav, nedošli jsme až do toho hlavního gdaňského přístavu, ale to vůbec nevadilo, tady poblíž centra to stačilo.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3484,
+     "lng": 18.6598,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/bl3mtlmy325v-20231119-111724.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/vqyqol7rqt91-20231119-110710.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/tc0klafq144l-20231119-111648.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Stągwie Mleczne",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3463,
+     "lng": 18.6592,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/6ccj31l1zqxb-20231119-140320.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/9su0sdqh9w75-20231119-141131.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/9hysj92d5y0j-20231119-140147.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Kładka obrotowa św. Ducha",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Kvůli rekonstrukci byl zavřený, takže jsme se po něm nemohli projít. Je to otočný most, také mění polohu každou půlhodinu. Tento se nezvedá nahoru, ale otáčí se na místě.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3511,
+     "lng": 18.66,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/k253pdiplrbo-20231119-111713.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/eju53ad38hyo-20231119-111547.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Green Bridge",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Moc jsme nepochopili, proč se mu říká zelený, ale podívali jsme se.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3489,
+     "lng": 18.6572,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/w55sks83crc1-20231119-115616.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/3ev3s2p8xy5i-20231119-115049.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Fontána Neptuna",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3486,
+     "lng": 18.6533,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/zcu52a3lisjz-20231119-134445.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/5xnvhcvyfghr-20231119-134309.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Długa",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3489,
+     "lng": 18.651,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/23vpyny47x2u-20231119-120653.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/gx58759levxq-20231119-115443.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/5kpk6nnm751n-20231119-120534.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Court of St. George's Brotherhood",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Příprava na vánoční trhy.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3494,
+     "lng": 18.6483,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/sxul0svtxdlx-20231119-132145.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/i8mbmh820ic1-20231119-132322.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/ri8xs5irq24g-20231119-132232.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "St. Mary's Church, Gdańsk",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Velmi rozlehlá bazilika, dá se vyjít 409 schodů na vyhlídku na město.",
+     "fee": "Věž: 8 PLN student/dítě, 16 PLN dospělý",
+     "tip": "",
+     "web": "",
+     "lat": 54.3497,
+     "lng": 18.6533,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/4vgqb43y5c69-20231119-144917.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/qfa6h3xwyyb2-20231119-144818.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/c9niudorhtbw-20231119-145025.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Royal Chapel",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Náhodou jsme zabloudili do této ulice s velmi pěknou architekturou a na konci byla kaple, nebylo tu tolik lidí jako na hlavní ulici.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3502,
+     "lng": 18.6543,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/qvad2yx2i5e8-20231119-151317.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/0h7ecl4zmqa7-20231119-150749.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Four Quarters Fountain",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3502,
+     "lng": 18.6467,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/yzw5w5260hiu-20231119-142059.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Gdańsk Główny",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3557,
+     "lng": 18.644,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/1rhbozquy4fo-20231119-153431.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Gdynia",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.5203,
+     "lng": 18.53
+    }
+   ],
+   "mapLinks": [
+    "https://maps.app.goo.gl/FdRhYf9HX1cjgSZT9",
+    "https://maps.app.goo.gl/9mcB9Kqxr1qK2jdT7"
+   ]
+  },
+  {
+   "label": "Den 3",
+   "date": "Po 20. 11. 2023",
+   "title": "Sopoty a cesta domů",
+   "stay": "",
+   "intro": "Dneska jsme prošli Sopoty a odtud vyrazili na letiště a letěli domů.\nSopoty, naše poslední zastávka, jsou oblíbeným přímořským letoviskem a významným lázeňským centrem. Nejznámější turistickou atrakcí je sopotské molo, které je nejdelším dřevěným molem v Evropě. Věřím, že se tu v létě dá koupat, já zkusila sáhnout do vody a byla velmi studená.",
+   "places": [
+    {
+     "name": "SKM Gdynia Redłowo",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.4986,
+     "lng": 18.5417,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/7k7r68b4xemf-20231120-093635.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Sopot Wyścigi SKM",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.458,
+     "lng": 18.5685
+    },
+    {
+     "name": "Przystań Rybacka w Sopocie",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Jeli jsme zastávku dál a po pláži jsme došli zpět do centra. Překvapilo nás, kolik mušlí jsme na pláži našli, jsou opravdu dlouhé a čisté.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.45,
+     "lng": 18.5745,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/l9xefaitdax6-20231120-101717.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/s7gev00f7g0u-20231120-104233.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/9ml0x96wp90a-20231120-104856.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Skwer Kuracyjny",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.4446,
+     "lng": 18.57,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/p4z0nd5mw4ow-20231120-112047.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/mbgcvwvbk472-20231120-113832.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/tbmnaul7d1mg-20231120-113508.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Dom Zdrojowy w Sopocie",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Multifunkční servisní budova, uvedena do provozu 1. července 2009. Zahrnuje lázně, konferenční centrum, restaurace a bary, nákupní pasáž a podzemní parkoviště.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.444,
+     "lng": 18.5704,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/7lxkgilqlge8-20231120-113615.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Sopotský maják",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Sopotský maják, který opravdu nevypadá jako maják. Původně součást institutu postaveného na začátku dvacátého století. Původně byl věží a až v roce 1975 byl přestavěn na maják (nesplňuje předpisy, formálně majákem není). Věž je vysoká třicet metrů a světlo je umístěno ve výšce dvaceti pěti metrů.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.4434,
+     "lng": 18.5706,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/p5txoxwo4waw-20231120-112137.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Molo v Sopotech",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Dřevěné molo dlouhé 512 metrů, což z něj činí nejdelší dřevěné molo v Evropě.",
+     "fee": "Vstupné se platí duben – říjen + víkendy v říjnu, zbytek roku zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 54.446,
+     "lng": 18.576,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/87n33axtvh4c-20231120-105931.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/0ioar1y1bjos-20231120-110550.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/ftdpiz8rt6gy-20231120-111214.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Křivý domek",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Křivý dům se nachází ve spodní části promenády. Je novodobou atrakcí Sopot, dostavěn v roce 2004, v přízemí je Costa. Dal by se přirovnat k našemu pražskému Tančícímu domu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.4434,
+     "lng": 18.5652,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/k6scy8pnbdo7-20231120-121720.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/lir4x22w6kww-20231120-122010.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Kostel sv. Jiří",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Novogotický kostel postaven v letech 1899 až 1901 původně jako protestantský kostel. Od roku 1945 je kostel katolický a je zasvěcen sv. Jiří. Finanční prostředky na vybudování kostela byly poskytnuty pruskými panovníky, kteří nařídili, aby věž kostela byla tak vysoká, aby byla viditelná z lodí v Gdaňském zálivu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.444,
+     "lng": 18.5668,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/kyfmy30qtbin-20231120-122654.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/54h7olq8no8n-20231120-122849.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Sopot",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "A vlakem jsme dojeli na letiště (s přestupem).",
+     "fee": "Vlak – student: 2,50 zł/os.",
+     "tip": "",
+     "web": "",
+     "lat": 54.4415,
+     "lng": 18.5605
+    },
+    {
+     "name": "Gdansk Lech Walesa Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Letadlo mělo asi 30 minut zpoždění, Ryanair kontroloval velikost batohů, ale letěli jsme zas jen hodinku.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 54.3776,
+     "lng": 18.4662,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-20/620472/ayvemigkydy8-20231120-171730.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26
+    }
+   ],
+   "mapLinks": [
+    "https://maps.app.goo.gl/6Epk9ZpukbqKCuLo6",
+    "https://maps.app.goo.gl/aqPphv9CX4kNi3RL8"
+   ]
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "CZK": 1,
+   "PLN": 5.5
+  },
+  "actual": [
+   {
+    "cat": "Letenky",
+    "name": "Letenky Praha – Gdaňsk (2×)",
+    "amount": "1570",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Letenky",
+    "name": "Letenky Gdaňsk – Praha (2×)",
+    "amount": "1308",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Pojištění a doklady",
+    "name": "Pojištění",
+    "amount": "216",
+    "cur": "CZK"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak letiště – Gdyně",
+    "amount": "8",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Zapiekanka",
+    "amount": "15",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "MC",
+    "amount": "17.8",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Nákup (těstoviny k večeři)",
+    "amount": "52",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak Gdyně – Sopot",
+    "amount": "6",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak Sopot – Gdyně",
+    "amount": "6",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak Gdyně – Gdaňsk",
+    "amount": "7.8",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak Gdaňsk – Gdyně",
+    "amount": "7.8",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Costa",
+    "amount": "79.6",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "MC",
+    "amount": "85.3",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Bonbónky",
+    "amount": "24.1",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Ostatní",
+    "name": "Suvenýry",
+    "amount": "28",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Atrakce a vstupy",
+    "name": "Kostel",
+    "amount": "5",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Atrakce a vstupy",
+    "name": "Vstup na věž",
+    "amount": "16",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Nákup",
+    "amount": "18.6",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak Gdyně – Sopot",
+    "amount": "5.3",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Doprava",
+    "name": "Vlak Sopot – letiště",
+    "amount": "5.4",
+    "cur": "PLN"
+   },
+   {
+    "cat": "Jídlo a pití",
+    "name": "Costa",
+    "amount": "69.6",
+    "cur": "PLN"
+   }
+  ],
+  "days": 3,
+  "nights": 2
+ },
+ "budgetNote": "Ubytování nemáme v útratě, bydleli jsme přes známé.",
+ "packing": {
+  "groups": [
+   {
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "text": "Letenky"
+     },
+     {
+      "text": "Cestovní pojištění"
+     },
+     {
+      "text": "Ubytování"
+     },
+     {
+      "text": "Hotovost v zł a karta"
+     },
+     {
+      "text": "Offline mapy v telefonu"
+     }
+    ]
+   },
+   {
+    "name": "Na sebe / do letadla",
+    "items": [
+     {
+      "text": "Teplá bunda"
+     },
+     {
+      "text": "Čepice a šála"
+     },
+     {
+      "text": "Pohodlné boty na celodenní chození"
+     }
+    ]
+   },
+   {
+    "name": "Papíry",
+    "items": [
+     {
+      "text": "Občanka nebo pas"
+     },
+     {
+      "text": "Kartička pojištění"
+     },
+     {
+      "text": "ISIC na studentské jízdenky"
+     }
+    ]
+   },
+   {
+    "name": "Do batohu",
+    "items": [
+     {
+      "text": "Batoh v rozměrech příručního zavazadla (Ryanair kontroluje)"
+     },
+     {
+      "text": "Malá balení kosmetiky"
+     },
+     {
+      "text": "Nabíječka a powerbanka"
+     },
+     {
+      "text": "Láhev na vodu"
+     }
+    ]
+   },
+   {
+    "name": "Lékárnička",
+    "items": [
+     {
+      "text": "Náplasti"
+     },
+     {
+      "text": "Paralen a Ibalgin"
+     },
+     {
+      "text": "Dezinfekce na ruce"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/23vpyny47x2u-20231119-120653.jpg"
+}

@@ -33,6 +33,8 @@ order = ["Ubytování", "Jídlo a pití", "Letenky", "Doprava", "Atrakce a vstup
 cats = OrderedDict((k, cats[k]) for k in order + [k for k in cats if k not in order] if k in cats and round(cats[k]) != 0)
 total = sum(cats.values())
 nights = b.get("nights"); ndays = b.get("days") or len(days)
+CUR = {"EUR": "euro", "PLN": "zlotý", "GBP": "libru", "USD": "dolar"}
+rate_txt = ", ".join(f'{str(v).replace(".", ",")} Kč za {CUR.get(k, k)}' for k, v in rates.items() if k != "CZK")
 fmt = lambda v: f"{round(v):,}".replace(",", " ") + " Kč"
 mx = max(cats.values())
 budget_rows = "".join(
@@ -176,9 +178,9 @@ page = f'''<!DOCTYPE html>
   <h2 style="margin-top:0">Praktické tipy</h2>
   {paras(d.get("notes"))}
   <h2>Kolik nás to stálo</h2>
-  <p>Skutečná útrata na jednu osobu (byli jsme dva), přepočteno kurzem {str(rates.get("EUR","")).replace(".",",")} Kč za euro.</p>
+  <p>Skutečná útrata na jednu osobu (byli jsme dva), přepočteno kurzem {rate_txt}.</p>
   <div class="budget">{budget_rows}<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div></div>
-  <p class="small">V položce Ostatní jsou suvenýry, drobné nákupy před cestou a lékárna s doktorem, které nám pojišťovna proplatila (vrácené peníze jsou už odečtené).</p>
+  {f'<p class="small">{E(d["budgetNote"])}</p>' if d.get("budgetNote") else ""}
   <h2>Co sbalit a zařídit</h2>
   <div class="pack">{pack}</div>
   <a class="btn ghost back" href="/#itinerare">Zpět na všechny itineráře</a>
