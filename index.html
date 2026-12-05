@@ -104,7 +104,7 @@
   <div class="sect"><h2>Z cest</h2></div>
   <div class="posts" id="posts"></div>
   <div class="posts-more" id="postsMore"></div>
-  <p class="note">Další články právě píšu.</p>
+  <p class="note"></p>
  </div>
 </section>
 
@@ -186,7 +186,11 @@ const posts=[
  {k:'sea',c:'Z cest · Balkán · září 2024',t:'Balkán autem: lehátka za 20 €, plameňáci a policista ze suvenýrů',p:'13 dní, 5 000 km a devět zemí. Osm historek, které se do itineráře nevešly, a co bych příště udělala jinak.',u:'/clanky/balkan-lehatka-a-policista/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vffjj57atdka-r-5edc85c7-bd55-494b-9c61-f772afe452f0-1910-000000bfe8dc773b.jpg'},
  {k:'sea',c:'Z cest · Thajsko · srpen–září 2026',t:'Milý deníčku: Thajsko v číslech',p:'Sloni, had na cestě k vodopádu, bouře na moři a želva George. Pár vtipných momentů z cesty.',u:'/clanky/thajsko-mily-denicku/'},
   {k:'sea',c:'Z cest · Malta · koupání',t:'Malta: kde jsme se koupali a šnorchlovali',p:'Skalní bazény, laguny a Blue Hole na Gozu. Sedm míst k vodě a jeden západ slunce.',u:'/clanky/malta-koupani/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-08-07/548229/egja20fiudkq-90526e1c-0999-4acd-9245-2a1a1d2f83d3.jpg'},
- {k:'rice',c:'Z cest · Vietnam · rozpočet',t:'Kolik nás doopravdy stál Vietnam',p:'26 dní, 47 tisíc na osobu i s letenkou a očkováním. Kam šly peníze, kde bych ušetřila a pár historek navíc.',u:'/clanky/kolik-stal-vietnam/'}
+ {k:'rice',c:'Z cest · Vietnam · rozpočet',t:'Kolik nás doopravdy stál Vietnam',p:'26 dní, 47 tisíc na osobu i s letenkou a očkováním. Kam šly peníze, kde bych ušetřila a pár historek navíc.',u:'/clanky/kolik-stal-vietnam/'},
+ {k:'sea',c:'Z cest · Itálie · srpen 2023',t:'Lago di Como za jeden den: trajekty, vily a déšť v Bellagiu',p:'Ranní vlak do Varenny, trajekty, tři vily, jeden deštník a puchýře. I s útratou za celý den.',u:'/clanky/lago-di-como-za-den/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/t27hmavtpo11-d-411e-a8fd-4fbe671970ee-1699624997304.jpeg'},
+ {k:'city',c:'Z cest · Londýn · únor 2025',t:'Londýn přes trhy: jak se najíst z ochutnávek',p:'Camden, Brick Lane, Borough a další. Každý trh dvakrát dokola, ochutnávky a jedno jídlo na konec.',u:'/clanky/londyn-pres-trhy/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/jl2hcojam40w-img-2691.JPEG'},
+ {k:'city',c:'Z cest · Polsko · listopad 2023',t:'Víkend v Gdaňsku za 2 805 Kč i s letenkou',p:'Celá účtenka, zapiekanka, barevné domečky a těstoviny s ladícím kečupem.',u:'/clanky/gdansk-vikend-za-2805/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/23vpyny47x2u-20231119-120653.jpg'},
+ {k:'hills',c:'Z cest · Švédsko · leden 2023',t:'Švédsko bez přípravy: 6 chyb, které jsme udělaly',p:'Drahý letištní autobus, Stockholm za den a nejdražší masové kuličky v životě.',u:'/clanky/svedsko-chyby/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/kvwrhbkc3i2u-img-0182.JPEG'}
 ];
 document.getElementById('posts').innerHTML=`<a class="post big" href="${posts[0].u}">${posts[0].ph?`<div class="pimg big"><img src="${posts[0].ph}?width=900" alt=""></div>`:scene(posts[0].k,300)}<div class="b"><span class="k">${esc(posts[0].c)}</span><h3>${esc(posts[0].t)}</h3><p>${esc(posts[0].p)}</p></div></a><div class="side">${posts.slice(1,4).map(x=>{const tg=x.u?'a':'div';return `<${tg} class="post"${x.u?` href="${x.u}"`:''}>${x.ph?`<div class="pimg"><img src="${x.ph}?width=500" alt="" loading="lazy"></div>`:scene(x.k,220)}<div class="b"><span class="k">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div></${tg}>`}).join('')}</div>`;
 document.getElementById('postsMore').innerHTML=posts.slice(4).map(x=>`<a class="post" href="${x.u}">${x.ph?`<div class="pimg"><img src="${x.ph}?width=600" alt="" loading="lazy"></div>`:scene(x.k,200)}<div class="b"><span class="k">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div></a>`).join('');
