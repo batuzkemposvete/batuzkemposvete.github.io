@@ -1,0 +1,532 @@
+{
+ "title": "Polsko 2025",
+ "dates": "13.–16. 7. 2025",
+ "flights": "Autem do Szklarské Poręby v polských Krkonoších",
+ "intro": "Přemýšlely jsme, kam bychom mohly vyrazit jen na pár dní, a napadlo nás nějaké pěkné wellness. Na Slevomatu jsme našly plno hezkých hotelů a nakonec jsme vybraly jeden hned za hranicemi v polských Krkonoších.\nVelmi se mi líbilo, jak měli všude hezky udělané ukazatele, všechno ozdobně a ze dřeva. U každého zajímavého místa byla informační cedule a také mapa s vyznačenými turistickými cestami.\nCelou cestu se nám jelo dobře, v hotelu se nám moc líbilo, pro někoho, kdo nechce celý den trávit v resortu a nevadí mu, že do něj občas narazí nějaké dítě, je to ideální výlet.",
+ "notes": "Vstup do Krkonošského národního parku je zpoplatněný (11 zł dospělý, 5,5 zł student).\nU vodopádu Kamieńczyk bývá dlouhá fronta na vstup a helmy.\nOdkaz na Google mapy: https://maps.app.goo.gl/MdfKHHEHBDdfSSrr7",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "Ne 13. 7. 2025",
+   "title": "Cesta do Krkonoš a aquapark",
+   "stay": "Blue Mountain Resort",
+   "intro": "Dneska nás čekala cesta do Polska do našeho resortu.\nPřijely jsme akorát na večeři, která byla formou bufetu, a poté jsme zašly ještě do aquaparku, který je součástí hotelu. Je tu velký vnitřní bazén, venkovní bazén, tobogan, venkovní klouzačka, vířivky a také 4 sauny. Aquapark je velmi pěkný, ale hotel byl plný dětí.",
+   "places": [
+    {
+     "name": "Praha",
+     "cat": "Město",
+     "time": "",
+     "desc": "Z Prahy jsme vyrazily ráno okolo 9. hodiny.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.0755,
+     "lng": 14.4378
+    },
+    {
+     "name": "Česká Lípa",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.6855,
+     "lng": 14.5376
+    },
+    {
+     "name": "Blue Mountain Resort",
+     "cat": "Ubytování",
+     "time": "",
+     "desc": "Naše cílová destinace.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.818,
+     "lng": 15.51
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 2",
+   "date": "Po 14. 7. 2025",
+   "title": "Vodopád Szklarka, alpaky a Sovie skály",
+   "stay": "Blue Mountain Resort",
+   "intro": "Dneska bylo velmi hezké počasí, tak jsme šly na výlet po okolí, chtěly jsme dojít až na blízké vodopády.\nKdyž jsme přišly, převlékly jsme se a šly do bazénu, byly jsme ve vířivce a na skluzavce. Objednaly jsme se na úterní masáž, došly si na večeři a po večeři ještě jednou do bazénu a do saun.",
+   "places": [
+    {
+     "name": "The Old Walloon Cottage",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Náš první dnešní cíl, šly jsme okolo k vodopádům a pak nás tak zaujal stánek naproti, že jsme chatu skoro přehlédly. Ve vitrínách byla sbírka kamení a starožitností, také se dalo projít dál, kde byly obchůdky, ale ty byly otevřené až od 11.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.824,
+     "lng": 15.523,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/itzk8jdrsdmc-img-0019.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/sgqkwl67zgqv-img-0020.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/9bkwxlws7zks-img-0022.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Malý vodopád",
+     "cat": "Vodopád",
+     "time": "",
+     "desc": "Šly jsme po docela pěkné lesní stezce, při vstupu do Krkonošského národního parku tady musíte zaplatit poplatek.",
+     "fee": "Vstup do KPN: 11 zł dospělý, 5,5 zł student",
+     "tip": "",
+     "web": "",
+     "lat": 50.827,
+     "lng": 15.528,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/a6thjal00mn9-img-0031.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/itbkwdrkblvu-img-0032.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/7chb7crnedja-img-0033.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Vodopád Szklarka",
+     "cat": "Vodopád",
+     "time": "",
+     "desc": "Náš dnešní hlavní cíl, vodopád Szklarka, překvapilo nás, jak blízko byl vodopád od ubytování.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.8285,
+     "lng": 15.5305,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/591w7ce91w1r-img-0044.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/rim85ndiufej-img-0046.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/3l5b2xmski84-img-0059.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Alpaki w Karkonoszach",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Na internetu jsme našly park s alpakami, můžete si je za poplatek prohlédnout, za další jít do ohrady a za další nakrmit.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.83,
+     "lng": 15.505
+    },
+    {
+     "name": "Chybotek",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Potom jsme šly sem, velmi srandovní kámen, který jde rozhoupat. Je to žulový balvan, který podle legend uzavírá přístup k ukrytým pokladům.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.825,
+     "lng": 15.5,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/5qjtyqjqc47a-img-0068.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/jhy5pb7zmer1-img-0070.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/mygp7a14tdz8-img-0071.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Symbolický hrob Krakonoše",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.8248,
+     "lng": 15.4998
+    },
+    {
+     "name": "Zlatá vyhlídka",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.823,
+     "lng": 15.498,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vzfnnc2me9m6-img-0075.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/om5nk8ar1o21-img-0087-1.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/pr84h83rw50r-img-0086.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Owl Rocks (Sowie Skały)",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Velmi pěkné skály uprostřed lesa, dalo se vylézt až nahoru, kde byl velký plochý kámen, na kterém se dalo krásně opalovat.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.82,
+     "lng": 15.51,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/74onp1na35um-img-0079.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/nlef69flkq9u-img-0080.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Kościół pw. Bożego Ciała",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.825,
+     "lng": 15.515,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/clvj5od8svru-img-0081-1.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Esplanada Amusement Park",
+     "cat": "Zážitek",
+     "time": "",
+     "desc": "Nemohly jsme si nechat ujít bobovou dráhu, byla velmi krátká, ale to nám nevadilo a na konci nám to udělalo fotku (ani jedna se nepovedla).",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.827,
+     "lng": 15.519,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vrcogouey0qs-img-0083-1.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/5edngzhvvn0x-img-0082.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 3",
+   "date": "Út 15. 7. 2025",
+   "title": "Lanovkou na Szrenici a vodopád Kamieńczyk",
+   "stay": "Blue Mountain Resort",
+   "intro": "Dnes nám mělo pršet, proto jsme si objednaly na večer masáže. Když jsme den předtím koukaly, tak jsme zjistily, že nakonec bude pršet až okolo 18. Proto jsme vyrazily ještě i na druhý vodopád.",
+   "places": [
+    {
+     "name": "Skałki Marianki",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Cestou k lanovce jsme viděly tuto skalku s kamzíkem, chtěly jsme vylézt nahoru k němu, ale nešlo to.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.828,
+     "lng": 15.501,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/b49jej3gvi3k-img-0096-1.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Lanovka Szrenica (dolní stanice)",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Lanovkou jsme se dostaly až nahoru.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.827,
+     "lng": 15.5,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/tne8ydh3wrpv-img-0094-1.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/6nzp1gfz187h-img-0095-1.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Szrenica",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Koupily jsme si lístek na lanovku na cestu na horu i dolů, ale poté, co jsme na lanovku nastoupily a jela extrémně pomalu, jsme se radši rozhodly, že k vodopádům sejdeme pěšky.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.793,
+     "lng": 15.513,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/uazufgybciqy-img-5181.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/v79g4759x1k0-img-0097.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/xexywnnjgd85-img-0323.JPG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Vodopád Kamieńczyk",
+     "cat": "Vodopád",
+     "time": "",
+     "desc": "Vodopád byl velmi hezký, koukly jsme se na něj bohužel jen shora od mříží. Dalo se sejít až k němu dolů, ale byla tam extrémně dlouhá fronta na vstup a na helmy, kterou jsme nechtěly a ani nestíhaly čekat.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.81,
+     "lng": 15.53,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/m0w78po25ncl-img-0232.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/axweq8gogxsu-img-0230.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Punkt Widokowy Panorama na Góry Izerskie",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Kousek od vodopádu byly tyto roztomilé sovy, u kterých měl být výhled, přes stromy jsme moc neviděly. Po cestě dolů jsme potkaly stánek se sýrečky, tak jsme si ho daly ke svačince.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.811,
+     "lng": 15.532,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/wi8i1389fikf-img-5297.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/ihuoiwnp9qep-img-5298.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/ji3ec5lz5jqd-img-5300.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Krucze skały",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Na obrázcích na Google mapách se mi velmi líbily tyto skály s výhledem. Zrovna tu probíhalo nějaké cvičení záchrany a slaňování, tak jsme se podívaly.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.82,
+     "lng": 15.53,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/sswjgrw76i0b-img-5301.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/5v3655txpn81-img-5302.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/cbdt1cxdz4h0-img-5303.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Kościół św. Maksymiliana Marii Kolbego",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.828,
+     "lng": 15.525,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/nonbf0l4z22b-img-5307.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Zapiekanky v ulici 1 Maja",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Nevím, kde přesně, ale někde v této ulici jsme našly stánek se zapiekankami a byly moc dobré.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.827,
+     "lng": 15.521,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/8i9wuavfimcg-img-5311.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/4jsk82hyhf9w-img-5308.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/t3s7rjq3cptq-img-5309.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 4",
+   "date": "St 16. 7. 2025",
+   "title": "Cesta domů",
+   "stay": "",
+   "intro": "Dnes už jsme jen vstaly trošku později, daly jsme si snídani a jely jsme domů.",
+   "places": [
+    {
+     "name": "Česká Lípa",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.6855,
+     "lng": 14.5376
+    },
+    {
+     "name": "Praha",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.0755,
+     "lng": 14.4378
+    }
+   ],
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "PLN": 5.7,
+   "CZK": 1
+  },
+  "actual": [],
+  "days": 4,
+  "nights": 3
+ },
+ "packing": {
+  "groups": [
+   {
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "text": "Ubytování (voucher)"
+     },
+     {
+      "text": "Pojištění"
+     },
+     {
+      "text": "Dálniční známka"
+     },
+     {
+      "text": "Zloté na vstup do národního parku"
+     }
+    ]
+   },
+   {
+    "name": "Na sebe",
+    "items": [
+     {
+      "text": "Plavky"
+     },
+     {
+      "text": "Turistické boty"
+     },
+     {
+      "text": "Pláštěnka"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vzfnnc2me9m6-img-0075.JPEG"
+}

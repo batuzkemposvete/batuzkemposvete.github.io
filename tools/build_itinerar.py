@@ -36,7 +36,7 @@ nights = b.get("nights"); ndays = b.get("days") or len(days)
 CUR = {"EUR": "euro", "PLN": "zlotý", "GBP": "libru", "USD": "dolar"}
 rate_txt = ", ".join(f'{str(v).replace(".", ",")} Kč za {CUR.get(k, k)}' for k, v in rates.items() if k != "CZK")
 fmt = lambda v: f"{round(v):,}".replace(",", " ") + " Kč"
-mx = max(cats.values())
+mx = max(cats.values()) if cats else 1
 budget_rows = "".join(
     f'<div class="brow"><span>{E(k)}</span><i style="--w:{v/mx*100:.1f}%"></i><b>{fmt(v/people)}</b></div>' for k, v in cats.items())
 
@@ -141,7 +141,7 @@ page = f'''<!DOCTYPE html>
    <div><b>{ndays}</b><span>dní</span></div>
    <div><b>{nights}</b><span>nocí</span></div>
    <div><b>{len(places)}</b><span>míst</span></div>
-   <div><b>{fmt(total/people)}</b><span>na osobu včetně letenek</span></div>
+   {f'<div><b>{fmt(total/people)}</b><span>na osobu včetně letenek</span></div>' if total else ''}
   </div>
  </div>
 </section>
@@ -177,10 +177,10 @@ page = f'''<!DOCTYPE html>
   <span class="hand">Co bych chtěla vědět předem</span>
   <h2 style="margin-top:0">Praktické tipy</h2>
   {paras(d.get("notes"))}
-  <h2>Kolik nás to stálo</h2>
+  {'' if not total else f"""<h2>Kolik nás to stálo</h2>
   <p>Skutečná útrata na jednu osobu (byli jsme dva), přepočteno kurzem {rate_txt}.</p>
   <div class="budget">{budget_rows}<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div></div>
-  {f'<p class="small">{E(d["budgetNote"])}</p>' if d.get("budgetNote") else ""}
+  {f'<p class="small">{E(d["budgetNote"])}</p>' if d.get("budgetNote") else ""}"""}
   <h2>Co sbalit a zařídit</h2>
   <div class="pack">{pack}</div>
   <a class="btn ghost back" href="/#itinerare">Zpět na všechny itineráře</a>

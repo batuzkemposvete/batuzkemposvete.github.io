@@ -1,0 +1,675 @@
+{
+ "title": "Švédsko 2023",
+ "dates": "28.–31. 1. 2023",
+ "flights": "Praha – Göteborg a jednodenní let Göteborg – Stockholm a zpět",
+ "intro": "Švédsko, náš velmi spontánní nápad.\nS kamarádkou jsme chtěly někam letět na výlet, koukaly jsme na letenky a tyto do Göteborgu vyšly velmi levně, a tak jsme je koupily. Také jsme se chtěly podívat do Stockholmu, a tak jsme si koupily letenku tam i zpět na jednodenní výlet.\nVelmi jsme si to užily, hodně jsme nachodily, příště se musíme o hodně lépe připravit, ale velmi se nám ve Švédsku líbilo a chtěly bychom se tam někdy vrátit, hlavně do Stockholmu.",
+ "notes": "Na výlet jsme se vůbec nepřipravovaly, až jen pár dní dopředu, a byla to velká chyba. Chyby, co jsme udělaly:\nKdybych měla jet znovu, určitě nedělám jednodenní výlet do Stockholmu, ale například bych letěla Göteborg – Stockholm – Oslo.\nVýlety jsme plánovaly až po příjezdu z letáčků, co jsme našly na ubytování.\nNezjistily jsme si, jak se nejlépe dostat z a na letiště (vyšlo nás to velmi draho).",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "So 28. 1. 2023",
+   "title": "Přílet do Göteborgu",
+   "stay": "Göteborg",
+   "intro": "Ráno jsme odjely na letiště do Prahy a letěly do Švédska.\nUbytování vypadalo jako na obrázku, trošku nás stresovalo, že to byl sklep s dveřmi, které vedly do domu, ale nikdo nás v noci nepřišel vyděsit a všechno bylo v pohodě. Ubytování jsme vybíraly hodně podle ceny.",
+   "places": [
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/61jisk5w1b9b-img-6023.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/i5u0tix8vztp-img-6024.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Göteborg-Landvetter Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Z letiště jsme jely autobusem. Lístky jsme kupovaly hrozně složitě a vyšlo nás to draho, je lepší je koupit tady, vyjde cca na 400 Kč: https://flygbussarnaairportcoaches.transport-ticket.com",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.6628,
+     "lng": 12.2798
+    },
+    {
+     "name": "Korsvägen",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Došly jsme pěšky na ubytování dát si tam batůžek a vyrazily do města najít obchod, abychom si nakoupily na večeři a snídani.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.6966,
+     "lng": 11.987
+    },
+    {
+     "name": "Avenue Parade Street (Kungsportsavenyen)",
+     "cat": "Město",
+     "time": "",
+     "desc": "Šly jsme touto ulicí podívat se do parku a kam nás cesta zavede. Už bylo celkem pozdě a tma, ale cítily jsme se bezpečně.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.701,
+     "lng": 11.975,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/zu865z39gess-img-0158.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Grand Theater",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Velké divadlo, bylo hezky osvětlené a hned vedle byl park s osvětlenými stromy.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.7015,
+     "lng": 11.979,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/lhuve7bzzow8-img-0156.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/nyli65dcmz84-img-0157.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Skansen Kronan",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Došly jsme až sem, podívat se na pevnost, a měly jsme krásný výhled na město, bohužel fotku nemám. Nahoře byl takový stánek, ale už byl zavřený.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.697,
+     "lng": 11.956,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/8pxv728dqpxv-img-0159.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 2",
+   "date": "Ne 29. 1. 2023",
+   "title": "Jednodenní výlet do Stockholmu",
+   "stay": "Göteborg",
+   "intro": "Dnes nás čekal jednodenní výlet do Stockholmu.\nHned ráno jsme si koupily jízdenku na autobus na letiště, nestíhaly jsme, musely jsme ho dobíhat, a když nám před očima odjel, tak jsme zjistily, že to byl dřívější a náš má teprve jet. V aplikaci se nám neukazoval čas, kdy autobus jede, ale kdy my máme vyjít z ubytování.",
+   "places": [
+    {
+     "name": "Stockholm-Arlanda",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Z letiště jsme se dostaly opět autobusem.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.6519,
+     "lng": 17.9186
+    },
+    {
+     "name": "Stockholms Centralstation",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.3303,
+     "lng": 18.0583
+    },
+    {
+     "name": "Sergels torg",
+     "cat": "Město",
+     "time": "",
+     "desc": "Velké náměstí s pěší zónou a velmi výraznou dlažbou. Také jsme se šly podívat do metra a jely jsme k další zastávce, Stockholm by se dal projít pěšky, ale my neměly čas a ani plán, tak byl výlet velmi neorganizovaný.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.3326,
+     "lng": 18.0649,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/mt8583i35byr-img-0231.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/9gz6lnnzo1rk-img-0233.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/4ffwo9l1y8et-img-0174.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Nordiska museet",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.329,
+     "lng": 18.093,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/2h2pngj8u7s8-img-0180.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/8o6nb7a0k2mi-img-0186.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Muzeum Vasa",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum s velkou válečnou lodí Vasa. Opravdu je celé muzeum jen o této lodi a o zajímavostech s ní spojených, je ze 17. století a potopila se během první plavby.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.328,
+     "lng": 18.0914,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/kvwrhbkc3i2u-img-0182.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/h58gxdpciccb-img-0183.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/c1wd6oczhxp6-img-0185.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Skansen (Lill-Skansen)",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Nemohly jsme vynechat Skanzen. Strávily jsme tu poměrně dost času, asi bych klidně zůstala příště ve Stockholmu déle než jeden den, to se opravdu nedá stihnout. Poprvé jsme na vlastní oči viděly různé druhy sobů a losů, které u nás nemáme. Utvrdilo nás to v tom, že bychom je ve volné přírodě potkat nechtěly.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.327,
+     "lng": 18.103,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/8nlhd6s7zn1i-img-0208.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/xc30zqzaud2n-img-0209.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/64sn1o5b5z7v-img-0211.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Stockholmský palác",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Vydaly jsme se do paláce, abychom se stihly podívat na výměnu stráží.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.3268,
+     "lng": 18.0717,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/vpq8gdfhkqig-img-0191.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/v7ip2tr00h4u-img-0196.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/r8zylfz7r5rx-img-0200.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Stortorget",
+     "cat": "Město",
+     "time": "",
+     "desc": "Došly jsme až na toto náměstí, je jedno z nejstarších ve Stockholmu a je v historickém centru. Možná to byla naše další chyba, ale tady jsme měly ty nejdražší masové kuličky v životě (byly výborné).",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.325,
+     "lng": 18.0707,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/zt6ix9qunba2-img-0203.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/yw3roolxtoqb-img-0204.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/wa3u7ra54e12-img-0202.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Slussen",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Poslední fotka a vyrazily jsme zase na letiště.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 59.32,
+     "lng": 18.072,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/12jbnu942o7f-img-6043.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 3",
+   "date": "Po 30. 1. 2023",
+   "title": "Souostroví: Styrsö a Donsö",
+   "stay": "Göteborg",
+   "intro": "V jednom z letáčků jsme našly tuto přírodní rezervaci, která se nám velmi líbila, a tak jsme tam dnes vyrazily.\nDojely jsme až k přístavu MHD a potom malinkým trajektem/lodí jsme jely na ostrůvky. Nejvíce nás zaujal Styrsö naturstigar.",
+   "places": [
+    {
+     "name": "Saltholmen",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Dojely jsme až k přístavu MHD a potom malinkým trajektem/lodí jsme jely na ostrůvky.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.66,
+     "lng": 11.84,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/2gvsju8wtg0z-img-6118.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/tcs3igab2qdi-img-6123.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/u3lukiboip9v-img-6125.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Styrsö Bratten",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.62,
+     "lng": 11.79,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/ctdiod5no7s5-img-0242.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/4pnd5bawc2y5-img-0241.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Utterviks badplats",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Napojily jsme se na nějakou turistickou trasu a procházely celý ostrůvek a objevovaly, co na něm všechno je, došly jsme až sem.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.61,
+     "lng": 11.775,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/qzzfbuy0v4gn-img-0244.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/d9colmdr2j11-fullsizerender-1.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/unrcud4ewv5s-img-0246.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Stora Rös",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Šly jsme takový okruh kolem několika vyhlídek.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.608,
+     "lng": 11.785,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/hswfamcp3vbr-img-0302.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/7n290xbvwsb8-img-0304.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/tiqbnjjqiutv-img-6145.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Styrsöbron",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Po mostě jsme přešly na další ostrov.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.604,
+     "lng": 11.78,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/my704i6op8q6-img-0305.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/jvzsxqfarz28-img-0311.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Donsö",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Nedošly jsme až k majáku Donsöhuvud, došly jsme jen na vyhlídku uprostřed lesa. Potom jsme prošly městem na jinou zastávku trajektu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.6,
+     "lng": 11.798,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/mcxjqf5qzovj-img-0314.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/x8jk4art0pvr-img-6148.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/qzgvpds8lgfk-img-0315.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Slottsskogens djurpark",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Protože jsme měly ještě hodně času, zajely jsme do tohoto parku, byl veliký, jsou tu velmi hezká jezírka, vodopády a taky zoo.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.685,
+     "lng": 11.942,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/s1c6lurmxw6m-img-0317.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Steampunk Bar",
+     "cat": "Jídlo a pití",
+     "time": "",
+     "desc": "Z parku jsme to vzaly hezky do baru, hodně dlouho jsme hledaly nějaký, který by se nám líbil, a nakonec našly tenhle a daly si drink.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.704,
+     "lng": 11.958,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/h7own4jhfdq3-img-6223.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/ptbxar2qbwgt-img-0379.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Jussi Björlings plats",
+     "cat": "Město",
+     "time": "",
+     "desc": "Šly jsme se ještě projít k přístavu a cestou jsme našly spoustu pouličního umění.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.707,
+     "lng": 11.959,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/5m0nsmk4shij-img-6222.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/b260ta4ve94q-img-6220.JPEG",
+       "o": "L"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 4",
+   "date": "Út 31. 1. 2023",
+   "title": "Palmový skleník, Universeum a let domů",
+   "stay": "",
+   "intro": "Náš poslední den v Göteborgu.\nOběd jsme si daly v obchodě, měli tam skvěle udělané studené bary, kde jsme si nabraly, co jsme chtěly, a zvážily.\nPotom jsme zašly do Universea, naše poslední zastávka před odjezdem, bylo super, že bylo hned vedle autobusové zastávky.",
+   "places": [
+    {
+     "name": "Palm House (Trädgårdsföreningen)",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Máme velmi rády botanickou zahradu a rostliny, takže jsme do tohoto parku musely zajít.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.706,
+     "lng": 11.974,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/p6fr9ncd0ou5-img-0383.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/h1xt3a562and-fullsizerender.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/awnxgwiquzu4-img-0384.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Lejontrappan",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.704,
+     "lng": 11.977,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/1ch0teb3rxc2-img-6230.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/sflbp6nknqm6-img-6229.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Universeum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Takové centrum objevování pro děti, jsou tu zvířátka, pořádají různé pokusy atd. Velmi podobné IQ centrům u nás.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.6955,
+     "lng": 11.989,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/6ioyyhnpufu7-img-6243.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/ewltnugloiub-img-6244.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/vjaqq97hqloo-img-6253.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Göteborg-Landvetter Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 57.6628,
+     "lng": 12.2798
+    },
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26
+    }
+   ],
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "SEK": 2.1,
+   "CZK": 1
+  },
+  "actual": [],
+  "days": 4,
+  "nights": 3
+ },
+ "packing": {
+  "groups": [
+   {
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "text": "Letenky"
+     },
+     {
+      "text": "Pojištění"
+     },
+     {
+      "text": "Ubytování"
+     },
+     {
+      "text": "Lístky na letištní autobus předem"
+     },
+     {
+      "text": "Naplánovat výlety dopředu"
+     }
+    ]
+   },
+   {
+    "name": "Na sebe",
+    "items": [
+     {
+      "text": "Teplá bunda"
+     },
+     {
+      "text": "Čepice, šála, rukavice"
+     },
+     {
+      "text": "Nepromokavé boty"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/2gvsju8wtg0z-img-6118.JPEG"
+}

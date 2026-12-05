@@ -1,0 +1,436 @@
+{
+ "title": "Kodaň 2022",
+ "dates": "18.–22. 6. 2022",
+ "flights": "Letenky: 2 287 Kč · Ubytování: 4 490 kr · Copenhagen Card: 2 500 Kč",
+ "intro": "Letenky jsme kupovaly opět přes Ryanair, když měli slevu 1+1.",
+ "notes": "Ubytování: na našem původním ubytování nás trošku naštvali, ale alespoň nám vrátili peníze. Náhradní ubytování bylo super, měli i samoobslužné kiosky, akorát jsme neměly snídani v ceně.\nCopenhagen Card: zaplatily jsme si tuto kartu na 3 dny, v ceně karty bylo hodně vstupů na různé památky a atrakce po Kodani a také jízdenka na MHD. https://copenhagencard.com\nOdkaz na místa v Google mapách: https://maps.app.goo.gl/pzAN4eEaCiXqK1Y69",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "So 18. 6. 2022",
+   "title": "Večerní přílet a hledání postele",
+   "stay": "Wakeup Copenhagen",
+   "intro": "Letěly jsme večerním letem z Prahy do Kodaně.\nPřiletěly jsme ve 20:55 a jely metrem k ubytování. Zastávky: Lufthavnen (letiště) → København H. Lístek jsme si koupily v automatech před metrem. Cesta k metru je velmi dobře označená.\nKdyž jsme přijely na hostel, byly jsme informovány, že náš pokoj je zabraný a bude k dispozici až další den ve 14:00. Nabídli nám přespání u nich s 5 cizími lidmi, což jsme nechtěly, a vydaly se hledat volný pokoj někde jinde. Nakonec jsme došly k hotelu Wakeup Copenhagen, kde jsme si jednu noc zaplatily.",
+   "places": [
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/rbohu97q2aq9-img-4227.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/opugivrdasm5-img-4235.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Letiště Kodaň",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.618,
+     "lng": 12.6508,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/4dorzkbpzx8b-img-2053.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/5pd4u6519kgm-img-2060.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Copenhagen Central Station",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6726,
+     "lng": 12.5646
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 2",
+   "date": "Ne 19. 6. 2022",
+   "title": "Rosenborg, Kastellet a Malá mořská víla",
+   "stay": "Danhostel Copenhagen City",
+   "intro": "Ráno nám pršelo, tak jsme vzaly pláštěnky a stejně vyrazily na všechno, co bylo v plánu.\nKvůli změně ubytování jsme musely malinko poupravit plán, proto jsme nejprve šly do botanické zahrady, na palác a až poté k víle.\nKousek jsme dojely MHD a potom jsme šly pěšky k Malé mořské víle, prošly jsme parkem Kastellet přes vílu až k fontáně. Zastávky: København H → Østerport.\nPoté jsme došly do starého ubytování pro batůžky a šly se přeubytovat do nového.",
+   "places": [
+    {
+     "name": "Botanical Garden",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Botanická zahrada, je tu i Palmehuset, kde jsme platily vstupné a zrovna byla otevřená expozice s motýly.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6869,
+     "lng": 12.5737,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/vgklfjwe72rm-img-2077.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/1lrffnasfkl6-img-2097.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/ta1apcozpnbd-img-4247.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Rosenborg",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Holandský renesanční palác a zahrady s muzeem s korunovačními klenoty. Šly jsme se podívat i dovnitř a stálo to za návštěvu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6858,
+     "lng": 12.5773
+    },
+    {
+     "name": "Kastellet",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Velmi hezký park vedoucí k Malé mořské víle.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6907,
+     "lng": 12.5948
+    },
+    {
+     "name": "Malá mořská víla",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6929,
+     "lng": 12.5993,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/wdps1jc99xup-img-4320.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/i7yvqzrq1qw2-img-4328.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Amalienborg",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Ve 12 tady probíhá střídání stráží.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.684,
+     "lng": 12.5931,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/av878qbjypa6-img-4331.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 3",
+   "date": "Po 20. 6. 2022",
+   "title": "Zoo, Frederiksberg a Nørrebro",
+   "stay": "Danhostel Copenhagen City",
+   "intro": "Ráno jsme se nasnídaly (snídani jsme měly v ceně ubytování) a vyrazily jsme do zoo. Zastávky: København H → Frederiksberg Allé.",
+   "places": [
+    {
+     "name": "Copenhagen Zoo",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Trošku nám zapršelo, ale měly jsme pláštěnky, tak nám to nevadilo. V zoo je také vyhlídková plošina, na kterou jsme nešly.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6726,
+     "lng": 12.5213,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/0mnl7xqdxbam-img-2222.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/imr9y90206k4-img-2207.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/0wjr8bth4cjb-img-2213.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Frederiksberg Palace",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Cestou dál jsme se prošly těmito krásnými parky.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6735,
+     "lng": 12.526,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/g43qh7vmykwo-b1767650-a273-4121-ae54-fa63368d04c7.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/4y8wzlw94fj9-88789734-511d-47a5-b294-5c69c423a58c.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Ripley's Believe It or Not!",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Došly jsme do centra a po cestě našly toto srandovní muzeum (v letáčku od Copenhagen Card).",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6758,
+     "lng": 12.5685,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/hegvhc1l4xw0-img-2239.JPEG",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/jlamzyp8jc4c-img-2235.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Superkilen Park",
+     "cat": "Město",
+     "time": "",
+     "desc": "Dojely jsme se podívat ještě i do čtvrti Nørrebro a došly jsme si tam na normální teplou večeři.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.7,
+     "lng": 12.542,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/je5dufoxs9d6-img-2242.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/jqdr0n2zdn2r-img-2246.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 4",
+   "date": "Út 21. 6. 2022",
+   "title": "Glyptotéka, Tivoli, Nyhavn a Christiania",
+   "stay": "Danhostel Copenhagen City",
+   "intro": "Dnes jsme se vydaly ráno do Glyptotéky a potom do zábavního parku Tivoli.\nByly jsme překvapivě rychlé, a tak jsme se zajely podívat ještě do dvou čtvrtí. Zastávky: København H → Kongens Nytorv a potom pěšky přes most Knippelsbro do Christianie.",
+   "places": [
+    {
+     "name": "Ny Carlsberg Glyptotek",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6727,
+     "lng": 12.5726,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/7bl8377vs9hl-img-2258.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/e4y8ggaanf9c-img-2264.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/lwik76707ohx-img-2273.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Zábavní park Tivoli",
+     "cat": "Zážitek",
+     "time": "",
+     "desc": "Strávily jsme tu hrozně moc času, jely jsme na každé atrakci, fronty nebyly tak hrozné, nikde jsme nečekaly nijak extra dlouho. Byly tu i restaurace, kde jsme si daly jídlo a churros.",
+     "fee": "",
+     "tip": "Vstupenky jsme si kupovaly den dopředu na oficiálních stránkách: https://shop.tivoli.dk/en/billetter-og-tivolikort",
+     "web": "",
+     "lat": 55.6737,
+     "lng": 12.5681,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/i7hkz51fpj6o-img-2280.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/vdi618pr7y6s-img-2281.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/9c0obmcbfmi5-img-2287.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Nyhavn",
+     "cat": "Město",
+     "time": "",
+     "desc": "Po parku jsme se ještě zajely podívat do těchto dvou čtvrtí.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6798,
+     "lng": 12.5904
+    },
+    {
+     "name": "Christiania",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6732,
+     "lng": 12.5997
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 5",
+   "date": "St 22. 6. 2022",
+   "title": "Snídaně a let domů",
+   "stay": "",
+   "intro": "Let nám nevyšel časově moc dobře, takže dnes už jsme se jen nasnídaly, šly se trošku projít (už s batohem) a potom vyrazily na letiště. Jely jsme opět z Central Station. Letadlo odlétalo v 11, takže jsme to měly tak akorát. Zastávky: København H → Lufthavnen.",
+   "places": [
+    {
+     "name": "Copenhagen Central Station",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.6726,
+     "lng": 12.5646
+    },
+    {
+     "name": "Letiště Kodaň",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 55.618,
+     "lng": 12.6508
+    },
+    {
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 50.1008,
+     "lng": 14.26
+    }
+   ],
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "DKK": 3.3,
+   "CZK": 1
+  },
+  "actual": [],
+  "days": 5,
+  "nights": 4
+ },
+ "packing": {
+  "groups": [
+   {
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "text": "Letenky"
+     },
+     {
+      "text": "Pojištění"
+     },
+     {
+      "text": "Ubytování"
+     },
+     {
+      "text": "Copenhagen Card"
+     },
+     {
+      "text": "Vstupenky Tivoli (den dopředu online)"
+     }
+    ]
+   },
+   {
+    "name": "Na sebe",
+    "items": [
+     {
+      "text": "Pláštěnka"
+     },
+     {
+      "text": "Pohodlné boty"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/i7hkz51fpj6o-img-2280.JPEG"
+}

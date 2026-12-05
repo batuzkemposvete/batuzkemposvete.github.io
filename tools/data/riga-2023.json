@@ -1,0 +1,718 @@
+{
+ "title": "Riga 2023",
+ "dates": "13.–17. 2. 2023",
+ "flights": "Letenky přes Ryanair",
+ "intro": "Uprostřed zkouškového jsme vyrazili do Rigy.\nV Praze jsme narazili na ulici s názvem Rižská a přítel se mě ptal, jestli vím, po čem je ta ulice pojmenovaná. Já že ano, a tak jsme koukli na letenky a rozhodli se tam podívat.\nCelkově se mi v Rize velmi líbilo, náš první společný výlet jsme přežili. Byli jsme v Rize celkem 5 dní a bylo to tak akorát, abychom se moc nenudili, ale ani nemuseli nikam spěchat, hodně času jsme strávili i sezením v parcích a v kavárničkách.",
+ "notes": "MHD: snažili jsme se chodit převážně pěšky, ale některé větší vzdálenosti jsme jezdili autobusem. Lístek se dal koupit na většině zastávek nebo u řidiče.\nOdkaz na místa v Google mapách: https://maps.app.goo.gl/Qth5ZHPDmWbSuwDw8",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "Po 13. 2. 2023",
+   "title": "Přílet a první procházka",
+   "stay": "Riga",
+   "intro": "Do Rigy jsme přiletěli v 15:05 a autobusem č. 22 dojeli na ubytování (zastávka Autoosta). Lístek jsme si koupili na zastávce z automatu e-talons za 1,5 €/os.\nUbytování bylo velmi hezké a čisté, měli jsme i kuchyň, takže jsme si mohli vařit.",
+   "places": [
+    {
+     "name": "Letiště Riga",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "Autobus č. 22: 1,5 €/os. (automat e-talons na zastávce)",
+     "tip": "",
+     "web": "",
+     "lat": 56.9236,
+     "lng": 23.9711,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/4ezxdiold0aq-fba0a955-623c-49f4-9429-0eb1e63a4fd8.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Vērmane Garden",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Rozsáhlý park se zahrádkami a fontánou.",
+     "fee": "",
+     "tip": "",
+     "web": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/parks-and-gardens/vermanes-garden-park",
+     "lat": 56.953,
+     "lng": 24.117
+    },
+    {
+     "name": "Chrám Kristova narození",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Pravoslavná katedrála, podívali jsme se na ni jen zvenku.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9542,
+     "lng": 24.1137,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/76hgpiftys0t-20230213-173223.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/sb2gz9l38v5y-img-6461.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Pomník svobody",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Došli jsme až k tomuhle pomníku a potom podél řeky na ubytování.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9514,
+     "lng": 24.1133,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/x5p8wvasoc46-20230213-175635.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Beer House No.1",
+     "cat": "Jídlo a pití",
+     "time": "",
+     "desc": "Ještě než jsme šli na ubytování, tak jsme zašli na drink.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.949,
+     "lng": 24.11,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/c2m4bfdg84m5-img-6494.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 2",
+   "date": "Út 14. 2. 2023",
+   "title": "Staré město Rigy",
+   "stay": "Riga",
+   "intro": "Dnes jsme se byli podívat do Riga Old Town.\nRůzně jsme se procházeli po starém městě, velmi se nám líbilo.\nV jednom z kostelů měli také vyhlídkovou plošinu, na kterou jsme vyjeli výtahem.\nTaké jsme dnes byli koupit magnet a zaujal nás nějaký jejich likér, tak jsme si ho vzali domů (měli balení i do letadla).",
+   "places": [
+    {
+     "name": "Riga Old Town",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9475,
+     "lng": 24.106
+    },
+    {
+     "name": "Rižský hrad",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.951,
+     "lng": 24.1007,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/4wxw74pa8s63-66f7a39f-a11c-42ad-af16-f0ec175e5e90.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/l9ejii81ttl4-48df6d3c-5ea8-4863-914a-5b7180159bdf.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/7jetgwwtt3gr-a00afc3a-5af1-4027-b2d1-704b8ef6f6d0.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Dome Square",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.949,
+     "lng": 24.104,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/l9gd9drc0gez-53f76e54-32b1-479e-a0d7-1bc8a8fb5017.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/bnmzfpandq2j-95ccb649-9a17-46d8-a859-150535684e7e.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/i3lm8kvv5jqn-7ac78472-3a2c-452f-9f60-ff4a067ada22.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Tři bratři",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.95,
+     "lng": 24.1047,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/5recr93hljr7-20230214-115606.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/ppeah0qwzjnt-7614cb3b-7284-48b0-990c-f071b4625a3f.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/rdvkaeive37z-31e751a5-d049-4d77-84f6-7729bbe24c7c.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Jacob's Barracks",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9517,
+     "lng": 24.108,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/s2of2mpi2qi3-309c3828-cfc8-4c0d-9f1d-9fac0a315cc2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/asqdv2i43cvr-72ed3bdd-2eb7-49bf-8474-e8a9e866f010.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/epfamw8v9uvw-efe1240b-5d1f-42ec-a31b-74587690305a.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Kočičí dům",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9502,
+     "lng": 24.108,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/hg5z7h54mpfn-a736b0b3-0420-4bbd-a50d-63102425306f.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/kfodw0zhjgui-d0e2f2b8-8042-41ce-9dce-b05d2ad4e8c5.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/zyf35tzxbgmg-57bd6b77-022a-43c0-9bb8-160613875953.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "The Small Guild",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9498,
+     "lng": 24.1082,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/m7cig93zt5lh-86596293-9de3-449a-a121-0f43c8c1eadb.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/fl6nlrt7racp-20230214-123438.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Livu square",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9497,
+     "lng": 24.1086,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/v08kz5ec42pl-e12afc3d-8242-4aaf-be5b-262e63a9a6d1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/qg8xrxgqs9bw-def4b202-c6e7-40bd-98d9-8e3ba7527766.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/xbd6a2eeoegh-a30a7ca1-0051-4d40-a812-3457b157d419.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "St. Peter's Church",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9475,
+     "lng": 24.1092,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/z7murk7rcqmy-img-6486.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/84ohtpsse7fm-20230216-124346.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/i9mmc8xdlizs-img-6483.JPEG",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "St. John's Church",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9472,
+     "lng": 24.1105,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/q72stvzp72kq-2b33d5d7-a166-4bcf-8bf9-b8fb63557521.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/t7wrf9e97rtd-164ca96e-e2c2-4b5d-9584-e39504ddc7c5.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Riga City Hall",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.947,
+     "lng": 24.1066,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/tqydrcfio6g9-12b13e32-176e-42b5-afd7-7e83282be2b2.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Dům Černohlavců",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9474,
+     "lng": 24.1066,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/862vo2or8pot-e31fb134-d7ac-474f-a699-4cb5c506f54b.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/tu0dfkfsk1b2-a60963d0-8083-4e71-bd6a-ce1edeff783d.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/jyc14x2gtqkc-713ad5c2-efa6-4eee-9333-30c52c442e2f.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Lotyšská akademie věd",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Stalinská architektura z roku 1961, v roce 1965 měla být vyhlídková plošina (5 €), ale nevím, nešli jsme na ni.",
+     "fee": "Vyhlídka 5 €",
+     "tip": "",
+     "web": "",
+     "lat": 56.9437,
+     "lng": 24.1213,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/mdjpacefliyn-df42cb92-190c-4249-8a96-9a771066ac1a.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/4g0h8u3uwzyr-61e70016-26ec-4cf7-87cb-4b4e194bb382.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Vissvētās Dievmātes Pasludināšanas pareizticīgo baznīca",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.942,
+     "lng": 24.117,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/y5bs5cq3v67y-172c3168-fe11-4344-ab99-7b3394344814.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/znxj9sj8n2hy-72cb7021-67b9-4882-83f9-a5e537e9cf26.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/ypws4fv3sfny-20230214-160003.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 3",
+   "date": "St 15. 2. 2023",
+   "title": "Zoo a muzeum anatomie",
+   "stay": "Riga",
+   "intro": "Dneska jsme dojeli MHD k zoo a šli jsme se podívat, jaká zvířátka tu mají, a dali jsme si tam oběd.\nPo zoo jsme dojeli do muzea anatomie, do kterého jsme se taky jeli podívat.",
+   "places": [
+    {
+     "name": "Riga National Zoological Garden",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Zoo je velmi hezká, tak akorát velká na půldenní výlet.",
+     "fee": "Vstupenky na místě 9 €, nebo online",
+     "tip": "",
+     "web": "https://rigazoo.lv/en",
+     "lat": 57.009,
+     "lng": 24.159,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/fzl7x6y2rcif-20230215-123845.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/ji4xah5i1oh2-20230215-124900.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/wp5zyyydvpll-img-6490.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "RSU Anatomy Museum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Jeli jsme se podívat do muzea anatomie, bylo to velmi zajímavé, prohlédli jsme si několik výstav. Vstupné jsme platili studentské.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.953,
+     "lng": 24.087
+    },
+    {
+     "name": "Tējo Tea House",
+     "cat": "Kavárna",
+     "time": "",
+     "desc": "Tady jsme si dali ještě výborný dortík a poseděli. Kavárna byla celkem plná, takže nejdřív jsme neměli úplně ideální výhled, ale poté jsme si přesedli.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.949,
+     "lng": 24.096,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/597zj610moa9-img-6629.JPEG",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 4",
+   "date": "Čt 16. 2. 2023",
+   "title": "Den v muzeích",
+   "stay": "Riga",
+   "intro": "Dnes jsme neměli nejlepší počasí, tak jsme celý den strávili v muzeích.",
+   "places": [
+    {
+     "name": "The Corner House (KGB)",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "KGB building, zajímavé muzeum okupace, s průvodcem.",
+     "fee": "3 €",
+     "tip": "",
+     "web": "",
+     "lat": 56.9563,
+     "lng": 24.121,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/lqojpl14km4r-20230216-133358.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "St. Gertrude Old Church",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.958,
+     "lng": 24.126,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/lc0gly4v6dfg-8810c932-6026-471d-a222-5c035115b88e.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Latvian National Museum of Art",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum umění je obrovské, do špatného počasí úplně ideální místo na návštěvu. Trvalo nám velmi dlouho, než jsme ho celé prošli, ale mají to dobře zorganizované.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.959,
+     "lng": 24.109,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/3yhd9vmpktiw-116677e6-36ac-4c65-9b4b-c8b7c4533eb2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/alehy1ohk5ci-20230213-173751.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/wpu80qas1hep-20230216-151332.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Paula Stradiņa medicīnas vēstures muzejs",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum medicíny a dalších vědních odvětví, nachází se tu i například expozice z různých kosmických cest a informace o tom, co všechno musí mít v raketě a jak se historicky do vesmíru létalo.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.959,
+     "lng": 24.105,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/506577/lsvgi5sgni1z-r-c2b49437-bfc3-47aa-ba05-d148cbd7f981-2776-000000ae68ed4f66.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 5",
+   "date": "Pá 17. 2. 2023",
+   "title": "Druhý břeh řeky a let domů",
+   "stay": "",
+   "intro": "Dnes už jsme letěli domů, takže jsme si sbalili věci a vyrazili na druhou stranu řeky, na dortík a potom na letiště.",
+   "places": [
+    {
+     "name": "Holy Trinity Church",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Šli jsme okolo tohoto velmi hezkého ruského pravoslavného kostela.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.943,
+     "lng": 24.085,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/wm3r0mn0yhpw-20230217-140226.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Caffeine",
+     "cat": "Kavárna",
+     "time": "",
+     "desc": "Dortíček a ochutnávka likéru, co si vezeme domů, na rozloučenou.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.942,
+     "lng": 24.082,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/dmkobv5aulkq-img-6645.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "University of Latvia Botanical Garden",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Velmi hezký park, ale bohužel jsem ho nevyfotila. My jsme si k němu dali opravdu dlouhou procházku, protože jsme měli čas, ale asi je jednodušší jet autobusem, protože toho po cestě moc není.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.951,
+     "lng": 24.051,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/ohhhnedrrkqx-20230217-120733-001.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/26deyul9usny-5b20dc30-e47d-4a1f-b983-fe3924cfce30.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Victory Park",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Měli jsme ještě dost času, tak jsme dojeli do tohoto parku. Prošli jsme si ho, poseděli chvilku u vody a pozorovali vodní ptáky.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.939,
+     "lng": 24.086
+    },
+    {
+     "name": "Letiště Riga",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 56.9236,
+     "lng": 23.9711
+    }
+   ],
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "EUR": 24.5,
+   "CZK": 1
+  },
+  "actual": [],
+  "days": 5,
+  "nights": 4
+ },
+ "packing": {
+  "groups": [
+   {
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "text": "Letenky"
+     },
+     {
+      "text": "Pojištění"
+     },
+     {
+      "text": "Ubytování"
+     }
+    ]
+   },
+   {
+    "name": "Na sebe",
+    "items": [
+     {
+      "text": "Teplá bunda"
+     },
+     {
+      "text": "Čepice, šála, rukavice"
+     },
+     {
+      "text": "Nepromokavé boty"
+     }
+    ]
+   },
+   {
+    "name": "Do batohu",
+    "items": [
+     {
+      "text": "Batoh v rozměrech příručního zavazadla"
+     },
+     {
+      "text": "Powerbanka"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/l9gd9drc0gez-53f76e54-32b1-479e-a0d7-1bc8a8fb5017.jpg"
+}
