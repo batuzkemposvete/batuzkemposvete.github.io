@@ -108,7 +108,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .count{margin-top:14px;font-size:15px;color:var(--soft)}
 .count b{color:var(--ink);font-family:"Playfair Display",serif;font-size:22px}
 /* upcoming */
-.up{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.up{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .up article{border:1px solid rgba(246,242,234,.3);border-radius:14px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px}
 .up .w{font-size:13px;font-weight:600;color:#E9B993}
 .up h3{color:#F6F2EA}
