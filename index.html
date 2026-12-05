@@ -184,7 +184,7 @@ drawCards();document.getElementById('moreBtn').addEventListener('click',()=>{sho
 const posts=[
  {k:'sea',c:'Z cest · Thajsko · srpen–září 2026',t:'Milý deníčku: Thajsko v číslech',p:'Sloni, had na cestě k vodopádu, bouře na moři a želva George. Pár vtipných momentů z cesty.',u:'/clanky/thajsko-mily-denicku/'},
  {k:'hills',c:'Připravuju · itinerář',t:'Roadtrip Arménií: kláštery a lávaš',p:'Trasa z Jerevanu přes Garni a Geghard až k jezeru Sevan, kde parkovat a kolik stojí vstupy.'},
-  {k:'rice',c:'Z cest · Vietnam · rozpočet',t:'Kolik nás doopravdy stál Vietnam',p:'26 dní, 47 tisíc na osobu i s letenkou a očkováním. Kam šly peníze a kde bych příště ušetřila.',u:'/clanky/kolik-stal-vietnam/'}
+  {k:'rice',c:'Z cest · Vietnam · rozpočet',t:'Kolik nás doopravdy stál Vietnam',p:'26 dní, 47 tisíc na osobu i s letenkou a očkováním. Kam šly peníze, kde bych ušetřila a pár historek navíc.',u:'/clanky/kolik-stal-vietnam/'}
 ];
 document.getElementById('posts').innerHTML=`<a class="post big" href="${posts[0].u}">${scene(posts[0].k,300)}<div class="b"><span class="k">${esc(posts[0].c)}</span><h3>${esc(posts[0].t)}</h3><p>${esc(posts[0].p)}</p></div></a><div class="side">${posts.slice(1).map(x=>{const tg=x.u?'a':'div';return `<${tg} class="post"${x.u?` href="${x.u}"`:''}>${scene(x.k,220)}<div class="b"><span class="k">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div></${tg}>`}).join('')}</div>`;
 const up=[
