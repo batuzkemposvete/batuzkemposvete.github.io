@@ -59,9 +59,15 @@ for i, day in enumerate(days):
         if p.get("time"): meta.append(f'<span>{E(p["time"])}</span>')
         tip = f'<p class="tip"><b>Tip:</b> {linkify(p["tip"])}</p>' if p.get("tip") else ""
         desc = paras(p.get("desc"))
+        phs = p.get("photos") or []
+        gal = ""
+        if phs:
+            gal = '<div class="ph-g n%d">' % min(len(phs),3) + "".join(
+                f'<button type="button" class="ph-i {x.get("o","P")}" data-full="{E(x["u"])}?width=1600" aria-label="Fotka: {E(p["name"])}">'
+                f'<img src="{E(x["u"])}?width=700" alt="{E(p["name"])}" loading="lazy" decoding="async"></button>' for x in phs[:3]) + "</div>"
         items.append(
             f'<li><div class="ph"><h4>{E(p["name"])}</h4><span class="cat">{E(p.get("cat",""))}</span></div>'
-            f'{desc}{tip}{"<div class=meta>"+"".join(meta)+"</div>" if meta else ""}</li>')
+            f'{desc}{tip}{gal}{"<div class=meta>"+"".join(meta)+"</div>" if meta else ""}</li>')
     stay = f'<span class="stay">Spíme: {E(day["stay"])}</span>' if day.get("stay") else ""
     day_html.append(f'''<section class="day" id="den-{i+1}">
  <div class="dh"><span class="dn">{E(day["label"])}</span><span class="dd">{E(day["date"])}</span>{stay}</div>
@@ -124,7 +130,7 @@ page = f'''<!DOCTYPE html>
 </header>
 
 <main class="itin">
-<section class="band art-hero">
+<section class="band art-hero{' has-photo' if d.get('hero') else ''}"{f' style="--hero:url({E(d["hero"])}?width=1800)"' if d.get('hero') else ''}>
  <div class="wrap">
   <span class="k">{E(kicker)}</span>
   <h1><span class="ns-h">next stop.</span> {E(title)}</h1>
@@ -188,6 +194,12 @@ page = f'''<!DOCTYPE html>
  </div>
 </footer>
 
+<dialog id="lb" aria-label="Fotka"><button type="button" class="lb-x" aria-label="Zavřít">×</button><img alt=""></dialog>
+<script>
+{{const lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.addEventListener('click',e=>{{const b=e.target.closest('.ph-i');if(b){{im.src=b.dataset.full;im.alt=b.getAttribute('aria-label');lb.showModal();}}}});
+lb.addEventListener('click',e=>{{if(e.target!==im)lb.close();}});}}
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {{
