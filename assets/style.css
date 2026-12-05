@@ -139,7 +139,8 @@ footer nav{gap:4px 18px}
  .cards{grid-template-columns:1fr}.up{grid-template-columns:1fr}#map{height:380px}
  .side .post{flex-direction:column}.side .post svg{width:100%;height:140px}
 }
-@media(prefers-reduced-motion:no-preference){.plane-fly{animation:fly 2.4s cubic-bezier(.3,.6,.3,1) both}@keyframes fly{from{offset-distance:0%}to{offset-distance:100%}}}
+.plane-fly{transition:offset-distance .25s linear}
+.polaroid{cursor:pointer}.polaroid:hover .pf{fill:#fff}
 
 /* article */
 .art-hero{background:var(--olive);color:var(--ivory)}
@@ -244,3 +245,9 @@ a.trip:hover{transform:translateY(-3px)}
 .ph-g.n1:has(.ph-i.P){max-width:240px}
 .ph-g.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:600px){.ph-g.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tphoto{position:relative;height:150px;overflow:hidden;background:#D8C5B3}
+.tphoto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.tphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,51,41,.38),rgba(43,51,41,0) 55%)}
+.tphoto svg{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.tphoto .tplane{inset:auto;top:6px;right:22px;width:24px;height:24px;color:#FFFDF8;transform:rotate(-12deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+a.trip:hover .tphoto img{transform:scale(1.05)}

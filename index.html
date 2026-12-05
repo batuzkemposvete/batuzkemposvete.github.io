@@ -58,7 +58,7 @@
   <path d="M0 560 Q300 540 600 556 T1200 548 V760 H0z" fill="#B7B3A0" opacity=".55"/>
   <rect y="560" width="1200" height="200" fill="url(#sea)"/>
   <g fill="#F3D2B2" opacity=".55"><rect x="760" y="580" width="200" height="3" rx="2"/><rect x="800" y="600" width="120" height="3" rx="2"/><rect x="830" y="622" width="70" height="3" rx="2"/></g>
-  <!-- cliff with town -->
+  <!-- cliff with travel photos -->
   <path d="M1200 360 C1120 370 1060 420 1020 470 C990 510 960 540 930 570 L1200 600z" fill="#5A4A3E"/>
   <path d="M1200 360 C1150 366 1110 392 1080 420 L1200 440z" fill="#6E5A4A"/>
   <g id="town"></g>
@@ -70,7 +70,7 @@
   <!-- route -->
   <path id="route" d="M640 330 C760 220 900 300 980 230 S1110 120 1160 150" fill="none" stroke="#3C4A39" stroke-width="2.4" stroke-dasharray="7 9" stroke-linecap="round" opacity=".75"/>
   <use href="#pin" x="626" y="300" width="28" height="35" style="color:#B87E60"/>
-  <g class="plane-fly" style="offset-path:path('M640 330 C760 220 900 300 980 230 S1110 120 1160 150');offset-rotate:auto;offset-distance:100%"><use href="#plane" x="-18" y="-18" width="36" height="36" style="color:#3C4A39"/></g>
+  <g class="plane-fly" style="offset-path:path('M640 330 C760 220 900 300 980 230 S1110 120 1160 150');offset-rotate:auto;offset-distance:0%"><use href="#plane" x="-18" y="-18" width="36" height="36" style="color:#3C4A39"/></g>
   <text x="700" y="410" font-family="Allura, cursive" font-size="40" fill="#5A4A3E" opacity=".85">next stop…</text>
  </svg>
 </section>
@@ -167,18 +167,19 @@ const scene=(k,h)=>{
 const trips=[
  ['hills','Arménie','Roadtrip autem · 6 dní · listopad 2026',['Kláštery','Garni a Geghard','Sevan','Kurz vaření']],
  ['rice','Vietnam','26 dní · srpen–září 2025',['Ha Long','Rýžové terasy','Street food','Rozpočet']],
- ['hills','Polské Krkonoše','4 dny · červenec 2025',['Vodopády','Szrenica','Wellness'],'/itinerare/polsko-2025/'],
- ['city','Londýn','Prodloužený víkend · únor 2025',['Trhy','Muzea','Útrata'],'/itinerare/londyn-2025/'],
- ['sea','Balkán','Autem · 13 dní · září 2024',['Sarajevo','Kotor','Albánie','Ohrid'],'/itinerare/balkan-2024/'],
- ['city','Gdaňsk','Víkend · listopad 2023',['Gdaňsk','Gdyně','Sopoty'],'/itinerare/gdansk-2023/'],
- ['sea','Řím a Malta','12 dní · srpen–září 2023',['Gozo','Mdina','Katakomby','Pláže'],'/itinerare/rim-malta-2023/'],
- ['city','Severní Itálie','7 dní · srpen 2023',['Bergamo','Lago di Como','Turín','Janov'],'/itinerare/severni-italie-2023/'],
- ['city','Riga','5 dní · únor 2023',['Muzea','Kavárny'],'/itinerare/riga-2023/'],
- ['sea','Švédsko','4 dny · leden 2023',['Göteborg','Souostroví','Stockholm'],'/itinerare/svedsko-2023/'],
- ['city','Kodaň','5 dní · červen 2022',['Copenhagen Card','Tivoli'],'/itinerare/kodan-2022/']
-].map(([k,t,d,tags,u])=>({k,t:'Next stop: '+t,d,tags,u,s:u?'Otevřít itinerář →':'Itinerář připravuju'})).sort((a,b)=>!!b.u-!!a.u);
+ ['hills','Polské Krkonoše','4 dny · červenec 2025',['Vodopády','Szrenica','Wellness'],'/itinerare/polsko-2025/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vzfnnc2me9m6-img-0075.JPEG'],
+ ['city','Londýn','Prodloužený víkend · únor 2025',['Trhy','Muzea','Útrata'],'/itinerare/londyn-2025/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0wm5umdkq8x6-20250208-091708.jpg'],
+ ['sea','Balkán','Autem · 13 dní · září 2024',['Sarajevo','Kotor','Albánie','Ohrid'],'/itinerare/balkan-2024/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vffjj57atdka-r-5edc85c7-bd55-494b-9c61-f772afe452f0-1910-000000bfe8dc773b.jpg'],
+ ['city','Gdaňsk','Víkend · listopad 2023',['Gdaňsk','Gdyně','Sopoty'],'/itinerare/gdansk-2023/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/23vpyny47x2u-20231119-120653.jpg'],
+ ['sea','Řím a Malta','12 dní · srpen–září 2023',['Gozo','Mdina','Katakomby','Pláže'],'/itinerare/rim-malta-2023/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-08-07/548229/egja20fiudkq-90526e1c-0999-4acd-9245-2a1a1d2f83d3.jpg'],
+ ['city','Severní Itálie','7 dní · srpen 2023',['Bergamo','Lago di Como','Turín','Janov'],'/itinerare/severni-italie-2023/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/yrjxofw51i9o-20230804-102305.jpg'],
+ ['city','Riga','5 dní · únor 2023',['Muzea','Kavárny'],'/itinerare/riga-2023/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/l9gd9drc0gez-53f76e54-32b1-479e-a0d7-1bc8a8fb5017.jpg'],
+ ['sea','Švédsko','4 dny · leden 2023',['Göteborg','Souostroví','Stockholm'],'/itinerare/svedsko-2023/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/2gvsju8wtg0z-img-6118.JPEG'],
+ ['city','Kodaň','5 dní · červen 2022',['Copenhagen Card','Tivoli'],'/itinerare/kodan-2022/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/324210/i7hkz51fpj6o-img-2280.JPEG']
+].map(([k,t,d,tags,u,ph])=>({k,t:'Next stop: '+t,d,tags,u,ph,s:u?'Otevřít itinerář →':'Itinerář připravuju'})).sort((a,b)=>!!b.u-!!a.u);
+const photoScene=(src,alt)=>`<div class="tphoto"><img src="${src}?width=700" alt="${esc(alt.replace('Next stop: ',''))}" loading="lazy" decoding="async"><svg viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M30 48 C120 12 220 60 360 24" fill="none" stroke="#FFFDF8" stroke-width="1.8" stroke-dasharray="4 6" opacity=".9"/></svg><svg class="tplane" viewBox="0 0 24 24" aria-hidden="true"><use href="#plane"/></svg></div>`;
 const cardsEl=document.getElementById('cards');let showAll=false;
-const drawCards=()=>{cardsEl.innerHTML=trips.slice(0,showAll?trips.length:3).map(x=>{const tag=x.u?'a':'article';return `<${tag} class="trip${x.u?' ready':''}"${x.u?` href="${x.u}"`:''}>${scene(x.k,200)}<div class="b"><span class="k">${esc(x.d)}</span><h3>${esc(x.t)}</h3><ul>${x.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><span class="soon">${esc(x.s)}</span></div></${tag}>`}).join('');document.getElementById('moreBtn').textContent=showAll?'Zobrazit méně':'Zobrazit všech '+trips.length+' cest';};
+const drawCards=()=>{cardsEl.innerHTML=trips.slice(0,showAll?trips.length:3).map(x=>{const tag=x.u?'a':'article';return `<${tag} class="trip${x.u?' ready':''}"${x.u?` href="${x.u}"`:''}>${x.ph?photoScene(x.ph,x.t):scene(x.k,200)}<div class="b"><span class="k">${esc(x.d)}</span><h3>${esc(x.t)}</h3><ul>${x.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><span class="soon">${esc(x.s)}</span></div></${tag}>`}).join('');document.getElementById('moreBtn').textContent=showAll?'Zobrazit méně':'Zobrazit všech '+trips.length+' cest';};
 drawCards();document.getElementById('moreBtn').addEventListener('click',()=>{showAll=!showAll;drawCards();});
 const posts=[
  {k:'sea',c:'Z cest · Thajsko · srpen–září 2026',t:'Milý deníčku: Thajsko v číslech',p:'Sloni, had na cestě k vodopádu, bouře na moři a želva George. Pár vtipných momentů z cesty.',u:'/clanky/thajsko-mily-denicku/'},
@@ -207,11 +208,23 @@ if(window.L){
  show(-1);
  legend.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;legend.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show(+b.dataset.i);});
 }else{document.getElementById('map').innerHTML='<p style="padding:24px">Mapa se zobrazí na webu.</p>';}
-// town on the cliff in the hero
-const town=document.getElementById('town');let s=7,h='';
-const rnd=()=>(s=s*16807%2147483647)/2147483647;
-for(let i=0;i<14;i++){const x=1000+i*15+rnd()*8,y=420+(13-i)*-4+rnd()*20+Math.max(0,(1040-x))*.9,w=16+rnd()*14,hh=14+rnd()*18;h+=`<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="${rnd()>.5?'#EFE2D0':'#D8C5B3'}"/><rect x="${x+4}" y="${y+5}" width="4" height="5" fill="#5A4A3E" opacity=".6"/>`}
-town.innerHTML=h;
+// travel photos on the cliff in the hero (3 random ones on each visit)
+const HP=[["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/wqcv5om7gd5f-r-5ee65cd1-8bcb-489a-bd65-c3f53a022ec7-1910-000000bfefa43919.jpg", "Kotor", "/itinerare/balkan-2024/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-08-07/548229/egja20fiudkq-90526e1c-0999-4acd-9245-2a1a1d2f83d3.jpg", "Malta", "/itinerare/rim-malta-2023/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-19/620472/23vpyny47x2u-20231119-120653.jpg", "Gdaňsk", "/itinerare/gdansk-2023/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/yrjxofw51i9o-20230804-102305.jpg", "Lago di Como", "/itinerare/severni-italie-2023/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vffjj57atdka-r-5edc85c7-bd55-494b-9c61-f772afe452f0-1910-000000bfe8dc773b.jpg", "Černá Hora", "/itinerare/balkan-2024/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-08-07/548229/a0t0e8kgcsj5-img-3809.JPEG", "Gozo", "/itinerare/rim-malta-2023/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-03/756466/0wm5umdkq8x6-20250208-091708.jpg", "Londýn", "/itinerare/londyn-2025/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/506577/l9gd9drc0gez-53f76e54-32b1-479e-a0d7-1bc8a8fb5017.jpg", "Riga", "/itinerare/riga-2023/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vzfnnc2me9m6-img-0075.JPEG", "Krkonoše", "/itinerare/polsko-2025/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/759138/hswfamcp3vbr-img-0302.JPEG", "Švédsko", "/itinerare/svedsko-2023/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/rj1adlcue7gx-r-8f6229b4-83d5-4333-9a6d-bf49a977c510-1910-000000c3d3f3ef23.jpg", "Albánie", "/itinerare/balkan-2024/"], ["https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-08-06/548229/6hv7nkwgwyte-2e2a3a1e-cdd1-49aa-b3dd-66d7cebad3b0.jpg", "Řím", "/itinerare/rim-malta-2023/"]];
+const town=document.getElementById('town');
+{const pick=HP.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).slice(0,3).map(x=>x[1]);
+ const pos=[[925,300,-7],[1062,282,6],[990,448,3]];
+ town.innerHTML=pick.map((p,i)=>{const [x,y,r]=pos[i];return `<a href="${p[2]}" class="polaroid"><g transform="rotate(${r} ${x+62} ${y+70})"><rect x="${x+3}" y="${y+5}" width="124" height="146" rx="3" fill="#2B3329" opacity=".18"/><rect class="pf" x="${x}" y="${y}" width="124" height="146" rx="3" fill="#FFFDF8"/><image href="${p[0]}?width=400" x="${x+8}" y="${y+8}" width="108" height="108" preserveAspectRatio="xMidYMid slice"/><text x="${x+62}" y="${y+136}" text-anchor="middle" font-family="Allura, cursive" font-size="22" fill="#5A4A3E">${p[1]}</text></g></a>`}).join('');}
+// plane follows scrolling along the dashed route, both ways
+{const plane=document.querySelector('.plane-fly'),scene=document.querySelector('.hero .scene');
+ if(plane&&scene&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let last=scrollY,ticking=false;
+  const upd=()=>{ticking=false;const r=scene.getBoundingClientRect(),top=r.top+scrollY,vh=innerHeight;
+   const s0=Math.max(0,top-vh*.6),s1=top+r.height*.8,p=Math.min(1,Math.max(0,(scrollY-s0)/(s1-s0)));
+   plane.style.offsetDistance=(p*100).toFixed(2)+'%';
+   if(scrollY!==last){plane.style.offsetRotate=scrollY<last?'auto 180deg':'auto';last=scrollY;}};
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(upd);}},{passive:true});
+  addEventListener('resize',upd);upd();}}
+
 }
 </script>
 </body>
