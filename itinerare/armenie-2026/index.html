@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itinerář Arménie 2026 | Po vlastní ose</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Itinerář Arménie 2026 po dnech: 6 dní, mapa, skutečná útrata, praktické tipy a co sbalit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 30%22%3E%3Cpath fill=%22%23B87E60%22 d=%22M12 1C6.2 1 1.8 5.4 1.8 11c0 7.4 9 16.6 9.4 17 .4.4 1.1.4 1.5 0 .4-.4 9.5-9.6 9.5-17C22.2 5.4 17.8 1 12 1zm0 14.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8z%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="/assets/style.css?v=20261205b">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 11.2c.9.2.9 1.4 0 1.6l-5.8 1.1-4.6 6.6c-.3.4-.7.6-1.2.6H8.8l2.3-7-4.8.7-1.7 2.2H3.3l1-3.7-1-3.7h1.3l1.7 2.2 4.8.7-2.3-7h1.1c.5 0 .9.2 1.2.6l4.6 6.6z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 30"><path fill="currentColor" d="M12 1C6.2 1 1.8 5.4 1.8 11c0 7.4 9 16.6 9.4 17 .4.4 1.1.4 1.5 0 .4-.4 9.5-9.6 9.5-17C22.2 5.4 17.8 1 12 1zm0 14.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/></symbol>
+ </defs>
+</svg>
+
+<header>
+ <div class="bar">
+  <a class="logo" href="/" aria-label="Po vlastní ose, úvod">
+   <svg viewBox="0 0 220 64" role="img"><title>po vlastní ose.</title>
+    <path d="M18 24 C 40 2, 90 4, 120 14 S 170 20, 188 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" opacity=".7"/>
+    <use href="#pin" x="10" y="12" width="14" height="17" style="color:var(--terra)"/>
+    <use href="#plane" x="184" y="0" width="20" height="20" transform="rotate(-14 194 10)"/>
+    <text x="0" y="52" font-family="Playfair Display, Georgia, serif" font-size="30" font-weight="500" fill="currentColor">po vlastní ose.</text>
+   </svg>
+  </a>
+  <nav class="main" aria-label="Hlavní menu">
+   <a href="/#proc">Proč plán</a><a href="/#itinerare">Itineráře</a><a href="/#blog">Blog</a><a href="/#mista">Navštívená místa</a><a href="/#o-mne">O mně</a>
+   <a class="btn" href="/#itinerare">Next stop</a>
+  </nav>
+ </div>
+</header>
+
+<main class="itin">
+<section class="band art-hero">
+ <div class="wrap">
+  <span class="k">Itinerář · Arménie · listopad 2026</span>
+  <h1><span class="ns-h">next stop.</span> Arménie 2026</h1>
+  <p>13.–18. 11. 2026 · Jerevan, dva dny autem: Sevan a Dilidžan, Garni a Chor Virap</p>
+  <div class="kf">
+   <div><b>6</b><span>dní</span></div>
+   <div><b>5</b><span>nocí</span></div>
+   <div><b>27</b><span>míst</span></div>
+   
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="art">
+  <span class="hand">Jak to celé bylo</span>
+  <p>Šest dní v Arménii. Jerevan jsme prošli pěšky a na dva dny jsme si půjčili auto, jednou k jezeru Sevan a do Dilidžanu a podruhé ke Garni, Geghardu a Chor Virapu.</p>
+  <h2>Trasa a přespání</h2>
+  <ol class="route"><li><b>Time Hotel &amp; Tours, Jerevan</b><small>5 nocí</small></li></ol>
+ </div>
+</section>
+
+<section class="band mapband">
+ <div class="wrap">
+  <div class="maphead"><h2>Mapa všech míst</h2><p>Klikni na den a mapa ukáže jen jeho místa.</p></div>
+  <div class="daybtns" id="dayBtns"></div>
+  <div id="map" class="itmap" role="region" aria-label="Mapa míst z itineráře"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="itin-grid">
+  <nav class="toc" aria-label="Dny"><span class="hand">Po dnech</span><a href="#den-1"><b>1</b><span>Přílet a hledání postele</span></a><a href="#den-2"><b>2</b><span>Centrum Jerevanu pěšky</span></a><a href="#den-3"><b>3</b><span>Jerevan a zařizování auta</span></a><a href="#den-4"><b>4</b><span>Sevan a Dilidžan autem</span></a><a href="#den-5"><b>5</b><span>Garni, Geghard a Chor Virap v mlze</span></a><a href="#den-6"><b>6</b><span>Odlet domů</span></a></nav>
+  <div class="days">
+   <section class="day" id="den-1">
+ <div class="dh"><span class="dn">Den 1</span><span class="dd">Pá 13. 11. 2026</span><span class="stay">Spíme: Time Hotel &amp; Tours, Jerevan</span></div>
+ <h3>Přílet a hledání postele</h3>
+ <div class="dintro"><p>Přiletěli jsme a jeli taxíkem asi hodinu a půl z letiště, pak jsme nemohli najít hotel. Potom, co jsme ho konečně našli, tam nikdo na recepci nebyl a nemohli jsme se dostat dovnitř. Když už konečně paní přišla, mluvila jen arménsky a rusky a nemohli jsme se s ní domluvit. Snažila se nám říct, že nás může dát do jiného hotelu, ale oni nemají volno, tak jsme rezervaci zrušili a šli jsme hledat jiný hotel.</p><p>Narazili jsme na nějaký, co byl nakonec úplně v pohodě, a když jsme tam čekali, dal nám pán víno. Potom jsme konečně šli najít něco k snědku a ještě se trošku podívat po centru a najít pití.</p></div>
+ <button class="showmap" type="button" data-day="0">Ukázat den na mapě</button>
+ <ol class="pl"><li><div class="ph"><h4>Letiště Zvartnoc</h4><span class="cat">Doprava</span></div></li><li><div class="ph"><h4>Time Hotel &amp; Tours</h4><span class="cat">Ubytování</span></div></li><li><div class="ph"><h4>Mer Taghe</h4><span class="cat">Jídlo</span></div><p>Šli jsme na jerevanskou večeři do této restaurace.</p></li></ol>
+</section><section class="day" id="den-2">
+ <div class="dh"><span class="dn">Den 2</span><span class="dd">So 14. 11. 2026</span><span class="stay">Spíme: Time Hotel &amp; Tours, Jerevan</span></div>
+ <h3>Centrum Jerevanu pěšky</h3>
+ <div class="dintro"><p>Druhý den jsme byli po centru se projít a zařídit auto na další den. Chtěli jsme se alespoň jednu stanici projet metrem, zajímalo nás, jak vypadá.</p></div>
+ <button class="showmap" type="button" data-day="1">Ukázat den na mapě</button>
+ <ol class="pl"><li><div class="ph"><h4>Kostel Katoghike (Svaté Matky Boží)</h4><span class="cat">Kostel</span></div></li><li><div class="ph"><h4>Kaskáda</h4><span class="cat">Výhled</span></div></li><li><div class="ph"><h4>Yerevan View Point</h4><span class="cat">Výhled</span></div></li><li><div class="ph"><h4>Náměstí Charlese Aznavoura</h4><span class="cat">Město</span></div></li><li><div class="ph"><h4>Made in Armenia</h4><span class="cat">Trh</span></div></li><li><div class="ph"><h4>Náměstí Republiky</h4><span class="cat">Město</span></div></li><li><div class="ph"><h4>Vernisáž</h4><span class="cat">Trh</span></div></li><li><div class="ph"><h4>Metro Jerevan</h4><span class="cat">Doprava</span></div></li><li><div class="ph"><h4>Tržnice GUM (Food market)</h4><span class="cat">Trh</span></div></li></ol>
+</section><section class="day" id="den-3">
+ <div class="dh"><span class="dn">Den 3</span><span class="dd">Ne 15. 11. 2026</span><span class="stay">Spíme: Time Hotel &amp; Tours, Jerevan</span></div>
+ <h3>Jerevan a zařizování auta</h3>
+ <div class="dintro"><p>Zařizovali jsme auto a zbytek dne doplníme podle fotek.</p></div>
+ <button class="showmap" type="button" data-day="2">Ukázat den na mapě</button>
+ <ol class="pl"><li><div class="ph"><h4>Historické muzeum Arménie</h4><span class="cat">Muzeum</span></div></li></ol>
+</section><section class="day" id="den-4">
+ <div class="dh"><span class="dn">Den 4</span><span class="dd">Po 16. 11. 2026</span><span class="stay">Spíme: Time Hotel &amp; Tours, Jerevan</span></div>
+ <h3>Sevan a Dilidžan autem</h3>
+ <div class="dintro"><p>Čtvrtý den jsme měli auto a jeli na výlet k jezeru Sevan a do Dilidžanu.</p></div>
+ <button class="showmap" type="button" data-day="3">Ukázat den na mapě</button>
+ <ol class="pl"><li><div class="ph"><h4>Sevanavank</h4><span class="cat">Kostel</span></div></li><li><div class="ph"><h4>Matosavank</h4><span class="cat">Kostel</span></div></li><li><div class="ph"><h4>Skrytý vodopád</h4><span class="cat">Vodopád</span></div></li><li><div class="ph"><h4>Klášter Haghartsin</h4><span class="cat">Kostel</span></div></li><li><div class="ph"><h4>Starý Dilidžan</h4><span class="cat">Město</span></div></li><li><div class="ph"><h4>Pevnost Hatis</h4><span class="cat">Památka</span></div></li></ol>
+</section><section class="day" id="den-5">
+ <div class="dh"><span class="dn">Den 5</span><span class="dd">Út 17. 11. 2026</span><span class="stay">Spíme: Time Hotel &amp; Tours, Jerevan</span></div>
+ <h3>Garni, Geghard a Chor Virap v mlze</h3>
+ <div class="dintro"><p>Pátý den byla hrozná mlha všude a stále a horu Ararat jsme vůbec neviděli, ale jeli jsme na další výlet.</p><p>Pak jsme dojeli, vrátili auto, šli ponakupovat, najíst se a sbalit se.</p></div>
+ <button class="showmap" type="button" data-day="4">Ukázat den na mapě</button>
+ <ol class="pl"><li><div class="ph"><h4>Charencův oblouk</h4><span class="cat">Výhled</span></div><p>Nic jsme neviděli, protože mlha :(</p></li><li><div class="ph"><h4>Chrám Garni</h4><span class="cat">Památka</span></div></li><li><div class="ph"><h4>Symfonie kamenů</h4><span class="cat">Příroda</span></div><p>Tady byli mega roztomilí pejsci.</p></li><li><div class="ph"><h4>Klášter Havuts Tar</h4><span class="cat">Kostel</span></div></li><li><div class="ph"><h4>Klášter Geghard</h4><span class="cat">Kostel</span></div></li><li><div class="ph"><h4>Vyhlídka na Azatskou nádrž</h4><span class="cat">Výhled</span></div></li><li><div class="ph"><h4>Chor Virap</h4><span class="cat">Kostel</span></div></li></ol>
+</section><section class="day" id="den-6">
+ <div class="dh"><span class="dn">Den 6</span><span class="dd">St 18. 11. 2026</span></div>
+ <h3>Odlet domů</h3>
+ <div class="dintro"><p>Brzo ráno jsme jeli na letiště a letěli domů.</p></div>
+ <button class="showmap" type="button" data-day="5">Ukázat den na mapě</button>
+ <ol class="pl"><li><div class="ph"><h4>Letiště Zvartnoc</h4><span class="cat">Doprava</span></div></li></ol>
+</section>
+  </div>
+ </div>
+</section>
+
+<section class="band tips">
+ <div class="art">
+  <span class="hand">Co bych chtěla vědět předem</span>
+  <h2 style="margin-top:0">Praktické tipy</h2>
+  
+  
+  <h2>Co sbalit a zařídit</h2>
+  <div class="pack"></div>
+  <a class="btn ghost back" href="/#itinerare">Zpět na všechny itineráře</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="logo" href="/" aria-label="Po vlastní ose, úvod"><svg viewBox="0 0 220 64"><use href="#pin" x="10" y="12" width="14" height="17" style="color:var(--terra)"/><path d="M18 24 C 40 2, 90 4, 120 14 S 170 20, 188 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" opacity=".7"/><use href="#plane" x="184" y="0" width="20" height="20"/><text x="0" y="52" font-family="Playfair Display, Georgia, serif" font-size="30" fill="currentColor">po vlastní ose.</text></svg></a>
+  <nav aria-label="Patička"><a href="/#itinerare">Itineráře</a><a href="/#blog">Blog</a><a href="/#mista">Navštívená místa</a><a href="/#o-mne">O mně</a><a href="https://www.instagram.com/m_pankovaa/">Instagram</a></nav>
+  <span>© 2026 Po vlastní ose · Více zážitků. Méně plánování.</span>
+ </div>
+</footer>
+
+<dialog id="lb" aria-label="Fotka"><button type="button" class="lb-x" aria-label="Zavřít">×</button><img alt=""></dialog>
+<script>
+{const lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.addEventListener('click',e=>{const b=e.target.closest('.ph-i');if(b){im.src=b.dataset.full;im.alt=b.getAttribute('aria-label');lb.showModal();}});
+lb.addEventListener('click',e=>{if(e.target!==im)lb.close();});}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const P=[[40.1473, 44.3959, "Letiště Zvartnoc", 0], [40.18309, 44.52115, "Time Hotel & Tours", 0], [40.18315, 44.51602, "Mer Taghe", 0], [40.1797, 44.5106, "Kostel Katoghike (Svaté Matky Boží)", 1], [40.1913, 44.5153, "Kaskáda", 1], [40.1952, 44.5163, "Yerevan View Point", 1], [40.1828, 44.5107, "Náměstí Charlese Aznavoura", 1], [40.1812, 44.5162, "Made in Armenia", 1], [40.1777, 44.5126, "Náměstí Republiky", 1], [40.1766, 44.518, "Vernisáž", 1], [40.1772, 44.5145, "Metro Jerevan", 1], [40.1735, 44.5175, "Tržnice GUM (Food market)", 1], [40.1785, 44.5132, "Historické muzeum Arménie", 2], [40.565, 45.011, "Sevanavank", 3], [40.7495, 44.902, "Matosavank", 3], [40.797, 44.887, "Skrytý vodopád", 3], [40.8017, 44.8903, "Klášter Haghartsin", 3], [40.742, 44.864, "Starý Dilidžan", 3], [40.336, 44.637, "Pevnost Hatis", 3], [40.1736, 44.6367, "Charencův oblouk", 4], [40.1123, 44.7302, "Chrám Garni", 4], [40.1088, 44.7344, "Symfonie kamenů", 4], [40.1265, 44.7547, "Klášter Havuts Tar", 4], [40.1406, 44.818, "Klášter Geghard", 4], [40.062, 44.623, "Vyhlídka na Azatskou nádrž", 4], [39.8784, 44.5762, "Chor Virap", 4], [40.1473, 44.3959, "Letiště Zvartnoc", 5]];
+const D=["Den 1: Přílet a hledání postele", "Den 2: Centrum Jerevanu pěšky", "Den 3: Jerevan a zařizování auta", "Den 4: Sevan a Dilidžan autem", "Den 5: Garni, Geghard a Chor Virap v mlze", "Den 6: Odlet domů"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const btns=document.getElementById('dayBtns');
+btns.innerHTML='<button type="button" data-i="-1" aria-pressed="true">Celá cesta</button>'+D.map((n,i)=>`<button type="button" data-i="${i}" aria-pressed="false" title="${esc(n)}">Den ${i+1}</button>`).join('');
+if(window.L){
+ const map=L.map('map',{scrollWheelZoom:false});
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ const layer=L.layerGroup().addTo(map);
+ const show=i=>{layer.clearLayers();const pts=P.filter(x=>i<0||x[3]===i);
+  if(i>=0&&pts.length>1)layer.addLayer(L.polyline(pts.map(x=>[x[0],x[1]]),{color:'#B87E60',weight:2,dashArray:'4 6'}));
+  pts.forEach(([la,ln,n,d])=>layer.addLayer(L.circleMarker([la,ln],{radius:6,color:'#3C4A39',weight:1.5,fillColor:'#B87E60',fillOpacity:.9}).bindPopup(`<b>${esc(n)}</b><br>${esc(D[d])}`)));
+  const med=k=>{const s=pts.map(x=>x[k]).sort((a,b)=>a-b);return s[Math.floor(s.length/2)]};
+  let fit=pts;if(i<0&&pts.length>2){const ml=med(0),mg=med(1);fit=pts.filter(x=>Math.abs(x[0]-ml)<3&&Math.abs(x[1]-mg)<4.5);if(fit.length<2)fit=pts;}
+  if(fit.length)map.fitBounds(fit.map(x=>[x[0],x[1]]),{padding:[30,30],maxZoom:14});
+  btns.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));};
+ // celá cesta: bez letišť v Praze, ať je vidět Řím i Malta
+ show(-1);
+ btns.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i);});
+ document.querySelectorAll('.showmap').forEach(b=>b.addEventListener('click',()=>{show(+b.dataset.day);document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'});}));
+}
+}
+</script>
+</body>
+</html>

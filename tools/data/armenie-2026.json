@@ -1,0 +1,379 @@
+{
+ "title": "Arménie 2026",
+ "dates": "13.–18. 11. 2026",
+ "flights": "Jerevan, dva dny autem: Sevan a Dilidžan, Garni a Chor Virap",
+ "intro": "Šest dní v Arménii. Jerevan jsme prošli pěšky a na dva dny jsme si půjčili auto, jednou k jezeru Sevan a do Dilidžanu a podruhé ke Garni, Geghardu a Chor Virapu.",
+ "notes": "",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "Pá 13. 11. 2026",
+   "title": "Přílet a hledání postele",
+   "stay": "Time Hotel & Tours, Jerevan",
+   "intro": "Přiletěli jsme a jeli taxíkem asi hodinu a půl z letiště, pak jsme nemohli najít hotel. Potom, co jsme ho konečně našli, tam nikdo na recepci nebyl a nemohli jsme se dostat dovnitř. Když už konečně paní přišla, mluvila jen arménsky a rusky a nemohli jsme se s ní domluvit. Snažila se nám říct, že nás může dát do jiného hotelu, ale oni nemají volno, tak jsme rezervaci zrušili a šli jsme hledat jiný hotel.\nNarazili jsme na nějaký, co byl nakonec úplně v pohodě, a když jsme tam čekali, dal nám pán víno. Potom jsme konečně šli najít něco k snědku a ještě se trošku podívat po centru a najít pití.",
+   "places": [
+    {
+     "name": "Letiště Zvartnoc",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1473,
+     "lng": 44.3959
+    },
+    {
+     "name": "Time Hotel & Tours",
+     "cat": "Ubytování",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1830898,
+     "lng": 44.5211537
+    },
+    {
+     "name": "Mer Taghe",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Šli jsme na jerevanskou večeři do této restaurace.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1831522,
+     "lng": 44.5160174
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 2",
+   "date": "So 14. 11. 2026",
+   "title": "Centrum Jerevanu pěšky",
+   "stay": "Time Hotel & Tours, Jerevan",
+   "intro": "Druhý den jsme byli po centru se projít a zařídit auto na další den. Chtěli jsme se alespoň jednu stanici projet metrem, zajímalo nás, jak vypadá.",
+   "places": [
+    {
+     "name": "Kostel Katoghike (Svaté Matky Boží)",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1797,
+     "lng": 44.5106
+    },
+    {
+     "name": "Kaskáda",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1913,
+     "lng": 44.5153
+    },
+    {
+     "name": "Yerevan View Point",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1952,
+     "lng": 44.5163
+    },
+    {
+     "name": "Náměstí Charlese Aznavoura",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1828,
+     "lng": 44.5107
+    },
+    {
+     "name": "Made in Armenia",
+     "cat": "Trh",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1812,
+     "lng": 44.5162
+    },
+    {
+     "name": "Náměstí Republiky",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1777,
+     "lng": 44.5126
+    },
+    {
+     "name": "Vernisáž",
+     "cat": "Trh",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1766,
+     "lng": 44.518
+    },
+    {
+     "name": "Metro Jerevan",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1772,
+     "lng": 44.5145
+    },
+    {
+     "name": "Tržnice GUM (Food market)",
+     "cat": "Trh",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1735,
+     "lng": 44.5175
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 3",
+   "date": "Ne 15. 11. 2026",
+   "title": "Jerevan a zařizování auta",
+   "stay": "Time Hotel & Tours, Jerevan",
+   "intro": "Zařizovali jsme auto a zbytek dne doplníme podle fotek.",
+   "places": [
+    {
+     "name": "Historické muzeum Arménie",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1785,
+     "lng": 44.5132
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 4",
+   "date": "Po 16. 11. 2026",
+   "title": "Sevan a Dilidžan autem",
+   "stay": "Time Hotel & Tours, Jerevan",
+   "intro": "Čtvrtý den jsme měli auto a jeli na výlet k jezeru Sevan a do Dilidžanu.",
+   "places": [
+    {
+     "name": "Sevanavank",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.565,
+     "lng": 45.011
+    },
+    {
+     "name": "Matosavank",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7495,
+     "lng": 44.902
+    },
+    {
+     "name": "Skrytý vodopád",
+     "cat": "Vodopád",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.797,
+     "lng": 44.887
+    },
+    {
+     "name": "Klášter Haghartsin",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.8017,
+     "lng": 44.8903
+    },
+    {
+     "name": "Starý Dilidžan",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.742,
+     "lng": 44.864
+    },
+    {
+     "name": "Pevnost Hatis",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.336,
+     "lng": 44.637
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 5",
+   "date": "Út 17. 11. 2026",
+   "title": "Garni, Geghard a Chor Virap v mlze",
+   "stay": "Time Hotel & Tours, Jerevan",
+   "intro": "Pátý den byla hrozná mlha všude a stále a horu Ararat jsme vůbec neviděli, ale jeli jsme na další výlet.\nPak jsme dojeli, vrátili auto, šli ponakupovat, najíst se a sbalit se.",
+   "places": [
+    {
+     "name": "Charencův oblouk",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Nic jsme neviděli, protože mlha :(",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1736,
+     "lng": 44.6367
+    },
+    {
+     "name": "Chrám Garni",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1123,
+     "lng": 44.7302
+    },
+    {
+     "name": "Symfonie kamenů",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Tady byli mega roztomilí pejsci.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1088,
+     "lng": 44.7344
+    },
+    {
+     "name": "Klášter Havuts Tar",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1265,
+     "lng": 44.7547
+    },
+    {
+     "name": "Klášter Geghard",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1406,
+     "lng": 44.818
+    },
+    {
+     "name": "Vyhlídka na Azatskou nádrž",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.062,
+     "lng": 44.623
+    },
+    {
+     "name": "Chor Virap",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 39.8784,
+     "lng": 44.5762
+    }
+   ],
+   "mapLinks": []
+  },
+  {
+   "label": "Den 6",
+   "date": "St 18. 11. 2026",
+   "title": "Odlet domů",
+   "stay": "",
+   "intro": "Brzo ráno jsme jeli na letiště a letěli domů.",
+   "places": [
+    {
+     "name": "Letiště Zvartnoc",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1473,
+     "lng": 44.3959
+    }
+   ],
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "AMD": 0.055,
+   "CZK": 1
+  },
+  "actual": [],
+  "days": 6,
+  "nights": 5
+ },
+ "packing": {
+  "groups": []
+ }
+}
