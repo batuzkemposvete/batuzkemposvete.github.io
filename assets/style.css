@@ -241,3 +241,4 @@ a.trip:hover{transform:translateY(-3px)}
 #lb::backdrop{background:rgba(20,24,19,.86)}
 #lb img{max-width:94vw;max-height:90vh;display:block;border-radius:10px}
 .lb-x{position:fixed;top:14px;right:18px;font:32px/1 Montserrat,sans-serif;color:#fff;background:none;border:0;cursor:pointer}
+.ph-g.n1:has(.ph-i.P){max-width:240px}
