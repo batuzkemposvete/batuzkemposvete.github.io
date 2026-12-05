@@ -131,6 +131,52 @@
      ]
     },
     {
+     "name": "Opera",
+     "cat": "Architektura",
+     "time": "",
+     "desc": "Národní divadlo opery a baletu Alexandra Spendiarjana, kterému místní říkají prostě Opera. Navrhl ho Alexandr Tamanjan, hlavní architekt moderního Jerevanu, a otevřeno bylo v roce 1933. Pod jednou střechou jsou dva sály, operní a koncertní sál Arama Chačaturjana.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1858,
+     "lng": 44.515,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-35.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-03.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Severní třída",
+     "cat": "Ulice",
+     "time": "",
+     "desc": "Pěší třída mezi operou a náměstím Republiky, dlouhá asi 450 metrů. Tamanjan ji naplánoval už v roce 1924, postavit se ji ale podařilo až po rozpadu Sovětského svazu a otevřená je od roku 2007. Je plná obchodů, kaváren a restaurací.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1823,
+     "lng": 44.5148,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-b06.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-b32.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-b03.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
      "name": "Náměstí Charlese Aznavoura",
      "cat": "Město",
      "time": "",
@@ -182,6 +228,48 @@
      ]
     },
     {
+     "name": "Modrá mešita",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Šíitská mešita z 18. století na Mashtotsově třídě, dnes jediná fungující mešita v Arménii. Za Sovětů v ní bylo muzeum města, koncem 90. let ji opravili s penězi z Íránu. Uvnitř je klidné nádvoří se zahradou, vstup je zdarma.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1786,
+     "lng": 44.5067,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-20.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-08.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-26.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Krytá tržnice (Pak Shuka)",
+     "cat": "Architektura",
+     "time": "",
+     "desc": "Budova s velkým obloukem a zlatou výzdobou naproti Modré mešitě. Krytou tržnici postavili v roce 1952 a za Sovětů to byla jediná tržnice ve městě se střechou. Dnes je uvnitř supermarket Yerevan City, fasáda ale zůstala.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.179,
+     "lng": 44.5073,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-b17.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
      "name": "Vernisáž",
      "cat": "Trh",
      "time": "",
@@ -213,6 +301,52 @@
       },
       {
        "u": "/assets/armenie/jerevan-b00.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Katedrála sv. Řehoře Osvětitele",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Největší katedrála Arménské apoštolské církve, vysvěcená v roce 2001 k 1 700. výročí přijetí křesťanství jako státního náboženství. Jsou v ní uložené ostatky svatého Řehoře Osvětitele. Stojí hned u stanice metra Generál Andranik.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1719,
+     "lng": 44.5169,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-b01.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-b02.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-b10.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-b20.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Socha Vardana Mamikonjana",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Jezdecká socha vojevůdce Vardana Mamikonjana od sochaře Jervanda Kočara z roku 1975 v Kruhovém parku. Vardan vedl Armény v bitvě u Avarajru v roce 451, ve které bojovali za právo zůstat křesťany. Kůň se opírá jen o stylizovaný oblak prachu, takže socha jako by se vznášela.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.1745,
+     "lng": 44.516,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-b26.jpg",
        "o": "P"
       }
      ]
