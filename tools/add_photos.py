@@ -12,7 +12,7 @@ for line in open(photos, encoding="utf-8"):
 used = set()
 for day in d["days"]:
     for p in day["places"]:
-        if p["name"] in ph:
+        if p["name"] in ph and p["name"] not in used:
             p["photos"] = ph[p["name"]]; used.add(p["name"])
         p["name"] = p["name"].strip()
 json.dump(d, open(src, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

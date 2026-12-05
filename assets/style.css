@@ -242,3 +242,5 @@ a.trip:hover{transform:translateY(-3px)}
 #lb img{max-width:94vw;max-height:90vh;display:block;border-radius:10px}
 .lb-x{position:fixed;top:14px;right:18px;font:32px/1 Montserrat,sans-serif;color:#fff;background:none;border:0;cursor:pointer}
 .ph-g.n1:has(.ph-i.P){max-width:240px}
+.ph-g.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:600px){.ph-g.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}

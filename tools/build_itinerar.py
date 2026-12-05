@@ -64,9 +64,9 @@ for i, day in enumerate(days):
         phs = p.get("photos") or []
         gal = ""
         if phs:
-            gal = '<div class="ph-g n%d">' % min(len(phs),3) + "".join(
+            gal = '<div class="ph-g n%d">' % min(len(phs),4) + "".join(
                 f'<button type="button" class="ph-i {x.get("o","P")}" data-full="{E(x["u"])}?width=1600" aria-label="Fotka: {E(p["name"])}">'
-                f'<img src="{E(x["u"])}?width=700" alt="{E(p["name"])}" loading="lazy" decoding="async"></button>' for x in phs[:3]) + "</div>"
+                f'<img src="{E(x["u"])}?width=700" alt="{E(p["name"])}" loading="lazy" decoding="async"></button>' for x in phs[:4]) + "</div>"
         items.append(
             f'<li><div class="ph"><h4>{E(p["name"])}</h4><span class="cat">{E(p.get("cat",""))}</span></div>'
             f'{desc}{tip}{gal}{"<div class=meta>"+"".join(meta)+"</div>" if meta else ""}</li>')

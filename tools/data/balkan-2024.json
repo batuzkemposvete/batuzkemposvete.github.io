@@ -1,0 +1,2930 @@
+{
+ "title": "Balkán 2024",
+ "dates": "2.–14. 9. 2024",
+ "flights": "Autem z Prahy, celkem asi 5 000 km",
+ "intro": "Letos jsme kvůli prázdninové práci potřebovali naplánovat takový výlet, který můžeme ze dne na den uskutečnit nebo zrušit.\nProto jsme se rozhodli, že vyrazíme autem na Balkán. Nejprve jsme uvažovali, že naší cílovou destinací bude Albánie, ale plán se zvrtnul a navštívili jsme spoustu dalších míst.\nCesta byla velmi náročná, moc dlouho jsme nikde nezůstávali a stále byli na cestě, kdybych měla jet znovu, určitě si dám více času na nějaká místa, protože byla krásná. Pro nás to byl spíše takový poznávací výlet, kam se vrátit.\nZávěrem: velmi jsme si to užili, zjistili jsme, že do Albánie k moři bychom znovu nejeli, ovšem těším se, až se vrátíme kvůli horám. Zjistili jsme, že jsme prošvihli Makedonský festival vína, a to se musí v budoucnu určitě napravit.\nCesta byla náročná, hodně jsme jezdili autem, celkem asi 5000 km, bylo těžké všude parkovat a hledat parkování, pokud bych měla jet znovu, tak bych jela buď na delší dobu, nebo bych navštívila méně měst.",
+ "notes": "Hranice: všechny jsme projeli bez dlouhého čekání. Na hranicích Černé hory chtěli techničák od auta.\nKosovo: vjeďte i vyjeďte přes stejný hraniční přechod (my jeli přes Makedonii).\nRegistrace: v Černé Hoře musíte nejdřív zaplatit na poště a pak registrovat v infocentru (jméno a příjmení hostitele a adresa ubytování). V Makedonii se taky hlásí na policii, za nás to udělal hostitel.\nParkování bylo skoro všude stresující, počítejte s placenými parkovišti.\nPláže v Albánii: většinou placená lehátka 15–20 €, veřejných pláží je málo.\nGoogle mapky k místům: Gjirokastër https://maps.app.goo.gl/u4xrP6a4J2CQGxw36 · Balkán bydlení https://maps.app.goo.gl/XAvXMv6zjsStgVWn8",
+ "mapRefs": [
+  {
+   "name": "Sarajevo",
+   "lat": 43.8563,
+   "lng": 18.4131
+  },
+  {
+   "name": "Tirana",
+   "lat": 41.3275,
+   "lng": 19.8187
+  },
+  {
+   "name": "Skopje",
+   "lat": 41.9981,
+   "lng": 21.4254
+  },
+  {
+   "name": "Bělehrad",
+   "lat": 44.8176,
+   "lng": 20.4569
+  }
+ ],
+ "days": [
+  {
+   "id": "9d79blys",
+   "label": "Den 1",
+   "date": "Po 2. 9. 2024",
+   "title": "Praha – Sarajevo",
+   "stay": "Sarajevo",
+   "stayUrl": "https://www.airbnb.cz/rooms/27416756",
+   "places": [
+    {
+     "id": "fk2oih1n",
+     "name": "Praha",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 50.0755,
+     "lng": 14.4378,
+     "done": false
+    },
+    {
+     "id": "w7oz4rge",
+     "name": "Sarajevo",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 43.859,
+     "lng": 18.431,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/z5n8k580w0id-r-5c55b74e-1eef-4e19-bfcc-5b6fc27c9484-1910-000000bf03f69146.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/p0kwg8rvl4xw-r-b9d01301-c801-4625-b82a-b4d4911093f9-1910-000000bf0325686a.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/nqtxq1hgjbjd-r-b388c548-12a3-4f51-b251-d78185dce8d4-1910-000000bf06524d22.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/8wyfelwawvx6-r-0a04f0a7-436a-4581-82ab-969a833a98b7-1910-000000bf0b9212fe.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ve 4:15 jsme vyrazili z Prahy, podle plánu.\nDo Sarajeva jsme dojeli v 16:00 se třemi malými pauzami. Všechny hraniční přechody jsme projeli bez čekání. Po příjezdu jsme se šli projít do centra a hlavně na ćevapi (čevabčiči), hlavně si nezapomenout objednat kajmak, jinak je to velmi suché. Také jsme si stihli rozměnit bosenské marky, kurzy měli ve všech směnárnách podobné.\nBydleli jsme 10 minut pěšky od centra Sarajeva, ubytování jsme měli pěkné i s parkováním, akorát majitel nemluvil anglicky.\nDálniční známky: Slovensko – jednodenní 10 360 HUF (666 Kč), Maďarsko – měsíční 5,5 € (130 Kč).\nMýto: Chorvatsko (A5) – 5,5 € (130 Kč), Bosna a Hercegovina (A1) – 11,7 BAM (160 Kč).",
+   "mapLinks": [
+    "Sarajevo https://maps.app.goo.gl/PQe5aMLTGpiSxLeQ6"
+   ]
+  },
+  {
+   "id": "4thbpssc",
+   "label": "Den 2",
+   "date": "Út 3. 9. 2024",
+   "title": "Jablanica, Mostar a vodopády Kravica",
+   "stay": "Trebinje",
+   "stayUrl": "https://www.airbnb.cz/rooms/802123079377318292",
+   "places": [
+    {
+     "id": "7ppy9wxo",
+     "name": "Jablanica",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 43.6602,
+     "lng": 17.7616,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/qrs8q8xercfc-r-536c623b-442d-4625-90d4-c48de21f3646-1910-000000bf00b30a82.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/w2qw6nd1y53u-r-f64ad600-b8da-4fc2-8831-1669ae75e918-1910-000000bf02d42e5f.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/26sg9xbwiuiw-r-d6351a89-b359-4e54-a711-f942a4d8837e-1910-000000bf07c8db0c.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "8rpaglat",
+     "name": "Mostar",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 43.3373,
+     "lng": 17.815,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/e3j31eqvykp9-r-f77f41c9-6793-423b-b222-ae70ed9c2aa0-1910-000000beffe286cd.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/v8t1l8prlrm6-r-b1cef8b1-c031-4eb8-be3b-56f7e74dd508-1910-000000bf0196d591.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vke154knqnso-r-f75ef0f2-e8bf-47e1-8202-570cb6dc7c23-1910-000000beff0e78a3.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/oa8ky5yk58ik-r-5000121d-fa16-4e0a-ae24-89d8f3714097-1910-000000befea7e0b5.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "nyu21hy5",
+     "name": "Vodopády Kravica",
+     "cat": "Vodopád",
+     "time": "",
+     "desc": "",
+     "parking": "Placené parkoviště, 2 KM/hod",
+     "fee": "20 KM/osoba",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 43.1564,
+     "lng": 17.6083,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/3zdzetch7bro-r-1941ca9e-85e4-4804-8ec3-f03ec8f6e368-1725-000000bd403566d8.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/uc2oqmn20srj-r-4cb51c9b-09b2-4191-8750-f55e4532aad1-1725-000000bd409e4223.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/amv67d1d13cu-r-67a779a4-ef71-4c9b-9ec8-092a9a81e120-1725-000000bd3dbb62de.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ráno jsme se stavili v centru na market (Markale) a koupili jsme si nějaké velmi dobré ovoce, zaparkovali jsme na parkovišti o ulici vedle (Parking Braca Mulic: https://maps.app.goo.gl/Ft4c17STrhNkgEVJA).\nPoté jsme se vymotali ze Sarajeva a vyrazili do Mostaru. Jeli jsme zase po A1 a platili jsme mýto. Cestou jsme zastavili u velmi pěkného jezera Jeblecnica. Dojeli jsme do Mostaru, zaparkovali, došli jsme se podívat na most a na centrum a pak jsme vyrazili k vodopádům Kravica.\nU vodopádu se dá zaparkovat na placeném parkovišti (2 km/hod). Vstup byl 20 km/osoba a šli jsme dolu k vodopádům. Zpátky jsme kopec vyjeli \"vlakem\". Dojeli jsme do Trebinje na ubytování.",
+   "mapLinks": [
+    "Mostar https://maps.app.goo.gl/VPJQmo8jUMuMDom79",
+    "Kravica https://maps.app.goo.gl/kLbhk2yvC1bSD1C77"
+   ]
+  },
+  {
+   "id": "0lgdxke0",
+   "label": "Den 3",
+   "date": "St 4. 9. 2024",
+   "title": "Trebinje, Perast a Kotor",
+   "stay": "Budva",
+   "stayUrl": "https://www.airbnb.cz/rooms/1187481128677704514",
+   "places": [
+    {
+     "id": "ucmdg456",
+     "name": "Trebinje",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.7116,
+     "lng": 18.3442,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/2xy18kvj4m7p-r-54790995-533f-405f-aee7-15ed62944792-1910-000000bff77e2e1b.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/uvz6kqi3j7dx-r-c70533ec-9333-47f0-be25-c8754d763606-1910-000000bff88be833.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/93leepzwksq4-r-c68d8a45-9324-4623-9635-a4d2ff9746c4-1910-000000bff8da4213.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "8v4r0yrs",
+     "name": "Perast",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.4866,
+     "lng": 18.6986,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/elnn37qs7t3c-r-ff4b3aeb-a963-4eaf-ba55-1e101a5ea8f5-1910-000000bff04bc1dc.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "1e1jcn2g",
+     "name": "Kotor",
+     "cat": "Město",
+     "time": "",
+     "desc": "Plavba na lodi z Kotoru (i s koupáním v Blue Lagoon) nás stála 80 € a trvala asi 3 hodiny.",
+     "parking": "https://maps.app.goo.gl/Ne8Ljv5iz73HnZ5u9",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.4247,
+     "lng": 18.7712,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/wqcv5om7gd5f-r-5ee65cd1-8bcb-489a-bd65-c3f53a022ec7-1910-000000bfefa43919.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/iteehozfskzw-r-197f5142-402f-4b89-84eb-b0f30ac58e7c-1910-000000bff1f7f9a5.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/lo696y8bl5q1-r-090591b2-68e6-4bd7-9ac3-3ae7005fa37a-1910-000000bff0ff5a7f.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/i4uohhl5k9m3-r-a7847f75-1582-414e-9445-dc37b9aa8541-1910-000000bfee79454d.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ráno jsme si na doporučení hostitele prošli malé historické centrum Trebinje (i když jsme to neměli v plánu), byl to jen malinký okruh a zatím nejhezčí, co jsme viděli.\nTak za hodinku jsme vyrazili do Kotoru.\nCestou jsme měli 2 hraniční přechody, oba bez větších čekání. Na hranicích Černé hory po nás chtěli techničák od auta.\nV Kotoru bylo hodně aut, dlouho jsme čekali na semaforech a skoro všechna parkoviště byla plná (nakonec jsme zaparkovali tady: https://maps.app.goo.gl/Ne8Ljv5iz73HnZ5u9), šli jsme se podívat do starého města, kde nám všude nabízeli plavbu na lodi, nakonec jsme se rozhodli, že to zkusíme.\nŠli jsme na lodičku, stála nás 80 € a v rámci plavby bylo i koupání v Blue Lagoon, celý zážitek trval asi 3 hodiny.\nPak jsme jeli do Budvy, zaparkovali jsme podle instrukcí k ubytování v řece, ale sjezd na parkoviště byl příkrý a na odření auta, ale ubytování bylo pěkné. Šli jsme se zaregistrovat do infocentra, kde nám bylo řečeno, že nejprve musíme zaplatit na poště a pak se registrovat (hlavně potřebujete jméno, příjmení hostitele a adresu ubytování!).\nPak jsme si koupili nějaké dobrůtky a šli jsme se podívat na pláž.",
+   "mapLinks": [
+    "Trebinje https://maps.app.goo.gl/RXt6TitD1dpWmHtR8",
+    "Kotor https://maps.app.goo.gl/gny75dosAQfLNPsM7"
+   ]
+  },
+  {
+   "id": "lnzosdjq",
+   "label": "Den 4",
+   "date": "Čt 5. 9. 2024",
+   "title": "Sveti Stefan, Podgorica a Shkodër",
+   "stay": "Lezhë",
+   "stayUrl": "",
+   "places": [
+    {
+     "id": "rtve9l64",
+     "name": "Budva",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.2864,
+     "lng": 18.84,
+     "done": false
+    },
+    {
+     "id": "c08k013l",
+     "name": "Sveti Stefan",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.2557,
+     "lng": 18.8913,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vffjj57atdka-r-5edc85c7-bd55-494b-9c61-f772afe452f0-1910-000000bfe8dc773b.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/ed3xadbsgn5w-r-ac8ffb50-e06b-4377-9c49-e2a413305def-1910-000000c1a69de25f.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/eaduaq01o03b-r-dcbbe996-a094-4be1-9c75-9a88ff5a2de5-1910-000000c1a33dc825.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "s3x7cvle",
+     "name": "Podgorica",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.4304,
+     "lng": 19.2594,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/hlh998rg7tse-r-2db4fc81-4fde-48ea-b873-0c9269b71bea-1910-000000c1a976ec8c.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/7h9fq3qo278r-r-38fa10f4-b20b-46e0-908a-61419a6a25b1-1910-000000c1a0f78b76.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/o909l1m5dlga-r-4e3362f2-7ecf-4d61-86ea-4f6ad0daec4b-1910-000000c1a58db9cf.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "zxvodaid",
+     "name": "Vodopad Nijagara",
+     "cat": "Vodopád",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.399,
+     "lng": 19.301,
+     "done": false
+    },
+    {
+     "id": "4qml62dl",
+     "name": "Shkodër",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.0693,
+     "lng": 19.5033,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/wj7m4ym77wzq-r-76002c59-c761-4e07-8752-8b212a5a2c22-1910-000000bfe9a8de9d.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/zleltmito1eg-r-25842f33-ac36-407d-898a-db8d982ff9eb-1910-000000bfea5bc75e.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ráno jsme vstali brzy a jeli rovnou do Podgorici, po cestě jsme se stavili na viewpointu na Svatý Štefan a ještě na druhé zastávce na skadarské lekníny (nebyly rozkvetlé, výhled byl pěkný, ale za tu zajížďku nestál).\nDojeli jsme do Podgorici, tam jsme se na chvilku prošli, protože nás tam nic moc nezaujalo. Dali jsme si snídani a pokračovali jsme přes hranice do Shkodëru, taky tam bylo jen malé centrum, ale našli jsme tam velmi dobrý burger.\nS parkováním to bylo opět trošku stresující, našli jsme ale malinkaté parkoviště u nějakého pána na zahradě.\nJeli jsme přes dvoje hranice, projeli jsme je bez front, čekání a jen s malou kontrolou pasu.\nJeli jsme na naše ubytování do Lezhë. Přivítala nás paní, která mluvila jen italsky, a dozvěděli jsme se, že naše ubytování není k dispozici, ale zařídila nám jiné. Ubytování se nacházelo kousek od pláže, šli jsme se tam mrknout. Pláž byla trošku špinavá, v jedné z restaurací jsme si tam dali pizzu a pivo. Ceny jsou poměrně stejné jako ty naše, občas dražší…",
+   "mapLinks": [
+    "Budva https://maps.app.goo.gl/edKHFVWjUBF6khhq5",
+    "Podgorica https://maps.app.goo.gl/zBy3vGJwPMKh5PWAA",
+    "Shkodër https://maps.app.goo.gl/9yg6AZEn6T9xVjoQ8"
+   ]
+  },
+  {
+   "id": "p6tpyz3e",
+   "label": "Den 5",
+   "date": "Pá 6. 9. 2024",
+   "title": "Tirana a ochutnávka v Abaia Winery",
+   "stay": "Golem",
+   "stayUrl": "https://www.airbnb.cz/rooms/932536547890035604",
+   "places": [
+    {
+     "id": "38qjojzz",
+     "name": "Tirana",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.3275,
+     "lng": 19.8187,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/693036/b164kov1o87v-730756ff-8219-49b5-85b9-a840738bbbdd-41534-00000925ed5e8b28.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/91slnnr85r5k-r-fa586e39-4fe0-41cf-b962-b92a47af11d1-1910-000000bfea052a33.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/jyv1xj15otij-r-570f6d19-4d9b-48c2-aaf9-4b3d8227e54e-1910-000000c1a1ab6e3e.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/j57jxzwbn0yo-r-190b200c-2928-443f-958a-632dc2130b3c-1910-000000c1a8fa2025.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "c7fpbwi4",
+     "name": "Drač",
+     "cat": "Město",
+     "time": "",
+     "desc": "Chtěli jsme navštívit i Drač, ale nakonec jsme ho vynechali.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.3231,
+     "lng": 19.4414,
+     "done": false
+    },
+    {
+     "id": "uhyctg73",
+     "name": "Golem",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.244,
+     "lng": 19.5262,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/utnnjr9bky47-r-7109d4d9-6081-4e48-946b-4de645435e9a-1910-000000c3d35b7486.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/693036/l3840zwu532v-7b3ebe20-420a-4a37-9f65-322646e651f8-41534-00000925fffb2579.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/i37jej2swc13-r-6bd94aee-845c-4949-b74c-72c893396d1c-1910-000000c3cf5a6902.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "id": "0tjog230",
+     "name": "Abaia Winery and Vineyard",
+     "cat": "Jídlo a pití",
+     "time": "",
+     "desc": "Ochutnávku velmi doporučujeme, víno mají dobré, zážitek v podstatě soukromý a mají to i levné. Určitě je lepší ta levnější varianta, i slečna, která nás ochutnávkou prováděla, nám ji doporučila (měli jsme původně zarezervovanou tu dražší). Taxík tam i zpět stál 20 + 20 €.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.239,
+     "lng": 19.577,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/zkjrvelkfn40-r-669f80ae-4e25-43ff-85eb-45bd6243ca7c-1910-000000c1acf3d4db.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/72yd13m7np0l-r-983a1b91-edb2-44c5-aeee-6b9fae78c6ac-1910-000000c199555b55.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/p7ko9hrkp2mz-r-2d473664-c574-48f6-8cf8-39be2c1f4c06-1910-000000c19de0e793.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Dneska jsme měli v plánu takový odpočinkový den, nakonec to nedopadlo. Museli jsme vstát brzy, abychom všechno stihli.\nV 8 ráno jsme vyjeli z ubytování do Tirany, jako první jsme šli na trh. Poté jsme si prošli centrum, dali jsme si zmrzlinu (u náměstí mají drahou) a potom jsme se vrátili zpátky na market, kde jsme si koupili svačinku a magnetek.\nChtěli jsme navštívit i Drač, ale na večer jsme si zarezervovali návštěvu Abaia Winery a předtím jsme se chtěli ještě vykoupat v moři, tak jsme nakonec Drač vynechali a jeli rovnou do Golemu na ubytování.\nSlečna je z Británie, takže mluvila velmi dobře anglicky, doporučila nám nějaká místa a našla nám číslo na taxi.\nPo ubytování jsme se šli vykoupat do moře a jeli jsme na ochutnávku vína v Abaia Winery.",
+   "mapLinks": [
+    "Tirana https://maps.app.goo.gl/U3cAV4BUezpXcode7",
+    "Drač https://maps.app.goo.gl/D2rVZZmbC7kAiNy78"
+   ]
+  },
+  {
+   "id": "4wv5hf1w",
+   "label": "Den 6",
+   "date": "So 7. 9. 2024",
+   "title": "Plameňáci, Vlorë a pláž Dhërmi",
+   "stay": "Sarandë",
+   "stayUrl": "https://www.airbnb.cz/rooms/662853456904211286",
+   "places": [
+    {
+     "id": "d2qi5qkd",
+     "name": "Narta lagoon, bird watching area",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Plameňáky jsme viděli hned na začátku štěrkové cesty, na vyhlídkové místo jsme ani nedojeli.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 40.528,
+     "lng": 19.45,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/hk8d28b3284i-r-64b8b8cc-a620-4bc2-b705-e3f677e8c596-1910-000000c3cd6de00c.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/693036/urwgdux8izy5-img-9834.JPEG",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "jp1xrwlj",
+     "name": "Vlorë",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 40.4661,
+     "lng": 19.4914,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/wjzdxg5wwgvw-r-14b5e5d5-7320-4dd9-9c57-8cbf64464fb2-1910-000000c3cc2d9acb.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/m3obrmik96lj-r-5a1bc8b5-003b-432e-a0bf-6a581f92885f-1910-000000c3c9ce4b51.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/yw0yjh04tick-r-2793e7f1-c9f5-4a81-86fa-6e2d1e93909c-1910-000000c3c5536c11.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/693036/hmlluyvfmuhi-a49abec3-66f4-4239-a8bf-2b6cc04c5742-41534-00000925f35ab036.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "eopa9qmz",
+     "name": "Dhërmi Beach",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Jediná veřejná pláž, na ostatních byla placená lehátka (15–20 €).",
+     "parking": "Všude plno nebo placené 5 €, nakonec jsme stáli u silnice.",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 40.15,
+     "lng": 19.638,
+     "done": false
+    },
+    {
+     "id": "wumtuoxv",
+     "name": "Sarandë",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 39.8756,
+     "lng": 20.005,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/n8zs9w8g2n9r-r-85937e09-0180-411c-86dc-475a4a1d4aa9-1910-000000c3d5325506.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/6mnamlumequl-r-3f21afdd-394e-4e75-978f-09ae22f7a30e-1910-000000c3d049e4d8.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/q6iur93hzdib-r-2b946a61-e82e-40f0-9076-67a3bbb73ef1-1910-000000c3d6386076.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Dnes jsme vyrazili už v 7:30, abychom stihli dojet až do Sarandy.\nPrvní zastávka byla u jezera, jeli jsme koukat na ptáky. Velmi jsem chtěla vidět plameňáky ve volné přírodě.\nPodle fotomapy jsme našli \"cestu\" k ptačí rezervaci, projeli jsme divnými betonovými bloky (velké auto tam pravděpodobně neprojede) a jeli jsme štěrkovitou cestou (s dírami), na vyhlídkové místo jsme ani nedojeli. Protože jsme měli štěstí a celé hejno plameňáků jsme viděli hned na začátku. Otočili jsme se asi po 500 metrech na malém rozšíření jednopruhové silničky a jeli jsme do Vlory.\nCentrum Vlory bylo velmi malé, ale pěkné a měli tam oproti ostatním navštíveným místům levné jídlo.\nPo procházce jsme se sbalili a jeli do Dhërmi na pláž, velmi dlouho jsme hledali parkování, všude bylo plno nebo bylo placené za 5 €. Nakonec jsme zaparkovali u silnice a šli na Dhërmi beach, což je jediná veřejná pláž, na ostatních byla placená lehátka (20–15 €).\nPo vykoupání jsme se jeli ubytovat do centra Sarandë, parkování jsme měli hned u domu.\nChtěli jsme se jít ještě vykoupat a sednout si na pláž, ale v celé Sarandě není snad ani jedna veřejná pláž, kde by člověk nemusel platit za lehátko 20 €. Tak jsme se šli jen projít po pláži a nakonec nám jeden velmi milý pán odpustil poplatky za lehátka a nechal nás u něj bez placení, takže jsme se vykoupali a trošku šnorchlovali.",
+   "mapLinks": [
+    "Vlorë https://maps.app.goo.gl/FrK9Zchj42nD5r7N8",
+    "Sarandë https://maps.app.goo.gl/xtMyQ5rv9SQfR5aP8"
+   ]
+  },
+  {
+   "id": "42aeuw6k",
+   "label": "Den 7",
+   "date": "Ne 8. 9. 2024",
+   "title": "Tajná pláž a paddleboard v Ksamilu",
+   "stay": "Ksamil",
+   "stayUrl": "",
+   "places": [
+    {
+     "id": "ngpzhh01",
+     "name": "Tajná pláž u Sarandë",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Odlehlá pláž bez lidí, asi kilometr pěšky po kozích cestičkách. Šnorchlovali jsme, bylo tam spoustu rybiček a taky hvězdice.",
+     "parking": "https://maps.app.goo.gl/4Z9ZUwhmYsHuo8pN6",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": "",
+     "lng": "",
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/ktyyvf9l80n6-r-7d7f2798-3cd0-4112-a084-59278006edf8-1910-000000c3b8538260.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
+     "id": "lbkjsxvj",
+     "name": "Ksamil",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Paddleboard jsme si půjčili za 25 € na dvě hodiny (v první půjčovně chtěli 20 € na hodinu). Objeli jsme ostrůvky a podívali se na Korfu zblízka.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 39.769,
+     "lng": 20.0,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/rj1adlcue7gx-r-8f6229b4-83d5-4333-9a6d-bf49a977c510-1910-000000c3d3f3ef23.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/mogner4hs47b-r-471376e2-3c1e-4362-a421-2b154f4401ea-1910-000000c3b79604ac.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/ug1d9fuh057m-r-64b8b822-93c0-4f24-a4bb-b3a0e3b2e6d3-1910-000000c3d3a7b910.jpg",
+       "o": "L"
+      }
+     ]
+    }
+   ],
+   "intro": "Večer jsme si našli \"tajnou\" pláž bez lidí, ale velmi odlehlou, a v recenzích jsme se dočetli, že cestu k ní není lehké najít.\nZaparkovali jsme naproti nějakému domu: https://maps.app.goo.gl/4Z9ZUwhmYsHuo8pN6 a vyrazili jsme pěšky asi kilometr na pláž. Vůbec jsme nevěděli, kudy jdeme, a doufali jsme, že někam dojdeme. Cesta vedla po kozích cestičkách, okolo vybydlených, rozbitých a posprejovaných domů, skrz stromečky a keříčky.\nKdyž jsme konečně po té dlouhé cestě došli, tak na pláži nikdo nebyl, byli jsme tam sami a později přišel další pár Čechů. Šnorchlovali jsme, bylo tam spoustu rybiček a taky hvězdice.\nPotom jsme šli zpátky k autu a jeli na ubytování do Ksamilu, ubytovali jsme se, opět se tu opakovala situace s lehátky.\nTentokrát jsme si půjčili paddleboard, na který jsme si vzali věci (měli jsme jen takovou taštičku do vody na doklady, peníze a klíče). V první půjčovně nám nabídl velmi výhodnou nabídku 20 € na hodinu, a když jsme nechtěli, tak 25 € na hodinu za 2 paddleboardy. Tak jsme šli do druhého stánku a tam jsme si ho půjčili za 25 € na dvě hodiny a to nám akorát stačilo. Objeli jsme všechny ostrůvky, zašnorchlovali jsme si daleko od břehu, podívali jsme se na ostrov Korfu zblízka a jeli jsme zpátky.\nCestou z pláže na ubytování jsme viděli rybí restauraci, do které jsme večer zašli. Špagety s mořskými plody byly velmi dobré.",
+   "mapLinks": [
+    "Ksamil https://maps.app.goo.gl/VbCzWiWYKStkmdU98"
+   ]
+  },
+  {
+   "id": "l6p601o9",
+   "label": "Den 8",
+   "date": "Po 9. 9. 2024",
+   "title": "Blue Eye a Berat",
+   "stay": "Berat",
+   "stayUrl": "",
+   "places": [
+    {
+     "id": "dhlw110c",
+     "name": "Blue Eye",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "parking": "Policista posílá auta na parkoviště za 3 €, asi 200 m před ním se dá stát zdarma.",
+     "fee": "0,5 €/osoba",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 39.9237,
+     "lng": 20.1925,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/lch41ycgpa7m-r-42b259d7-0811-453b-a753-849110a9cda4-1910-000000c4a7b884cb.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/an14gl2v0gx8-r-63a98a30-55fd-4124-9b1e-8264b20957ac-1910-000000c4afde511a.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/59mi3sqplq12-r-df3b0505-7b3e-48b5-a41f-4d73f0691e39-1910-000000c4b4cb717a.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "i4aitths",
+     "name": "Berat",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 40.7058,
+     "lng": 19.9522,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/p4lydsy5vwlb-08bd2a76-bbca-49a7-a277-a37cd5a6cb7b-1726682817108.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/jlfdgjyl05u9-1fe2598f-c9c1-4349-973a-42f665175e94-1726682817199.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/he5zxi1tqzho-1726682866684.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Dnes ráno jsme se jeli podívat na Blue Eye. Parkování bylo klasicky zrádné, byl tam policista, který vypadal, jako kdyby si policejní tričko koupil ve stejném krámku jako my magnety, a všechna auta posílal na svoje parkoviště za 3 €, parkování jsme zaplatili, ale dalo se zaparkovat i před parkovištěm asi o 200 m dál zadarmo.\nVstup byl za 0,5 € za jednoho, cestou tam jsme šli po levé straně parku a zpátky po druhé, abychom to obešli dokola a vyšli jsme hned u parkoviště.\nVoda byla velmi pěkná a čistá, což už se nedá říct o okolí vody. Tolik odpadků jsem nikdy neviděla, jak kdyby tam byla skládka.\nVšude byly cedule zákaz plavání, ale lidé se tam stejně koupali. Přijeli jsme tam hned brzy ráno a nebylo tam tolik lidí, ale když jsme odjížděli, tak se nedalo ani zaparkovat.\nPo procházce jsme vyrazili do Beratu, když jsme tam dojeli, naše ubytování ještě nebylo připravené, tak jsme se šli projít do centra. Je to tam malinké, ale domečky jsou pěkné.",
+   "mapLinks": []
+  },
+  {
+   "id": "xo9njce6",
+   "label": "Den 9",
+   "date": "Út 10. 9. 2024",
+   "title": "Vyhlídka v Beratu, sv. Naum a Ohrid",
+   "stay": "Ohrid",
+   "stayUrl": "",
+   "places": [
+    {
+     "id": "cpdditpb",
+     "name": "Vyhlídka v Beratu",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 40.709,
+     "lng": 19.946,
+     "done": false
+    },
+    {
+     "id": "uym1q5yu",
+     "name": "Klášter svatého Nauma",
+     "cat": "Klášter",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 40.9135,
+     "lng": 20.7417,
+     "done": false
+    },
+    {
+     "id": "is7xwalc",
+     "name": "Bay of Bones Museum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Dalo se platit kartou.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.048,
+     "lng": 20.817,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/clonajjl8vd6-r-91cc0c0d-b194-4ce8-a838-7ddb2dadb4a8-1910-000000c4b82c04bb.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/m8i1f1edqwsn-r-89d3f234-6056-4140-ac4b-11eabade0568-1910-000000c49f397698.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/098ikj2bhx5v-r-24b15a91-7a25-48f8-b0eb-adeaff1306b0-1910-000000c4baa5801b.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "0ok1bjl7",
+     "name": "Ohrid",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.1172,
+     "lng": 20.8016,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/101vj5he0ybt-d7ca0c5e-136f-4f7f-ae02-9c4e7621b322-1726682721874.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/vqhfxry2g3ay-86f635eb-f486-497e-9ad5-fc1be8680e18-1726682722001.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/ddfluqzm0o5t-cb9dfb7c-0dd8-4df9-aa47-941c8de17944-1726682721938.jpeg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ráno ještě před odjezdem jsme vyjeli na vyhlídku v Beratu.\nPak jsme jeli do Ohridu, přes hranice jsme opět neměli žádný problém. Jako první jsme jeli do muzea Bay of Bones, ještě jsme neměli rozměněno, ale naštěstí se tam dalo platit kartou.\nPak jsme jeli do centra se ubytovat. Parkování jsme měli celkem daleko od ubytování.\nŠli jsme hledat směnárnu, prošli jsme si centrum a k večeři jsme si našli opět burgery, které byly oproti restauracím v centru za dobrou cenu.\nV Makedonii nebylo tolik odpadků jako v Albánii, tam byly fakt úplně všude.",
+   "mapLinks": [
+    "Berat https://maps.app.goo.gl/u4xrP6a4J2CQGxw36",
+    "Ohrid https://maps.app.goo.gl/XLPZz6mKXnGm35Yv5"
+   ]
+  },
+  {
+   "id": "zpgwafph",
+   "label": "Den 10",
+   "date": "St 11. 9. 2024",
+   "title": "Skopje a jeho tržnice",
+   "stay": "Skopje",
+   "stayUrl": "https://www.airbnb.cz/rooms/1182743899070817751",
+   "places": [
+    {
+     "id": "fpfsjp54",
+     "name": "Skopje",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9981,
+     "lng": 21.4254,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/gdar7isiu6j0-r-8116845e-108e-44ca-859d-eccd17fe938f-2467-000000d5d10dfee6.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/9i0rm3ed7r6a-r-75e9be86-2cc2-4daf-b78f-ce0482f7734a-2467-000000d5d388ded1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/o3ohvjca2ycj-r-a1f746b9-451f-4c1c-abe9-d54674561dd4-2467-000000d5d0312a9e.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ráno jsme jeli z Ohridu do Skopje, kde jsme se prošli po centru, hodně času jsme strávili na místních tržnicích, nakoupili jsme si tam dobrůtky na večeři. Oproti ostatním městům tu měli velmi levné magnetky, suvenýry, jídlo i víno.\nHostitel byl velmi milý, ubytoval nás o několik hodin dřív a i tady se musíte hlásit u policie, což za nás udělal.",
+   "mapLinks": [
+    "Skopje https://maps.app.goo.gl/uN7St2KxPLG2hkZF7"
+   ]
+  },
+  {
+   "id": "drl6t5oo",
+   "label": "Den 11",
+   "date": "Čt 12. 9. 2024",
+   "title": "Výlet do Prištiny a cesta do Niše",
+   "stay": "Niš",
+   "stayUrl": "https://www.airbnb.cz/rooms/27392279",
+   "places": [
+    {
+     "id": "u1c6s28w",
+     "name": "Priština",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 42.6629,
+     "lng": 21.1655,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/l97djiaptenj-c56ed26a-180b-452b-b3fd-1df6e42c975b-1726682575216.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/f3c39tnl0bx2-009973e3-9e51-48c1-a379-7b00486a1308-1726682575288.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/3jafcpq16r71-026f2c73-5114-4ecb-aaf3-87c28e8be203-1726682575358.jpeg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "9oqs4qav",
+     "name": "Skopje",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9981,
+     "lng": 21.4254,
+     "done": false
+    },
+    {
+     "id": "wlp06t2s",
+     "name": "Niš",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "1 hodina prohlídka",
+     "lat": 43.3209,
+     "lng": 21.8958,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/28e2wlpm3xmi-b6e46264-db08-4d47-83c8-9f876034b49c-1726682575050.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/zw6qgef8d026-879bfff9-6552-4eed-8a29-0198968d66d8-1726682575148.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/ros5j0kkmims-e28c6b21-5272-4a04-b3c5-b8e5ff57a739-1726682575183.jpeg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Chtěli jsme se mrknout do Prištiny. Proto jsme se tam vydali na jednodenní výlet a pak pokračovali do Srbska.\nKdyž jedete do Kosova, měli byste tam vjet i vyjet přes stejný hraniční přechod. My jeli přes ten s Makedonií a nikdo po nás nic nechtěl ani tam, ani zpět.\nV Prištině nic moc zajímavého není, opět jsme byli mrknout na bazar, kde jsme našli spoustu zajímavých věcí.\nVypadá to jako bohatší Albánie, ale paradoxně je to tam levnější.\nNa hranici Makedonie-Srbsko si ani nevzali naše pasy do ruky a rovnou jsme jeli.\nDojeli jsme na ubytování do Niše a šli jsme se projít do města hledat nějakou večeři.",
+   "mapLinks": [
+    "Priština https://maps.app.goo.gl/eNTVQTLG9QAyNi4c7"
+   ]
+  },
+  {
+   "id": "865brm40",
+   "label": "Den 12",
+   "date": "Pá 13. 9. 2024",
+   "title": "Bělehrad a Subotica",
+   "stay": "Subotica",
+   "stayUrl": "https://www.airbnb.cz/rooms/32786743",
+   "places": [
+    {
+     "id": "jnba7k1l",
+     "name": "Bělehrad",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 44.8176,
+     "lng": 20.4569,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/yzjlxvuorb3x-r-474d54bb-a343-4b5d-b23e-5bde80ef2fc9-2467-000000d4ef483b2e.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/gxwc9tcxcbmz-r-ed819c16-9b57-4566-8188-dec207a7dc89-2467-000000d4f164e956.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/ldmizey7gr6u-r-21beddf8-89f2-4ef7-8d5d-e4b18fe00cf4-2467-000000d4f1d9b0e6.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "2kvyk86y",
+     "name": "Stari grad, Bělehrad",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 44.8186,
+     "lng": 20.46,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/693036/m4566jv1vgw4-a8e516c4-3ece-4768-b9e1-c1967643bcb2-42933-0000096ee5e5b0f6.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-21/693036/0ih2gi7lihk0-c40514e4-112c-41f3-96d9-115e1320d0b8-42933-0000096edfb7cf3d.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "5zx26ngj",
+     "name": "Subotica",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 46.1003,
+     "lng": 19.6658,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/nnskbe6vhqwp-r-7e570ea9-9bc3-404b-9fef-aab957b10f7c-2467-000000d4e4dc9f5e.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/f9pp558jcezz-r-f80efe92-15da-4413-a6e5-e9a84595ace5-2467-000000d4e595545e.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/qs6ovp3nf2cn-r-5f693dcd-839e-4b24-a0ec-87dffee56581-2467-000000d4e635b546.jpg",
+       "o": "P"
+      }
+     ]
+    }
+   ],
+   "intro": "Ráno jsme jeli z Niše do Bělehradu.\nV Bělehradu jsme se na chvilku prošli, podívat se na hrad, do zahrady, na centrum a kostely. Pršelo, tak jsme tam moc dlouho nezůstávali a jeli jsme dál.\nJeli jsme na naše poslední ubytování do Subotici, kde to bylo velmi pěkné. Takové lázeňské městečko, bylo vidět, že už jsme kousek od maďarských termálů.",
+   "mapLinks": [
+    "Bělehrad https://maps.app.goo.gl/UAPMMkkxdA7pm5ex8"
+   ]
+  },
+  {
+   "id": "cpwxo13h",
+   "label": "Den 13",
+   "date": "So 14. 9. 2024",
+   "title": "Přes Segedín domů",
+   "stay": "",
+   "stayUrl": "",
+   "places": [
+    {
+     "id": "a8emhpj7",
+     "name": "Segedín",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 46.253,
+     "lng": 20.1414,
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/qwtkq0k6s5f9-1726682444142.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/61fj8vbsgwaa-1726682445760.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-09-18/693036/jzx040hn6bef-1726682446331.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "id": "gzx87qwh",
+     "name": "Praha",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 50.0755,
+     "lng": 14.4378,
+     "done": false
+    }
+   ],
+   "intro": "Ubytovali jsme se v Subotici, abychom mohli vyjet brzy a být na hranicích s Maďarskem už ráno, abychom nemuseli čekat dlouhé fronty. Přijeli jsme tam, chvíli jsme čekali, ale pak už jsme šli na řadu. Přijeli jsme k hranici, přítel vypnul motor, vystoupil a šel otevřít kufr, Maďar se ho zeptal na několik otázek, hlavně na alkohol, ten chtěl vidět i kolik jsme ho měli, a potom nás pustil.\nDnes opět pršelo a my měli před sebou dlouhou cestu domů, proto jsme si udělali malou zastávku v Segedíně a pak už vyrazili na dlouhou cestu.",
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "persons": [
+   "Maruš",
+   "Vítek"
+  ],
+  "rates": {
+   "EUR": 24.2,
+   "BAM": 12.73,
+   "ALL": 0.25,
+   "MKD": 0.4,
+   "RSD": 0.21,
+   "CZK": 1
+  },
+  "estimate": [],
+  "actual": [
+   {
+    "id": "avxkpled",
+    "day": "",
+    "cat": "Ostatní",
+    "name": "Drogerie (DM)",
+    "amount": "1294.3",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "60o3tezs",
+    "day": "",
+    "cat": "Ostatní",
+    "name": "Alza",
+    "amount": "493",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "lweqm3sq",
+    "day": "",
+    "cat": "Ostatní",
+    "name": "Bauhaus",
+    "amount": "846",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "021fxlxb",
+    "day": "",
+    "cat": "Pojištění a doklady",
+    "name": "Pojištění",
+    "amount": "2027",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "17bl1s2y",
+    "day": "",
+    "cat": "Auto a benzín",
+    "name": "Tankování Shell Praha",
+    "amount": "1796",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "5970hqxm",
+    "day": "9d79blys",
+    "cat": "Ubytování",
+    "name": "Ubytování Sarajevo",
+    "amount": "544.74",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "5plm3jqz",
+    "day": "4thbpssc",
+    "cat": "Ubytování",
+    "name": "Ubytování Trebinje",
+    "amount": "371.47",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "g33mnxag",
+    "day": "0lgdxke0",
+    "cat": "Ubytování",
+    "name": "Ubytování Budva",
+    "amount": "1271.29",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "ekkc7eio",
+    "day": "lnzosdjq",
+    "cat": "Ubytování",
+    "name": "Ubytování Lezhë",
+    "amount": "692.84",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "fqfgs9b2",
+    "day": "p6tpyz3e",
+    "cat": "Ubytování",
+    "name": "Ubytování Golem",
+    "amount": "352.89",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "49ecjzj9",
+    "day": "4wv5hf1w",
+    "cat": "Ubytování",
+    "name": "Ubytování Sarandë",
+    "amount": "1059.34",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "1q7uzlo3",
+    "day": "42aeuw6k",
+    "cat": "Ubytování",
+    "name": "Ubytování Ksamil",
+    "amount": "554.28",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "vk50denf",
+    "day": "l6p601o9",
+    "cat": "Ubytování",
+    "name": "Ubytování Berat",
+    "amount": "757.03",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "7bj6hlcm",
+    "day": "xo9njce6",
+    "cat": "Ubytování",
+    "name": "Ubytování Ohrid",
+    "amount": "835.23",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "g7ljjeeu",
+    "day": "zpgwafph",
+    "cat": "Ubytování",
+    "name": "Ubytování Skopje",
+    "amount": "565.57",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "o1h4ezig",
+    "day": "drl6t5oo",
+    "cat": "Ubytování",
+    "name": "Ubytování Niš",
+    "amount": "540.5",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "uktlsn7t",
+    "day": "865brm40",
+    "cat": "Ubytování",
+    "name": "Ubytování Subotica",
+    "amount": "810.91",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "z79ywhgz",
+    "day": "9d79blys",
+    "cat": "Auto a benzín",
+    "name": "Tankování OMV M6 Maďarsko",
+    "amount": "1574.34",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "2zr12513",
+    "day": "4thbpssc",
+    "cat": "Auto a benzín",
+    "name": "Tankování Radoc Mostar",
+    "amount": "1128.02",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "pkc3fldb",
+    "day": "0lgdxke0",
+    "cat": "Auto a benzín",
+    "name": "Tankování Černá Hora",
+    "amount": "37",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "1kfqjjwn",
+    "day": "l6p601o9",
+    "cat": "Auto a benzín",
+    "name": "Benzín Berat",
+    "amount": "30",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "dbwcghfs",
+    "day": "zpgwafph",
+    "cat": "Auto a benzín",
+    "name": "Tankování Podmolje Ohrid",
+    "amount": "1286.59",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "mdbotbsx",
+    "day": "drl6t5oo",
+    "cat": "Auto a benzín",
+    "name": "Tankování Makpetrol Skopje",
+    "amount": "807.82",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "o2rww1gq",
+    "day": "cpwxo13h",
+    "cat": "Auto a benzín",
+    "name": "Tankování OMV Szeged",
+    "amount": "1424.79",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "hhtdc9y3",
+    "day": "9d79blys",
+    "cat": "Auto a benzín",
+    "name": "Mýto Chorvatsko",
+    "amount": "5.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "45hmkoaw",
+    "day": "9d79blys",
+    "cat": "Auto a benzín",
+    "name": "E-známka Slovensko",
+    "amount": "140.2",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "y53na4te",
+    "day": "9d79blys",
+    "cat": "Auto a benzín",
+    "name": "E-známka Maďarsko",
+    "amount": "665.23",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "8vixosgx",
+    "day": "9d79blys",
+    "cat": "Jídlo a pití",
+    "name": "McDonald's 2×",
+    "amount": "296.82",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "0bhvi4g4",
+    "day": "9d79blys",
+    "cat": "Ostatní",
+    "name": "Šátek",
+    "amount": "10",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "otlz8cj7",
+    "day": "9d79blys",
+    "cat": "Jídlo a pití",
+    "name": "Jídlo",
+    "amount": "33",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "rj18cvr4",
+    "day": "9d79blys",
+    "cat": "Jídlo a pití",
+    "name": "Fanta",
+    "amount": "1.8",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "7hvq26y6",
+    "day": "4thbpssc",
+    "cat": "Jídlo a pití",
+    "name": "Nákup (Markale)",
+    "amount": "6.3",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "p3kj63h8",
+    "day": "4thbpssc",
+    "cat": "Ostatní",
+    "name": "Magnet",
+    "amount": "2",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "yo38tslh",
+    "day": "4thbpssc",
+    "cat": "Jídlo a pití",
+    "name": "Ovocíčko",
+    "amount": "6",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "l131m1z2",
+    "day": "4thbpssc",
+    "cat": "Auto a benzín",
+    "name": "Parkování Sarajevo",
+    "amount": "3",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "v7vmu8s4",
+    "day": "4thbpssc",
+    "cat": "Ostatní",
+    "name": "Suvenýr",
+    "amount": "4",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "nldhyg45",
+    "day": "4thbpssc",
+    "cat": "Jídlo a pití",
+    "name": "Zmrzlina",
+    "amount": "4",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "nszr28mw",
+    "day": "4thbpssc",
+    "cat": "Jídlo a pití",
+    "name": "Pití",
+    "amount": "2",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "2xdloa0c",
+    "day": "4thbpssc",
+    "cat": "Auto a benzín",
+    "name": "Parkování Mostar",
+    "amount": "4",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "1hpj7b0b",
+    "day": "4thbpssc",
+    "cat": "Auto a benzín",
+    "name": "Mýto A1",
+    "amount": "156.48",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "vqs0elym",
+    "day": "4thbpssc",
+    "cat": "Atrakce a vstupy",
+    "name": "Kravica vstup",
+    "amount": "40",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "r1c3nmsv",
+    "day": "4thbpssc",
+    "cat": "Atrakce a vstupy",
+    "name": "Kravica vláček",
+    "amount": "4",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "99f48l8t",
+    "day": "4thbpssc",
+    "cat": "Auto a benzín",
+    "name": "Parkování Ljubuški (Kravica)",
+    "amount": "120.22",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "jqj8xn3e",
+    "day": "4thbpssc",
+    "cat": "Jídlo a pití",
+    "name": "Nákup Trebinje",
+    "amount": "71.99",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "h73khgln",
+    "day": "4thbpssc",
+    "cat": "Jídlo a pití",
+    "name": "Pivo",
+    "amount": "15",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "2u2oerx0",
+    "day": "0lgdxke0",
+    "cat": "Ostatní",
+    "name": "Zbylé bosenské marky",
+    "amount": "15.4",
+    "cur": "BAM",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "je7jwc38",
+    "day": "0lgdxke0",
+    "cat": "Jídlo a pití",
+    "name": "Zmrzlina",
+    "amount": "2",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "3ykphkpx",
+    "day": "0lgdxke0",
+    "cat": "Ostatní",
+    "name": "Registrace na poště Budva",
+    "amount": "33.79",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "k4gkdtvk",
+    "day": "0lgdxke0",
+    "cat": "Atrakce a vstupy",
+    "name": "Loď Kotor",
+    "amount": "85",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "hpi7czbb",
+    "day": "0lgdxke0",
+    "cat": "Ostatní",
+    "name": "Magnet",
+    "amount": "2",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "p2yn21og",
+    "day": "0lgdxke0",
+    "cat": "Jídlo a pití",
+    "name": "Pizza",
+    "amount": "3",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "v68dmj7s",
+    "day": "0lgdxke0",
+    "cat": "Jídlo a pití",
+    "name": "Nákup",
+    "amount": "9.6",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "cz178i7o",
+    "day": "0lgdxke0",
+    "cat": "Auto a benzín",
+    "name": "Parkování Kotor",
+    "amount": "3",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "4917s9nm",
+    "day": "0lgdxke0",
+    "cat": "Ubytování",
+    "name": "Pobytová taxa",
+    "amount": "4.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "zmbpqj40",
+    "day": "lnzosdjq",
+    "cat": "Auto a benzín",
+    "name": "Tunel",
+    "amount": "2.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "2zpfq6af",
+    "day": "lnzosdjq",
+    "cat": "Jídlo a pití",
+    "name": "Burek",
+    "amount": "1.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "i4oml7z1",
+    "day": "lnzosdjq",
+    "cat": "Auto a benzín",
+    "name": "Parkování",
+    "amount": "3.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "2dh9eps0",
+    "day": "lnzosdjq",
+    "cat": "Jídlo a pití",
+    "name": "Nákup Podgorica (Voli)",
+    "amount": "122.85",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "cbzjavm0",
+    "day": "lnzosdjq",
+    "cat": "Jídlo a pití",
+    "name": "Caramel Coffee Shkodër",
+    "amount": "57.94",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "gnp6c17z",
+    "day": "lnzosdjq",
+    "cat": "Ostatní",
+    "name": "Artan (Shkodër)",
+    "amount": "145.24",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "m8udmo0e",
+    "day": "lnzosdjq",
+    "cat": "Jídlo a pití",
+    "name": "Burger Shkodër",
+    "amount": "1000",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ifmydwyw",
+    "day": "lnzosdjq",
+    "cat": "Jídlo a pití",
+    "name": "Pizza Lezhë",
+    "amount": "1300",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ekc5k15u",
+    "day": "p6tpyz3e",
+    "cat": "Jídlo a pití",
+    "name": "Zmrzlina",
+    "amount": "80",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "h23tddtu",
+    "day": "p6tpyz3e",
+    "cat": "Jídlo a pití",
+    "name": "Cappuccino",
+    "amount": "400",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "udtavywu",
+    "day": "p6tpyz3e",
+    "cat": "Jídlo a pití",
+    "name": "Brusinky",
+    "amount": "500",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "9svvkswh",
+    "day": "p6tpyz3e",
+    "cat": "Ostatní",
+    "name": "Magnet",
+    "amount": "2",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "me5rxn58",
+    "day": "p6tpyz3e",
+    "cat": "Jídlo a pití",
+    "name": "Zmrzlina u náměstí",
+    "amount": "1000",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ey1vfjjq",
+    "day": "p6tpyz3e",
+    "cat": "Jídlo a pití",
+    "name": "Obchod",
+    "amount": "290",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "jh9zy1t6",
+    "day": "p6tpyz3e",
+    "cat": "Ostatní",
+    "name": "Rossmann Tirana",
+    "amount": "190.71",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "mn3iev39",
+    "day": "p6tpyz3e",
+    "cat": "Atrakce a vstupy",
+    "name": "Abaia Winery",
+    "amount": "1394.21",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "dyp3vbj8",
+    "day": "p6tpyz3e",
+    "cat": "Atrakce a vstupy",
+    "name": "Abaia Winery",
+    "amount": "1499.44",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "1tjki71p",
+    "day": "p6tpyz3e",
+    "cat": "Doprava",
+    "name": "Taxi 2× (Abaia)",
+    "amount": "40",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "c8jyww1y",
+    "day": "4wv5hf1w",
+    "cat": "Jídlo a pití",
+    "name": "Káva + mňaminka",
+    "amount": "280",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "s4pn0q1r",
+    "day": "4wv5hf1w",
+    "cat": "Jídlo a pití",
+    "name": "Pití",
+    "amount": "80",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "l7uhgb2i",
+    "day": "4wv5hf1w",
+    "cat": "Jídlo a pití",
+    "name": "Mňamka",
+    "amount": "320",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "vahzdboj",
+    "day": "4wv5hf1w",
+    "cat": "Jídlo a pití",
+    "name": "Večeře",
+    "amount": "10",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "yioo41bh",
+    "day": "4wv5hf1w",
+    "cat": "Jídlo a pití",
+    "name": "Piva",
+    "amount": "800",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "k1ojhxvy",
+    "day": "4wv5hf1w",
+    "cat": "Jídlo a pití",
+    "name": "Halal",
+    "amount": "10",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "1l16cj65",
+    "day": "42aeuw6k",
+    "cat": "Jídlo a pití",
+    "name": "Kluk – jídlo",
+    "amount": "3",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "p4379ob1",
+    "day": "42aeuw6k",
+    "cat": "Jídlo a pití",
+    "name": "Kluk – jídlo",
+    "amount": "200",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "qrjtncd0",
+    "day": "42aeuw6k",
+    "cat": "Jídlo a pití",
+    "name": "Nákup",
+    "amount": "550",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "1oo31kia",
+    "day": "42aeuw6k",
+    "cat": "Jídlo a pití",
+    "name": "Voda",
+    "amount": "80",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "7g3solr0",
+    "day": "42aeuw6k",
+    "cat": "Jídlo a pití",
+    "name": "Gyros",
+    "amount": "7",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "kqnkkodn",
+    "day": "42aeuw6k",
+    "cat": "Jídlo a pití",
+    "name": "Večeře (rybí restaurace)",
+    "amount": "37",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "5mhjg6l0",
+    "day": "42aeuw6k",
+    "cat": "Atrakce a vstupy",
+    "name": "Paddleboard",
+    "amount": "20",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "32ym31fx",
+    "day": "42aeuw6k",
+    "cat": "Atrakce a vstupy",
+    "name": "Paddleboard",
+    "amount": "500",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "45nlxwus",
+    "day": "42aeuw6k",
+    "cat": "Ostatní",
+    "name": "Trh: zmrzlina, náramky, magnet",
+    "amount": "11",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ejg2zok4",
+    "day": "l6p601o9",
+    "cat": "Atrakce a vstupy",
+    "name": "Blue Eye (parkování + vstup)",
+    "amount": "9",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "htr3dstv",
+    "day": "l6p601o9",
+    "cat": "Jídlo a pití",
+    "name": "Nákup + ovoce",
+    "amount": "460",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "9zvfhz27",
+    "day": "l6p601o9",
+    "cat": "Jídlo a pití",
+    "name": "Nákup Berat (Shpetim)",
+    "amount": "173.58",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "76i9rk88",
+    "day": "xo9njce6",
+    "cat": "Ostatní",
+    "name": "Zbylé albánské leky",
+    "amount": "2010",
+    "cur": "ALL",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "f6f0s7tc",
+    "day": "xo9njce6",
+    "cat": "Atrakce a vstupy",
+    "name": "Muzeum na vodě Ohrid",
+    "amount": "131.94",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "idi12x9g",
+    "day": "xo9njce6",
+    "cat": "Ostatní",
+    "name": "Náramek Ohrid",
+    "amount": "638.87",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "iymd0b2w",
+    "day": "xo9njce6",
+    "cat": "Atrakce a vstupy",
+    "name": "Vstup",
+    "amount": "300",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ijum5v9p",
+    "day": "xo9njce6",
+    "cat": "Ostatní",
+    "name": "Magnet",
+    "amount": "120",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "6tnu5r49",
+    "day": "xo9njce6",
+    "cat": "Jídlo a pití",
+    "name": "Kukuřice",
+    "amount": "100",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "9yp6anqe",
+    "day": "xo9njce6",
+    "cat": "Jídlo a pití",
+    "name": "Burger",
+    "amount": "630",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "67k2e3d1",
+    "day": "xo9njce6",
+    "cat": "Jídlo a pití",
+    "name": "Nákup",
+    "amount": "162",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "hsl70axn",
+    "day": "zpgwafph",
+    "cat": "Jídlo a pití",
+    "name": "Alkotéka",
+    "amount": "288.2",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "zloza107",
+    "day": "zpgwafph",
+    "cat": "Jídlo a pití",
+    "name": "Alkotéka",
+    "amount": "233.27",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "32qkrmjb",
+    "day": "zpgwafph",
+    "cat": "Ostatní",
+    "name": "Lepidlo",
+    "amount": "30",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "8ylkqovn",
+    "day": "zpgwafph",
+    "cat": "Jídlo a pití",
+    "name": "Snídaně",
+    "amount": "180",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "qu7t4jlz",
+    "day": "zpgwafph",
+    "cat": "Auto a benzín",
+    "name": "Silnice",
+    "amount": "160",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "qfkdmkwi",
+    "day": "zpgwafph",
+    "cat": "Jídlo a pití",
+    "name": "Kebab",
+    "amount": "190",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "2v3yrk3i",
+    "day": "zpgwafph",
+    "cat": "Jídlo a pití",
+    "name": "Obchod",
+    "amount": "62",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "xg6dbs3r",
+    "day": "zpgwafph",
+    "cat": "Ostatní",
+    "name": "Magnety",
+    "amount": "110",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ojnnb6gm",
+    "day": "zpgwafph",
+    "cat": "Jídlo a pití",
+    "name": "Market",
+    "amount": "475",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "wjknrq9d",
+    "day": "drl6t5oo",
+    "cat": "Auto a benzín",
+    "name": "Dálnice + káva",
+    "amount": "130",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "buqg5r99",
+    "day": "drl6t5oo",
+    "cat": "Ostatní",
+    "name": "Zbylé makedonské denáry",
+    "amount": "377",
+    "cur": "MKD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "5m5tfs6x",
+    "day": "drl6t5oo",
+    "cat": "Jídlo a pití",
+    "name": "Káva",
+    "amount": "4.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "9pps23xo",
+    "day": "drl6t5oo",
+    "cat": "Jídlo a pití",
+    "name": "Pečivo",
+    "amount": "1.6",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "k5k51ikm",
+    "day": "drl6t5oo",
+    "cat": "Jídlo a pití",
+    "name": "Pití",
+    "amount": "1.3",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "6nca4gzy",
+    "day": "drl6t5oo",
+    "cat": "Ostatní",
+    "name": "Magnet",
+    "amount": "4",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "oi15draj",
+    "day": "drl6t5oo",
+    "cat": "Ostatní",
+    "name": "Obchod Priština",
+    "amount": "1508.31",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "nd168jne",
+    "day": "drl6t5oo",
+    "cat": "Auto a benzín",
+    "name": "Parking",
+    "amount": "14.5",
+    "cur": "EUR",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "ovfb4zuw",
+    "day": "drl6t5oo",
+    "cat": "Jídlo a pití",
+    "name": "Palačinky",
+    "amount": "600",
+    "cur": "RSD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "nc42kkr4",
+    "day": "drl6t5oo",
+    "cat": "Jídlo a pití",
+    "name": "Večeře",
+    "amount": "640",
+    "cur": "RSD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "26urd4op",
+    "day": "865brm40",
+    "cat": "Auto a benzín",
+    "name": "Parkování Bělehrad",
+    "amount": "87.03",
+    "cur": "CZK",
+    "payer": 0,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "69m95zyf",
+    "day": "865brm40",
+    "cat": "Jídlo a pití",
+    "name": "Obchod",
+    "amount": "569.36",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "u2m4ioly",
+    "day": "865brm40",
+    "cat": "Jídlo a pití",
+    "name": "Nicefoods Bělehrad",
+    "amount": "348.14",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "ob1kiuz3",
+    "day": "865brm40",
+    "cat": "Jídlo a pití",
+    "name": "The Bar group – káva",
+    "amount": "82.68",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "lz9c9a5o",
+    "day": "865brm40",
+    "cat": "Jídlo a pití",
+    "name": "Matka Vukovica",
+    "amount": "97.47",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "mh03r18z",
+    "day": "865brm40",
+    "cat": "Jídlo a pití",
+    "name": "Pleskavica",
+    "amount": "250",
+    "cur": "RSD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "eqk0b2hz",
+    "day": "865brm40",
+    "cat": "Ostatní",
+    "name": "Magnet",
+    "amount": "300",
+    "cur": "RSD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "60shcj39",
+    "day": "865brm40",
+    "cat": "Ostatní",
+    "name": "Zbylé srbské dináry",
+    "amount": "510",
+    "cur": "RSD",
+    "payer": 1,
+    "method": "hotově",
+    "note": ""
+   },
+   {
+    "id": "l818b12e",
+    "day": "cpwxo13h",
+    "cat": "Auto a benzín",
+    "name": "E-známka",
+    "amount": "135.93",
+    "cur": "CZK",
+    "payer": 1,
+    "method": "karta",
+    "note": ""
+   }
+  ],
+  "days": 13,
+  "nights": 12,
+  "variants": {
+   "A": "Varianta A",
+   "B": "Varianta B"
+  },
+  "useVariant": "A",
+  "limit": ""
+ },
+ "ratings": {
+  "criteria": [
+   {
+    "id": "0mzo95tn",
+    "name": "Cena",
+    "hint": "10 = levné"
+   },
+   {
+    "id": "3jjhblpp",
+    "name": "Vůně",
+    "hint": ""
+   },
+   {
+    "id": "zvm1m2ju",
+    "name": "Jídlo",
+    "hint": ""
+   },
+   {
+    "id": "34jaxzmx",
+    "name": "MHD",
+    "hint": ""
+   },
+   {
+    "id": "4097y4lm",
+    "name": "Lidi",
+    "hint": "10 = hodní"
+   },
+   {
+    "id": "pej1s7po",
+    "name": "Stres",
+    "hint": "10 = klid"
+   },
+   {
+    "id": "uuw6m28i",
+    "name": "Hluk",
+    "hint": "10 = ticho"
+   },
+   {
+    "id": "ylck64tg",
+    "name": "Bez scamu",
+    "hint": ""
+   },
+   {
+    "id": "ir5vvoie",
+    "name": "Pěšky",
+    "hint": "10 = vše pěšky"
+   },
+   {
+    "id": "ahshgq9j",
+    "name": "Angličtina",
+    "hint": ""
+   },
+   {
+    "id": "xh414055",
+    "name": "Krysy a škůdci",
+    "hint": "0 hodně, 10 žádní"
+   }
+  ],
+  "cities": [
+   {
+    "id": "4c1tibp3",
+    "name": "Sarajevo",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "frb2da6d",
+    "name": "Mostar",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "lzhsjlfp",
+    "name": "Trebinje",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "r8x4dq77",
+    "name": "Kotor",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "au5ann52",
+    "name": "Budva",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "nmysv9xs",
+    "name": "Podgorica",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "y28kb34x",
+    "name": "Shkodër",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "syku7hb1",
+    "name": "Tirana",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "caviw8nz",
+    "name": "Vlorë",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "d5p8pmp7",
+    "name": "Sarandë",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "oet2flgm",
+    "name": "Ksamil",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "dnrmqe77",
+    "name": "Berat",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "5vjjggtz",
+    "name": "Ohrid",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "4wrvs9kh",
+    "name": "Skopje",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "tbov7jby",
+    "name": "Priština",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "gy0r6i4v",
+    "name": "Niš",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "4hk8mvi7",
+    "name": "Bělehrad",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "5qcos8tx",
+    "name": "Subotica",
+    "scores": {},
+    "note": ""
+   }
+  ]
+ },
+ "packing": {
+  "groups": [
+   {
+    "id": "4yz16sln",
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "id": "hevfi5wl",
+      "text": "Pasy – platnost",
+      "done": false
+     },
+     {
+      "id": "0mtdf800",
+      "text": "Cestovní pojištění",
+      "done": false
+     },
+     {
+      "id": "fzvo8rwh",
+      "text": "Zelená karta k autu",
+      "done": false
+     },
+     {
+      "id": "hido4ndi",
+      "text": "Dálniční známky (SK, HU)",
+      "done": false
+     },
+     {
+      "id": "o323teq5",
+      "text": "Hotovost v EUR",
+      "done": false
+     },
+     {
+      "id": "eglcnv6s",
+      "text": "Ubytování (Airbnb)",
+      "done": false
+     },
+     {
+      "id": "k7beohms",
+      "text": "Offline mapy",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "ug4e0igd",
+    "name": "Auto",
+    "items": [
+     {
+      "id": "7sjd8tw1",
+      "text": "Technický průkaz (Černá Hora ho chtěla na hranicích)",
+      "done": false
+     },
+     {
+      "id": "uuml1d2b",
+      "text": "Řidičák",
+      "done": false
+     },
+     {
+      "id": "ldlu86we",
+      "text": "Povinná výbava auta",
+      "done": false
+     },
+     {
+      "id": "h6qupc4s",
+      "text": "Držák na mobil a nabíječka do auta",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "uve5lxoo",
+    "name": "Na pláž",
+    "items": [
+     {
+      "id": "1gqp5mwx",
+      "text": "Plavky",
+      "done": false
+     },
+     {
+      "id": "glc9juj1",
+      "text": "Šnorchl a brýle",
+      "done": false
+     },
+     {
+      "id": "36spztxa",
+      "text": "Vodotěsná taštička na doklady, peníze a klíče",
+      "done": false
+     },
+     {
+      "id": "36ah7u98",
+      "text": "Ručník",
+      "done": false
+     },
+     {
+      "id": "sgjvwak1",
+      "text": "Opalovací krém",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "9ip54f65",
+    "name": "Oblečení",
+    "items": [
+     {
+      "id": "ym8mgofc",
+      "text": "Lehké oblečení",
+      "done": false
+     },
+     {
+      "id": "zyqkjpns",
+      "text": "Šátek do kostelů a mešit",
+      "done": false
+     },
+     {
+      "id": "fx2ssggn",
+      "text": "Pláštěnka (v Srbsku pršelo)",
+      "done": false
+     },
+     {
+      "id": "qia7cp7u",
+      "text": "Pohodlné boty",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "dajriu6l",
+    "name": "Lékárnička",
+    "items": [
+     {
+      "id": "bz7f2h42",
+      "text": "Náplasti",
+      "done": false
+     },
+     {
+      "id": "hywt1fvm",
+      "text": "Dezinfekce",
+      "done": false
+     },
+     {
+      "id": "0ovwv8q0",
+      "text": "Paralen a Ibalgin",
+      "done": false
+     },
+     {
+      "id": "zrg9mr7l",
+      "text": "Endiaron / Imodium",
+      "done": false
+     },
+     {
+      "id": "imhrjqn4",
+      "text": "Kinedryl",
+      "done": false
+     }
+    ]
+   }
+  ]
+ },
+ "updatedAt": 0,
+ "mapUrl": "",
+ "yandex": false,
+ "mapShapes": [],
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vffjj57atdka-r-5edc85c7-bd55-494b-9c61-f772afe452f0-1910-000000bfe8dc773b.jpg",
+ "budgetNote": "V položce Ostatní jsou i suvenýry a peníze v místních měnách, které nám na konci zbyly a už jsme je neutratili."
+}
