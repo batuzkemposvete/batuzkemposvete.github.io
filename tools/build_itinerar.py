@@ -141,7 +141,7 @@ page = f'''<!DOCTYPE html>
    <div><b>{ndays}</b><span>dní</span></div>
    <div><b>{nights}</b><span>nocí</span></div>
    <div><b>{len(places)}</b><span>míst</span></div>
-   <div><b>{fmt(total/people)}</b><span>na osobu, vše včetně letenek</span></div>
+   <div><b>{fmt(total/people)}</b><span>na osobu včetně letenek</span></div>
   </div>
  </div>
 </section>
