@@ -263,3 +263,9 @@ a.post:hover .pimg img{transform:scale(1.05)}
 .art .quote{font-family:"Playfair Display",serif;font-style:italic;font-size:22px;line-height:1.45;border-left:3px solid var(--terra);padding:4px 0 4px 18px;margin:26px 0;color:var(--ink)}
 .art-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
 .art-links .back{margin:0}
+.post .pimg.big{width:100%;height:100%;min-height:260px}
+.post .pimg.big img{width:100%;height:100%;object-fit:cover;display:block}
+.posts-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.posts-more:empty{display:none}
+.posts-more .pimg{height:170px;overflow:hidden}.posts-more .pimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.posts-more{grid-template-columns:1fr}}
