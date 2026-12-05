@@ -1,0 +1,2087 @@
+{
+ "title": "Řím + Malta 2023",
+ "dates": "29. 8. – 9. 9. 2023",
+ "flights": "Letenky s nízkonákladovkami (Wizz Air a Ryanair): Praha – Řím – Malta – Praha",
+ "intro": "Velmi jsme se chtěli podívat na Maltu, ale měli jsme trošku problém s letenkou (hlavně s cenou). Proto jsme se rozhodli, že nejlepší bude, když poletíme přes Řím a rovnou se do něj i podíváme.\nMusím říct, že tento výlet byl jedním z nejlepších, na kterém jsme byli. Dopoledne jsme chodili, poznávali a odpoledne jsme plavali v moři, leželi na pláži a po příchodu na ubytování naplánovali další den. Itinerář jsme měli extrémně plný a odpolední odpočívání na slunci bylo náročnější, než bychom čekali.\nPříště bych si určitě chtěla dopředu zarezervovat katakomby, mrzí mě, že jsme v těch největších nebyli.",
+ "notes": "Vlak Itálie: vlaky jsme naučeni kupovat přes aplikaci v telefonu Trenitalia.\nMHD na Maltě: na letišti jsme si koupili Tallinja card, sloužila jako lítačka na MHD.\nScootry na Maltě fungují přes aplikaci jako koloběžky u nás.\nMalta Card: když jsme se chtěli jít podívat do Fort St. Angela, paní nám ukázala, jakou mají multi-vstupenku na různé památky. Chvíli jsme se zamysleli, na co všechno se vlastně chceme jít podívat, a nakonec jsme vstupenku koupili, dostali jsme i letáček o tom, na co všechno platí.\nJediný problém byl s maltskými katakombami, vstupenka na ně sice platila, ale museli jsme si zarezervovat vstup i několik měsíců dopředu, což jsme nevěděli. Takže jsme do žádných velkých z této vstupenky nepodívali. Nakonec jsme nějaké jedny malinké našli a také jedny neoficiální.\nOdkazy na místa v Google mapách: Řím https://maps.app.goo.gl/uRYAp7KX4somZAcDA · Malta https://maps.app.goo.gl/bHjV41Q8jj1dNNZDA",
+ "mapRefs": [
+  {
+   "name": "Valletta",
+   "lat": 35.8989,
+   "lng": 14.5146
+  },
+  {
+   "name": "Gozo",
+   "lat": 36.06,
+   "lng": 14.24
+  },
+  {
+   "name": "Řím",
+   "lat": 41.9028,
+   "lng": 12.4964
+  }
+ ],
+ "days": [
+  {
+   "id": "ln7phn2b",
+   "label": "Den 1",
+   "date": "Út 29. 8. 2023",
+   "title": "Přílet do Říma a Gianicolo",
+   "stay": "Řím",
+   "stayUrl": "https://www.airbnb.cz/rooms/634527276096470314",
+   "places": [
+    {
+     "id": "qwqjzkpg",
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 50.1008,
+     "lng": 14.26,
+     "done": false
+    },
+    {
+     "id": "t9j79jal",
+     "name": "Letiště Řím-Fiumicino",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Doletěli jsme na letiště Fiumicino a šli na vlak směr centrum. Jeli jsme na zastávku Roma Termini, byla to první zastávka od letiště a cca 35 minut vlakem.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8003,
+     "lng": 12.2389,
+     "done": false
+    },
+    {
+     "id": "qu8x1ggu",
+     "name": "Trastevere",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Vlakem jsme dojeli na nejbližší zastávku k parku. Jízdenku na vlak jsem koupila, až když jsme přiletěli, přes aplikaci.\nTrain: Regionale 20653 del 29/08/2023, Departure: Fiumicino Aeroporto (time: 12:57); Arrival: Roma Trastevere (time: 13:24)",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8826,
+     "lng": 12.469,
+     "done": false
+    },
+    {
+     "id": "29apt2go",
+     "name": "Il giardino dei giusti dell'umanità di Roma",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.883,
+     "lng": 12.456,
+     "done": false
+    },
+    {
+     "id": "9ds3iobm",
+     "name": "Villa Doria Pamphilj",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.886,
+     "lng": 12.448,
+     "done": false
+    },
+    {
+     "id": "5i3ajgh9",
+     "name": "Belvedere del Gianicolo",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Parkem jsme došli až sem na vyhlídkové místo. Odsud jsme jeli autobusem k ubytování.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.892,
+     "lng": 12.461,
+     "done": false
+    }
+   ],
+   "intro": "Dnes jsme letěli z Prahy do Říma.\nCelou návštěvu Říma jsme pojali jako spíš přestupní stanici s tím, že se sem někdy určitě vrátíme a vyhradíme si na něj víc času. Takže jsme se spíše jen prošli okolo památek, byli jsme na lodičce a nezarezervovali jsme si dopředu žádné vstupenky.\nProšli jsme si jeden velký park kousek od letiště, došli jsme na vyhlídku a jeli se ubytovat.\nUbytování jsme si našli celkem levné s dobrou dostupností do centra, většinou máme ubytování s kuchyní, ale kvůli cenám v Římě jsme se trošku uskromnili a vybrali si bez kuchyně. Překvapilo nás, že to byl v podstatě spíše takový kemp se \"zahradními domky\". Přesto se nám tam líbilo, areál je velký a mohli jsme využít bazén. Pro večeři, pití a další maličkosti jsme si došli do obchodu, který byl naproti areálu přes silnici u autobusové zastávky.",
+   "mapLinks": []
+  },
+  {
+   "id": "yx2xf0rn",
+   "label": "Den 2",
+   "date": "St 30. 8. 2023",
+   "title": "Celý den v centru Říma",
+   "stay": "Řím",
+   "stayUrl": "https://www.airbnb.cz/rooms/634527276096470314",
+   "places": [
+    {
+     "id": "x8piqxs5",
+     "name": "Fontána di Trevi",
+     "cat": "Památka",
+     "time": "",
+     "desc": "První, na co jsme se byli podívat, byla fontána di Trevi. Vyrazili jsme sem brzy ráno, abychom ji měli skoro bez lidí. Dorazili jsme sem asi okolo 7:30 a skoro nikdo tu nebyl, a když jsme později odpoledne šli znovu okolo (cca v 16), tak už tu bylo takových lidí, že se skoro vyfotit nedalo.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9009,
+     "lng": 12.4833,
+     "done": false
+    },
+    {
+     "id": "dd7rkexh",
+     "name": "Koloseum",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Potom jsme se vydali ke Koloseu.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8902,
+     "lng": 12.4922,
+     "done": false
+    },
+    {
+     "id": "mo5ort5i",
+     "name": "Konstantinův oblouk",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Okolo Kolosea je toho hodně k vidění, ale taky hodně turistů a kapsářů.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8898,
+     "lng": 12.4906,
+     "done": false
+    },
+    {
+     "id": "4lpqo2z1",
+     "name": "Circus Maximus",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Obešli jsme Palatine Hill vrchem a viděli i Forum Romanum.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8861,
+     "lng": 12.4851,
+     "done": false
+    },
+    {
+     "id": "qkop9468",
+     "name": "Altar of the Fatherland",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Došli jsme až k tomuto památníku.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8946,
+     "lng": 12.4831,
+     "done": false
+    },
+    {
+     "id": "cya4vrrh",
+     "name": "Elephant and Obelisk",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.898,
+     "lng": 12.4776,
+     "done": false
+    },
+    {
+     "id": "9e9a7vio",
+     "name": "Pantheon",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Na Pantheon také velká fronta, ale šli jsme se podívat do kostela předtím, tak nám to nevadilo. I zvenku bylo na co koukat.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8986,
+     "lng": 12.4769,
+     "done": false
+    },
+    {
+     "id": "m3vf9i23",
+     "name": "Chiesa di Sant'Ignazio di Loyola",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Velmi hezký kostelík, zapálili jsme svíčku a vyfotili si krásný strop. Byla tu fronta i na vyfocení se v zrcadle se stropem.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.8992,
+     "lng": 12.4798,
+     "done": false
+    },
+    {
+     "id": "6tcryl18",
+     "name": "Pastasciutta (u Trevi)",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Pomalu jsme dostávali hlad, ale nechtěli jsme do žádné restaurace, kde bychom dlouho čekali na jídlo. Věděli jsme, že v Římě jsou takové stánečky s velmi dobrými špagetami. Pastasciutta, mají v Římě několik poboček a jedna je kousek od fontány di Trevi, tak jsme ji šli najít, ale byla tam hrozná fronta, tak jsme nakonec šli dál směrem k další pobočce.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.901,
+     "lng": 12.484,
+     "done": false
+    },
+    {
+     "id": "vjioixp3",
+     "name": "Španělské schody",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Šli jsme se podívat i na Španělské schody.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9059,
+     "lng": 12.4823,
+     "done": false
+    },
+    {
+     "id": "b2qhnu1g",
+     "name": "Piazza del Popolo",
+     "cat": "Město",
+     "time": "",
+     "desc": "Krásné náměstí s výhledem na Santa Maria in Montesanto Basilica.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9107,
+     "lng": 12.4763,
+     "done": false
+    },
+    {
+     "id": "kf9h3xlg",
+     "name": "Pastasciutta",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Naše odměna za chození. Konečně jsme se bez fronty dočkali těstovin, dostali jsme k nim i vidličky a šli jsme si je sníst do parku.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.91,
+     "lng": 12.477,
+     "done": false
+    },
+    {
+     "id": "fqblu6ps",
+     "name": "Villa Borghese",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Našli jsme si lavičku u téhle \"sochy\" (nevím, co to bylo). Tam jsme se najedli a potom jsme šli na lodičku.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9142,
+     "lng": 12.4853,
+     "done": false
+    },
+    {
+     "id": "dzys0iig",
+     "name": "Temple of Asclepius",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Lodička byla skvělá, jezírko se dalo v čase krásně celé obeplout a všude okolo plavaly želvy.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.914,
+     "lng": 12.482,
+     "done": false
+    },
+    {
+     "id": "ud0sajnk",
+     "name": "Ottaviano",
+     "cat": "Město",
+     "time": "",
+     "desc": "A co jsme rozhodně nemohli vynechat, byl stánek s předměty za 1 €.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.909,
+     "lng": 12.458,
+     "done": false
+    },
+    {
+     "id": "hih40x28",
+     "name": "Vatikán",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Co jsme nemohli vynechat, je Vatikán. Byly tu velké fronty a my jsme věděli, že se do Říma ještě někdy podíváme, tak jsme si to tu prošli jen zvenku a šli jsme dál.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9022,
+     "lng": 12.4539,
+     "done": false
+    },
+    {
+     "id": "a43mjhsf",
+     "name": "Andělský hrad",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Na Andělský hrad jsme se podívali jen z dálky ze zastávky autobusu.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.9031,
+     "lng": 12.4663,
+     "done": false
+    }
+   ],
+   "intro": "Dnes jsme měli před sebou celý den na centrum Říma a prohlédnutí nejznámějších památek.",
+   "mapLinks": []
+  },
+  {
+   "id": "bpqgsp6g",
+   "label": "Den 3",
+   "date": "Čt 31. 8. 2023",
+   "title": "Poslední těstoviny a let na Maltu",
+   "stay": "Marsaskala",
+   "stayUrl": "https://www.airbnb.cz/rooms/625347502363888326",
+   "places": [
+    {
+     "id": "ruqvdear",
+     "name": "Rome Ciampino Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 41.7994,
+     "lng": 12.5949,
+     "done": false
+    },
+    {
+     "id": "5522j6oj",
+     "name": "Malta International Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8575,
+     "lng": 14.4775,
+     "done": false
+    },
+    {
+     "id": "6vykejos",
+     "name": "Marsaskala Harbour",
+     "cat": "Město",
+     "time": "",
+     "desc": "Prošli jsme se přístavem, kde jsme si mohli vybírat z několika pěkných restaurací.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.862,
+     "lng": 14.567,
+     "done": false
+    },
+    {
+     "id": "a4hujssy",
+     "name": "Żonqor Battery",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Dělostřelecká památka, na vyvýšeném místě s výhledem na záliv. Pevnost postavili Britové v letech 1882–1886. Teď se nepoužívá, byli jsme se tu mrknout, ale ani si nejsem jistá, jestli jsme to objevili správně.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.868,
+     "lng": 14.574,
+     "done": false
+    }
+   ],
+   "intro": "Dneska nás čekal poslední celý den v Římě, ráno jsme se vyspali, sbalili se, dojeli do centra, dali jsme si poslední těstovinky, protože nám ze stánku zachutnaly, a vyrazili na letiště.\nLetěli jsme z letiště Ciampino v 17:30, dostali jsme se tam metrem a potom autobusem, pomohla nám s tím paní v okénku, u které jsme si kupovali lístky.\nDoletěli jsme na Maltu docela pozdě a už jsme nechtěli hledat žádné MHD, proto jsme si našli taxi a jeli jsme na ubytování taxíkem.\nNa letišti jsme si koupili Tallinja card, která nám sloužila jako lítačka na MHD.\nUbytovali jsme se a šli jsme do města najít obchod a nějaké jídlo. Kousek od ubytování byl obchod a měl ještě dlouho otevřeno, tak jsme šli dál do města a do restaurace. Po večeři jsme ještě stihli dojít k dělostřelecké památce a cestou domů se stavili v obchodě pro pití a snídani na další den.",
+   "mapLinks": []
+  },
+  {
+   "id": "4fc2cey8",
+   "label": "Den 4",
+   "date": "Pá 1. 9. 2023",
+   "title": "Pěšky z Marsaxlokku do Marsaskaly",
+   "stay": "Marsaskala",
+   "stayUrl": "https://www.airbnb.cz/rooms/625347502363888326",
+   "places": [
+    {
+     "id": "9pwfgovn",
+     "name": "Santwarju tal-Madonna ta' Pompei",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Románský katolický kostel. Založen, když si rybáři začali stavět domy, aby se měli kde modlit.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.842,
+     "lng": 14.544,
+     "done": false
+    },
+    {
+     "id": "aff3hrtg",
+     "name": "Marsaxlokk Harbour",
+     "cat": "Město",
+     "time": "",
+     "desc": "Výhled na jejich typické barevné rybářské lodičky. Všude okolo cesty byly tyhle kaktusy.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8415,
+     "lng": 14.544,
+     "done": false
+    },
+    {
+     "id": "b78s9a6h",
+     "name": "St. Peter's Pool",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Jeden z nejhezčích přírodních bazénů na Maltě. Čistá, modrá voda, vhodné ke šnorchlování a kameny okolo pro opalování.\nPřišli jsme sem poměrně brzy, ještě když tu skoro nikdo nebyl, skákalo se tu z útesu do vody a potkaly jsme nějaké Češky, které nám skok natočily.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "DŮLEŽITÉ! Vzít si s sebou pití, opalovák, svačinku, není tady žádný obchod, nic.",
+     "lat": 35.8336,
+     "lng": 14.562,
+     "done": false
+    },
+    {
+     "id": "oenwebp4",
+     "name": "Ras il-Fenek",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Vyhlídka, ke které se dá dojít, nešli jsme až úplně nakonec, protože výhledy byly krásné po celé cestě.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.838,
+     "lng": 14.57,
+     "done": false
+    },
+    {
+     "id": "h4wc6oix",
+     "name": "Ta' Kalanka Sea Cave",
+     "cat": "Jeskyně",
+     "time": "",
+     "desc": "Někde tu měla být méně známá jeskyně, ale byly u ní celkem velké vlny, tak jsme tam ani neplavali. Cesta sem byla velmi náročná, velmi na nás svítilo slunce, které bylo úplně nahoře a pálilo. Nebyl tu žádný stín, do kterého bychom se mohli schovat, tak jsme šli dál.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.844,
+     "lng": 14.573,
+     "done": false
+    },
+    {
+     "id": "vcq6wanz",
+     "name": "Munxar Path",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Další vyhlídka po cestě a dostali jsme se podél pláže až do města.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.853,
+     "lng": 14.576,
+     "done": false
+    },
+    {
+     "id": "d9kpdfui",
+     "name": "St. Thomas Bay Sandy beach",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Došli jsme na ubytování odložit si batoh a na chvilku se schovat před sluncem, udělali jsme si pozdní oběd a poté ještě vyrazili na tuhle pláž, kde jsme se vykoupali.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.854,
+     "lng": 14.568,
+     "done": false
+    }
+   ],
+   "intro": "Dneska jsme dojeli autobusem do Marsaxlokku a poté jsme šli pěší túru až do Marsaskaly. Jeli jsme úplně nejdřívějším autobusem, co to šlo, abychom to hezky všechno stíhali.",
+   "mapLinks": []
+  },
+  {
+   "id": "lx7s30gj",
+   "label": "Den 5",
+   "date": "So 2. 9. 2023",
+   "title": "Tři města, Fort St. Angelo a první scooter",
+   "stay": "Msida",
+   "stayUrl": "https://www.airbnb.cz/rooms/41873848",
+   "places": [
+    {
+     "id": "705jqyan",
+     "name": "Vittoriosa (Birgu)",
+     "cat": "Město",
+     "time": "",
+     "desc": "Bývalé hlavní sídlo rytířů.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.888,
+     "lng": 14.522,
+     "done": false
+    },
+    {
+     "id": "yg8o30dp",
+     "name": "Fort St. Angelo",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Tady jsme si zakoupili naši multi-vstupenku na všechno a šli jsme se podívat do pevnosti. Našli jsme i pár hradeb, ze kterých bylo krásně vidět na centrum Valletty.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.892,
+     "lng": 14.518,
+     "done": false
+    },
+    {
+     "id": "732fgxfl",
+     "name": "Bormla Waterfront",
+     "cat": "Město",
+     "time": "",
+     "desc": "Cestou jsme potkali tuhle železnou sochu, ale nevíme, co měla symbolizovat.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.885,
+     "lng": 14.515,
+     "done": false
+    },
+    {
+     "id": "lke9dope",
+     "name": "Senglea Basilica",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8875,
+     "lng": 14.517,
+     "done": false
+    },
+    {
+     "id": "91bpc4tf",
+     "name": "Tarxien Temples",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Pozůstatky čtyř chrámů se zdobenými kamennými kvádry, reliéfy, velkými sochami a oltáři. Chrámy byly velmi pěkně popsané s cedulemi o jednotlivých místnostech a co se zde nacházelo atd. Pokud bychom je ale nečetli, tak to tu projdeme za malou chvilku, je to jen takový malý okruh.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.869,
+     "lng": 14.512,
+     "done": false
+    },
+    {
+     "id": "pzdrley6",
+     "name": "St Julian's",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Autobusem jsme dojeli na ubytování, dali jsme si sem věci a po cestě zpět jsme všude viděli scootry. Stáhli jsme si jejich aplikaci, zjistili, že to funguje jako koloběžky u nás, a jeli jsme se projet na pláž. Jeli jsme do Saint Julian's, což by mělo být turistické město se spoustou barů a hotelů. Kde se nám líbilo, tak jsme zastavili a udělali si spontánní procházku.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.918,
+     "lng": 14.489,
+     "done": false
+    }
+   ],
+   "intro": "Ráno jsme dojeli autobusem do hlavního města Malty, Valletty. Byli jsme na Vittoriose, Fort St. Angelo a dalších a odpoledne jsme si udělali odpočinkové a projeli jsme se na scootru na zmrzlinu a na pláž.",
+   "mapLinks": []
+  },
+  {
+   "id": "mx5b81cn",
+   "label": "Den 6",
+   "date": "Ne 3. 9. 2023",
+   "title": "Celá Valletta a západ slunce na Manoel Island",
+   "stay": "Msida",
+   "stayUrl": "https://www.airbnb.cz/rooms/41873848",
+   "places": [
+    {
+     "id": "rn3m0br9",
+     "name": "City Gate",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Brána do Valletty, navrhl ji architekt Renzo Piano jako bránu v městských hradbách.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.896,
+     "lng": 14.509,
+     "done": false
+    },
+    {
+     "id": "3b9jevah",
+     "name": "Knisja Santa Katerina tal-Italja",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8965,
+     "lng": 14.51,
+     "done": false
+    },
+    {
+     "id": "5y5rjrfj",
+     "name": "Auberge de Castille",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Tato obrovská budova se nám velmi líbila, nebyla na našem seznamu, kam jsme se chtěli jít podívat. Po vyhledání jsme zjistili, že je to barokní hostinec ze 40. let 18. století a dnes tam sídlí úřad předsedy vlády.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.895,
+     "lng": 14.512,
+     "done": false
+    },
+    {
+     "id": "3ysklzo8",
+     "name": "National Museum of Archaeology",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Muzeum archeologie, celkem rozsáhlá egyptská sbírka, hodně informací i o Maltě a válce.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8975,
+     "lng": 14.511,
+     "done": false
+    },
+    {
+     "id": "o8eklxc6",
+     "name": "Saint John's Co-Cathedral",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8978,
+     "lng": 14.5125,
+     "done": false
+    },
+    {
+     "id": "7bphjh5q",
+     "name": "Grand Master's Palace",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.899,
+     "lng": 14.514,
+     "done": false
+    },
+    {
+     "id": "x9mued0v",
+     "name": "St. Paul's Cathedral",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.901,
+     "lng": 14.515,
+     "done": false
+    },
+    {
+     "id": "4px1g7xe",
+     "name": "National War Museum (Fort St Elmo)",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Pevnost Fort St Elmo a zároveň historické muzeum. Pevnost se nám velmi líbila, v každé části byla jiná expozice, všude byly krásné výhledy na lodičky a přístav.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.9025,
+     "lng": 14.519,
+     "done": false
+    },
+    {
+     "id": "4oajdaus",
+     "name": "Lower Barrakka Gardens",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Tady jsme si zase na chviličku sedli do parku, ale bylo tu na nás hrozně moc lidí, takže jsme tu moc dlouho nevydrželi a šli dál. Je to maličký park s památníky, květinami a sochami.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8995,
+     "lng": 14.518,
+     "done": false
+    },
+    {
+     "id": "uxic9l75",
+     "name": "Siege Bell War Memorial",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Památník války, jen taková zvonice, kde se dá vyjít nahoru.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8985,
+     "lng": 14.5175,
+     "done": false
+    },
+    {
+     "id": "d2ptxa03",
+     "name": "Upper Barrakka Gardens",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Šli jsme takovou ne úplně hlavní cestou, až to vypadalo, že se nahoru snad ani nedostaneme, ale nakonec jsme objevili schody. Výhledy opět krásné a na všechno.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.895,
+     "lng": 14.5125,
+     "done": false
+    },
+    {
+     "id": "a894z6zz",
+     "name": "Saluting Battery",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Náhodou jsme se ocitli kousek od Saluting Battery, byli jsme se podívat na výhled a všimli jsme si těchto kanónů. Viděli jsme cedulku, kde bylo napsáno, že každý den z nich střílí ve 12:00 a v 16:00. Bylo 14:00, tak jsme šli ještě na chvilku do centra a pak jsme se vrátili, abychom viděli střelbu.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8945,
+     "lng": 14.513,
+     "done": false
+    },
+    {
+     "id": "kp2vw1k5",
+     "name": "Manoel Island",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Zaparkovali jsme na začátku ostrova, koupili si pití a mlsání a došli jsme až na konec ostrůvku, kde jsme měli výhled na staré i nové město. Sledovali jsme západ slunce a taky krabíky, kteří tam všude okolo běhali.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.903,
+     "lng": 14.502,
+     "done": false
+    }
+   ],
+   "intro": "Ráno jsme dojeli autobusem do Valletty a celou jsme si ji prošli. Počasí nám velmi přálo, vyrazili jsme brzy, a když začalo moc svítit slunce, tak jsme zalezli do muzea.\nNavštívili jsme i spoustu dalších věcí, které nejsou ani tady v plánu, ani v Google mapách. Nejlepší se nám zdálo projít si celou Vallettu, všechny uličky a najít, co se nám kde bude líbit, + z mapičky multi-vstupenky jsme si vybrali nějaká muzea, do kterých jsme se taky podívali.\nKdyž jsme ukončili naši procházku, tak jsme měli ještě celkem dost času, a tak jsme si našli scooter a jeli jsme se podívat na Manoel Island.",
+   "mapLinks": []
+  },
+  {
+   "id": "meq4h9nm",
+   "label": "Den 7",
+   "date": "Po 4. 9. 2023",
+   "title": "Čínská zahrada a šnorchlování v Pembroke",
+   "stay": "Msida",
+   "stayUrl": "https://www.airbnb.cz/rooms/41873848",
+   "places": [
+    {
+     "id": "dpace2il",
+     "name": "Chinese Garden of Serenity",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Udělali jsme si malou projížďku do této čínské zahrady, sedli jsme si tu k jednomu ze stolů a dali jsme si svačinu. Bylo to velmi příjemné, nikdo tu nebyl, ptáci zpívali a byl tu opravdu klid.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.878,
+     "lng": 14.487,
+     "done": false
+    },
+    {
+     "id": "lwdgt0cr",
+     "name": "Pembroke Pool",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Potom jsme se jeli ještě projet až k Pembroke Pool, kde jsme se procházeli, koupali a šnorchlovali celé odpoledne. Bohužel jsme viděli jen pár rybiček, jinak nic moc zajímavého z podmořského života tu nebylo.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.933,
+     "lng": 14.48,
+     "done": false
+    },
+    {
+     "id": "ysasgwqx",
+     "name": "St George's Bay",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.926,
+     "lng": 14.489,
+     "done": false
+    }
+   ],
+   "intro": "Dneska mám trošku problém s tím, co jsme dělali dopoledne.\nKaždopádně se nám zalíbil scooter a dojeli jsme s ním až do Chinese Garden of Serenity. Původně nebyla v plánu, ale někde ve městě v infocentru jsme si vzali letáček a zjistili jsme, že existuje.",
+   "mapLinks": []
+  },
+  {
+   "id": "olv91v2y",
+   "label": "Den 8",
+   "date": "Út 5. 9. 2023",
+   "title": "Mosta, ptačí park a opuštěné katakomby",
+   "stay": "San Pawl il-Baħar",
+   "stayUrl": "https://www.airbnb.cz/rooms/970891586201044113",
+   "places": [
+    {
+     "id": "fuk96mmu",
+     "name": "Mosta Rotunda",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Neoklasicistní kostel, katolický. Dalo se vyjít nahoru ke kopuli a projít se venku na \"balkóně\". Zajímavá byla tahle bomba, která spadla do kostela, když se tam všichni modlili, a nevybuchla. Doteď je tam jako památka na zázrak, protože všichni přežili ve zdraví.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.9093,
+     "lng": 14.426,
+     "done": false
+    },
+    {
+     "id": "pfybtvnf",
+     "name": "Bird Park Malta",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Další zastávka, přírodní rezervace s mnoha druhy ptáků a dalšími zvířaty. Když jsme přijeli, mysleli jsme si, že mají zavřeno, ale byla tam jedna paní, která se o všechna zvířata starala a zároveň hlídala vstup.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.942,
+     "lng": 14.418,
+     "done": false
+    },
+    {
+     "id": "081zdhc3",
+     "name": "Salina Catacombs",
+     "cat": "Jeskyně",
+     "time": "",
+     "desc": "Opuštěné katakomby, museli jsme je velmi hledat, šli jsme přes pole a skrz kaktusy a ani jsme nevěděli, jestli jdeme správně. Nakonec jsme je našli, cedule zákaz vstupu, soukromý pozemek nás překvapila, ale nezastavila a hned za ní byly katakomby. Našli jsme si u nich na parkovišti scooter a jeli na ubytování.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.944,
+     "lng": 14.424,
+     "done": false
+    },
+    {
+     "id": "pfmdqq0h",
+     "name": "Malta National Aquarium",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "O akváriu nám vyprávěla paní, kterou jsme potkali v letadle. Říkala, že je malinké a hodně skromné, což byla pravda, ale nám se v něm i tak líbilo.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.9545,
+     "lng": 14.417,
+     "done": false
+    },
+    {
+     "id": "koch5kbh",
+     "name": "Qawra Pool",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Potom jsme se ještě prošli na tohle velmi krásné místo. Z jedné strany bylo moře klidné a dalo se v něm koupat a z druhé byly velké vlny a střídavě se místa zaplavovala a odplavovala podle síly vlny.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.957,
+     "lng": 14.421,
+     "done": false
+    }
+   ],
+   "intro": "Ráno jsme vyrazili podívat se do Mosty na rotundu. Chvíli jsme se tam prošli po okolí a pak nastoupili na další autobus a jeli do Saint Paul's Bay.\nS ubytováním jsme měli trošku problém, řešili jsme ho teprve den dopředu, protože s naším původním byly komplikace. Pán, u kterého jsme měli bydlet, nám na naši zprávu, jak je to s check-inem, napsal, že Airbnb mělo ubytování zrušit, protože mu tam praskla trubka. Následoval dlouhý rozhovor s podporou Airbnb, která má podporu někde v Americe (což jsme zjistili, až když nám přišel účet za telefon). Ale nakonec všechno dobře dopadlo a my měli tohle velmi hezké ubytování i s bazénem.",
+   "mapLinks": []
+  },
+  {
+   "id": "a4vogtgt",
+   "label": "Den 9",
+   "date": "St 6. 9. 2023",
+   "title": "Coral Lagoon, trajekt na Gozo a Ġgantija",
+   "stay": "Marsalforn (Gozo)",
+   "stayUrl": "https://www.airbnb.cz/rooms/35414759",
+   "places": [
+    {
+     "id": "halyqidr",
+     "name": "Coral Lagoon",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "Ke Coral Lagoon byla pěkná procházka, dá se tam jet podívat i na lodičce a viděli jsme tam nějaké potápěče.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.981,
+     "lng": 14.341,
+     "done": false
+    },
+    {
+     "id": "c87smv70",
+     "name": "It-Torri L-Aħmar (Red Tower)",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Když jsme čekali na autobus, který nás odveze k trajektu, tak jsme ze zastávky viděli takový pěkný červený hrad. Až se sem někdy vrátíme, určitě se na něj zajedeme podívat.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.983,
+     "lng": 14.357,
+     "done": false
+    },
+    {
+     "id": "ay5h9r3j",
+     "name": "Trajekt Ċirkewwa – Mġarr",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Autobusem jsme dojeli až k přístavu, kde jsme nastoupili na trajekt a jeli na Gozo. Cesta byla příjemná, hezky foukalo a uvnitř se dalo zakoupit občerstvení. Lístek jsme si koupili rovnou tam i zpět.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.987,
+     "lng": 14.329,
+     "done": false
+    },
+    {
+     "id": "0ebnpi4w",
+     "name": "Ġgantija",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Areál se zachovalými vápencovými chrámy z mladší doby kamenné. Velké návštěvnické centrum a jako první jsme navštívili vnitřní muzeum a až potom chrámy.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.047,
+     "lng": 14.269,
+     "done": false
+    },
+    {
+     "id": "zcea8sb7",
+     "name": "Ta' Kola Windmill",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Náš první cíl na Gozu byl tento mlýn. Ani jsme o něm nevěděli, dozvěděli jsme se o něm z našeho multi-vstupenka letáčku. Byl malinký, spíš takové muzeum o tom, jak kdysi fungoval. Bylo to zajímavé a kousek odsud byl Ġgantija chrám, na který jsme chtěli.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.045,
+     "lng": 14.266,
+     "done": false
+    },
+    {
+     "id": "5z97scne",
+     "name": "Xagħra Parish Church",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Katolický kostel.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.05,
+     "lng": 14.265,
+     "done": false
+    },
+    {
+     "id": "sp2cmeaq",
+     "name": "Port de Marsalforn",
+     "cat": "Město",
+     "time": "",
+     "desc": "Po návštěvě Xagħry jsme dojeli do Marsalforn, kde jsme se ubytovali a šli se projít do centra, najít restauraci na večeři a taky jsme si dali výbornou zmrzlinu.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.072,
+     "lng": 14.259,
+     "done": false
+    }
+   ],
+   "intro": "Dneska náš hlavní úkol byl dostat se na Gozo. Vyrazili jsme ráno, abychom stihli ještě Coral Lagoon.\nPo příjezdu na Gozo jsme jeli na první zastávku: Xagħra.",
+   "mapLinks": []
+  },
+  {
+   "id": "ratrzamq",
+   "label": "Den 10",
+   "date": "Čt 7. 9. 2023",
+   "title": "Victoria, Blue Hole a projížďka scooterem",
+   "stay": "Marsalforn (Gozo)",
+   "stayUrl": "https://www.airbnb.cz/rooms/35414759",
+   "places": [
+    {
+     "id": "s1yw0o2n",
+     "name": "Citadel (Victoria)",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Cittadella, komplex se spoustou dalších věcí: Gozo Nature Museum, The Old Prison, Il-Muzew tal-Arkeologija…",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.046,
+     "lng": 14.239,
+     "done": false
+    },
+    {
+     "id": "6j7dd4pt",
+     "name": "Cathedral of the Assumption",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Katedrála na Gozu: katedrála z 18. století. Byla postavena v barokním stylu na místě starořímského chrámu bohyně Juno.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.0465,
+     "lng": 14.2395,
+     "done": false
+    },
+    {
+     "id": "v348cgfg",
+     "name": "Sacred Heart Parish Church",
+     "cat": "Kostel",
+     "time": "",
+     "desc": "Katolický kostel.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.044,
+     "lng": 14.242,
+     "done": false
+    },
+    {
+     "id": "o8x10tv4",
+     "name": "Blue Hole",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Blue Hole je úplně na západě ostrova. Strávili jsme tu hodně času, fotili jsme se, prošli jsme se, mrkli jsme shora i zdola a taky jsme tu šli na lodičku. Bylo to trošku stresující, jak byla malinká a hodně se v moři houpala, ale ostatním to nevadilo.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.0533,
+     "lng": 14.1886,
+     "done": false
+    },
+    {
+     "id": "1ffbyguc",
+     "name": "Cliff Spot (Xlendi)",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Před koupáním nás velmi zajímalo, kam vedou takové dlouhé schody, zjistili jsme, že do takové malé jeskyňky s výhledem.\nZpátky na ubytování jsme dojeli na scooteru, byla to skvělá projížďka.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 36.029,
+     "lng": 14.214,
+     "done": false
+    }
+   ],
+   "intro": "Dnes jsme měli velmi cestovatelský den. Ráno jsme vyrazili autobusem do Victorie, potom k Blue Hole. Poté jsme dojeli autobusem do Xlendi.",
+   "mapLinks": []
+  },
+  {
+   "id": "nlcggxs7",
+   "label": "Den 11",
+   "date": "Pá 8. 9. 2023",
+   "title": "Katakomby a Mdina",
+   "stay": "Żurrieq",
+   "stayUrl": "https://www.airbnb.cz/rooms/865147050213790990",
+   "places": [
+    {
+     "id": "g0jifo7n",
+     "name": "St Paul's Catacombs",
+     "cat": "Jeskyně",
+     "time": "",
+     "desc": "Archeologické muzeum, katakomby. Je jich tam opravdu hodně skrz St. Paul's a St. Agatha komplexy.",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.882,
+     "lng": 14.399,
+     "done": false
+    },
+    {
+     "id": "o7jz9i72",
+     "name": "Mdina",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.886,
+     "lng": 14.403,
+     "done": false
+    }
+   ],
+   "intro": "Už jsme přestali stíhat, takže jsme museli vynechat skoro všechny pláže a další věci, co jsme chtěli vidět.\nDojeli jsme jen do posledních katakomb, prošli jsme si Mdinu.\nMdina je bývalé hlavní město, je velmi středověká. Všude jsou zase kostely a pěkná architektura. V centru se může jen pěšky nebo na kole a natáčely se tady Hry o trůny.\nNa cestě a v Mdině jsme strávili celý den, byli jsme také v druhých katakombách hned vedle: St. Agatha's Historical Complex a v Mdina Dungeons Museum.",
+   "mapLinks": []
+  },
+  {
+   "id": "1gjc61yt",
+   "label": "Den 12",
+   "date": "So 9. 9. 2023",
+   "title": "Żurrieq, Pretty Bay a let domů",
+   "stay": "",
+   "stayUrl": "",
+   "places": [
+    {
+     "id": "ml1gvxee",
+     "name": "Pretty Bay",
+     "cat": "Pláž",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.83,
+     "lng": 14.535,
+     "done": false
+    },
+    {
+     "id": "qpcmyitd",
+     "name": "Malta International Airport",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 35.8575,
+     "lng": 14.4775,
+     "done": false
+    },
+    {
+     "id": "auob7605",
+     "name": "Letiště Václava Havla Praha",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "parking": "",
+     "fee": "",
+     "booking": "",
+     "web": "",
+     "tip": "",
+     "lat": 50.1008,
+     "lng": 14.26,
+     "done": false
+    }
+   ],
+   "intro": "Dnes už jsme jen prošli Żurrieq a dojeli na pláž, naposledy se vykoupat.\nV 16:30 jsme vyrazili na letiště a v 18:40 už jsme letěli do Prahy.",
+   "mapLinks": []
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "persons": [
+   "Maruš",
+   "Vítek"
+  ],
+  "rates": {
+   "EUR": 24.2,
+   "CZK": 1
+  },
+  "estimate": [],
+  "actual": [
+   {
+    "id": "fzbkpugx",
+    "day": "",
+    "cat": "Letenky",
+    "name": "Letenky Praha – Řím",
+    "amount": "1658",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "8kezb6c7",
+    "day": "",
+    "cat": "Letenky",
+    "name": "Letenky Řím – Malta",
+    "amount": "1182",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "79y1n2my",
+    "day": "",
+    "cat": "Letenky",
+    "name": "Letenky Malta – Praha",
+    "amount": "5572",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "mqmd5iz4",
+    "day": "",
+    "cat": "Ostatní",
+    "name": "Decathlon",
+    "amount": "1377",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "enm25in3",
+    "day": "",
+    "cat": "Ostatní",
+    "name": "Fotáček",
+    "amount": "499",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "9q5h32l6",
+    "day": "",
+    "cat": "Pojištění a doklady",
+    "name": "Pojištění",
+    "amount": "428",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "7qknync0",
+    "day": "",
+    "cat": "Ostatní",
+    "name": "Adaptéry",
+    "amount": "557",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "zflj2e6k",
+    "day": "",
+    "cat": "Jídlo a pití",
+    "name": "Káva",
+    "amount": "109",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "rbht5i1g",
+    "day": "",
+    "cat": "Pojištění a doklady",
+    "name": "Vrácení od pojišťovny",
+    "amount": "-1410",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "kht46pqe",
+    "day": "ln7phn2b",
+    "cat": "Ubytování",
+    "name": "Ubytování Řím (2 noci)",
+    "amount": "3006",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "1cm0pxb9",
+    "day": "bpqgsp6g",
+    "cat": "Ubytování",
+    "name": "Ubytování Marsaskala (2 noci)",
+    "amount": "3266",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "x4xxhyhv",
+    "day": "lx7s30gj",
+    "cat": "Ubytování",
+    "name": "Ubytování Msida (3 noci, náš podíl)",
+    "amount": "2546",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "cxa32f5e",
+    "day": "olv91v2y",
+    "cat": "Ubytování",
+    "name": "Ubytování San Pawl il-Baħar",
+    "amount": "1551",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "lhi2bp9x",
+    "day": "a4vogtgt",
+    "cat": "Ubytování",
+    "name": "Ubytování Żebbuġ/Marsalforn (2 noci)",
+    "amount": "3438",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "gc6gh6dk",
+    "day": "nlcggxs7",
+    "cat": "Ubytování",
+    "name": "Ubytování Żurrieq",
+    "amount": "2200",
+    "cur": "CZK",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "oj7uv21k",
+    "day": "ln7phn2b",
+    "cat": "Doprava",
+    "name": "Vlak z letiště (Řím)",
+    "amount": "16",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "4hu4twj4",
+    "day": "yx2xf0rn",
+    "cat": "Doprava",
+    "name": "MHD Řím (celkem)",
+    "amount": "19.5",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "ef5bx681",
+    "day": "yx2xf0rn",
+    "cat": "Ostatní",
+    "name": "Suvenýry Řím (celkem)",
+    "amount": "22.5",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "y2z382zp",
+    "day": "yx2xf0rn",
+    "cat": "Atrakce a vstupy",
+    "name": "Lodička Villa Borghese",
+    "amount": "8",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "dyq8pvcj",
+    "day": "ln7phn2b",
+    "cat": "Jídlo a pití",
+    "name": "Nákup Řím",
+    "amount": "14",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "g0eg3yzi",
+    "day": "yx2xf0rn",
+    "cat": "Jídlo a pití",
+    "name": "Obchod Řím (celkem)",
+    "amount": "46.3",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "xxxbeaum",
+    "day": "yx2xf0rn",
+    "cat": "Ostatní",
+    "name": "Lékárna Řím",
+    "amount": "20.9",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "vvvmti0o",
+    "day": "yx2xf0rn",
+    "cat": "Jídlo a pití",
+    "name": "Pizza",
+    "amount": "4.8",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "yka8hf6e",
+    "day": "yx2xf0rn",
+    "cat": "Jídlo a pití",
+    "name": "Pití Řím (celkem)",
+    "amount": "15.6",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "fe41w18e",
+    "day": "yx2xf0rn",
+    "cat": "Jídlo a pití",
+    "name": "Zmrzlina Řím (celkem)",
+    "amount": "12",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "1m4bunib",
+    "day": "yx2xf0rn",
+    "cat": "Jídlo a pití",
+    "name": "Těstoviny Pastasciutta (celkem)",
+    "amount": "44",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "euult6ip",
+    "day": "yx2xf0rn",
+    "cat": "Jídlo a pití",
+    "name": "Káva Řím (celkem)",
+    "amount": "10.1",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "vs9hxl5p",
+    "day": "bpqgsp6g",
+    "cat": "Doprava",
+    "name": "MHD Malta, Tallinja card (celkem)",
+    "amount": "64",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "mr8afo4m",
+    "day": "lx7s30gj",
+    "cat": "Doprava",
+    "name": "Scooter (celkem za Maltu)",
+    "amount": "37",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "3nebmyxp",
+    "day": "bpqgsp6g",
+    "cat": "Doprava",
+    "name": "Uber/taxi z letiště",
+    "amount": "10.8",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "1sk6twtp",
+    "day": "a4vogtgt",
+    "cat": "Doprava",
+    "name": "Trajekt na Gozo",
+    "amount": "9.3",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "rws64o08",
+    "day": "olv91v2y",
+    "cat": "Atrakce a vstupy",
+    "name": "Zoo / Bird Park",
+    "amount": "18",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "31iqwixv",
+    "day": "4fc2cey8",
+    "cat": "Ostatní",
+    "name": "Losy",
+    "amount": "4",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "jcqodmsc",
+    "day": "meq4h9nm",
+    "cat": "Ostatní",
+    "name": "Doktor",
+    "amount": "12",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "7t1soo5f",
+    "day": "meq4h9nm",
+    "cat": "Ostatní",
+    "name": "Lékárna Malta",
+    "amount": "13.4",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "hjpqqlun",
+    "day": "4fc2cey8",
+    "cat": "Ostatní",
+    "name": "Krémík",
+    "amount": "7.5",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "lwyj4jkk",
+    "day": "lx7s30gj",
+    "cat": "Atrakce a vstupy",
+    "name": "Vstupy (Malta multi-vstupenka a další)",
+    "amount": "76",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "5y6gqd2p",
+    "day": "bpqgsp6g",
+    "cat": "Jídlo a pití",
+    "name": "Jídlo v restauracích Malta (celkem)",
+    "amount": "70.6",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "hyc9lsm3",
+    "day": "4fc2cey8",
+    "cat": "Jídlo a pití",
+    "name": "Nákupy Malta (celkem)",
+    "amount": "125.1",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "z5428yuo",
+    "day": "mx5b81cn",
+    "cat": "Jídlo a pití",
+    "name": "Svačinky Malta (celkem)",
+    "amount": "55.7",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "8try4tyg",
+    "day": "meq4h9nm",
+    "cat": "Jídlo a pití",
+    "name": "McDonald's",
+    "amount": "20",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "s1ftuioy",
+    "day": "olv91v2y",
+    "cat": "Jídlo a pití",
+    "name": "KFC",
+    "amount": "12.9",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   },
+   {
+    "id": "jz5jf3wz",
+    "day": "a4vogtgt",
+    "cat": "Jídlo a pití",
+    "name": "Zmrzlina Marsalforn",
+    "amount": "5",
+    "cur": "EUR",
+    "payer": -1,
+    "method": "karta",
+    "note": ""
+   }
+  ],
+  "days": 12,
+  "nights": 11,
+  "variants": {
+   "A": "Varianta A",
+   "B": "Varianta B"
+  },
+  "useVariant": "A",
+  "limit": ""
+ },
+ "ratings": {
+  "criteria": [
+   {
+    "id": "akiunuie",
+    "name": "Cena",
+    "hint": "10 = levné"
+   },
+   {
+    "id": "1tv5o0j2",
+    "name": "Vůně",
+    "hint": ""
+   },
+   {
+    "id": "haial5wl",
+    "name": "Jídlo",
+    "hint": ""
+   },
+   {
+    "id": "bt9f7i3x",
+    "name": "MHD",
+    "hint": ""
+   },
+   {
+    "id": "l8sy911o",
+    "name": "Lidi",
+    "hint": "10 = hodní"
+   },
+   {
+    "id": "j66hg2xv",
+    "name": "Stres",
+    "hint": "10 = klid"
+   },
+   {
+    "id": "8pyfxz1h",
+    "name": "Hluk",
+    "hint": "10 = ticho"
+   },
+   {
+    "id": "fj5lakui",
+    "name": "Bez scamu",
+    "hint": ""
+   },
+   {
+    "id": "lw6o1nmx",
+    "name": "Pěšky",
+    "hint": "10 = vše pěšky"
+   },
+   {
+    "id": "2wwktgc7",
+    "name": "Angličtina",
+    "hint": ""
+   },
+   {
+    "id": "wh5zdl5e",
+    "name": "Krysy a škůdci",
+    "hint": "0 hodně, 10 žádní"
+   }
+  ],
+  "cities": [
+   {
+    "id": "5r2m2hed",
+    "name": "Řím",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "d78djb3z",
+    "name": "Marsaskala",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "g95kesil",
+    "name": "Valletta",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "vyndzoth",
+    "name": "Msida",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "o0vco9x5",
+    "name": "St Julian's",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "pd530naw",
+    "name": "San Pawl il-Baħar",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "uijcpc6v",
+    "name": "Gozo (Marsalforn)",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "m6rqpn5a",
+    "name": "Mdina",
+    "scores": {},
+    "note": ""
+   },
+   {
+    "id": "p6qog2h2",
+    "name": "Żurrieq",
+    "scores": {},
+    "note": ""
+   }
+  ]
+ },
+ "packing": {
+  "groups": [
+   {
+    "id": "z84cumq1",
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "id": "l9qhia9z",
+      "text": "Letenky",
+      "done": false
+     },
+     {
+      "id": "w31ry37e",
+      "text": "Cestovní pojištění",
+      "done": false
+     },
+     {
+      "id": "l3g23lf7",
+      "text": "Ubytování",
+      "done": false
+     },
+     {
+      "id": "zz0rjju6",
+      "text": "Rezervace katakomb (i několik měsíců dopředu!)",
+      "done": false
+     },
+     {
+      "id": "l5tbmyhb",
+      "text": "Aplikace Trenitalia",
+      "done": false
+     },
+     {
+      "id": "57ljaii3",
+      "text": "Aplikace na scootry",
+      "done": false
+     },
+     {
+      "id": "zfb7dmoe",
+      "text": "Adaptér na maltské zásuvky (typ G)",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "3oqnsc1n",
+    "name": "Na pláž",
+    "items": [
+     {
+      "id": "c7gjwwp9",
+      "text": "Plavky",
+      "done": false
+     },
+     {
+      "id": "fvfhzxpb",
+      "text": "Šnorchl a brýle",
+      "done": false
+     },
+     {
+      "id": "v4c29fx2",
+      "text": "Opalovací krém",
+      "done": false
+     },
+     {
+      "id": "ap70gbfu",
+      "text": "Pokrývka hlavy",
+      "done": false
+     },
+     {
+      "id": "fxblmzc8",
+      "text": "Láhev na vodu a svačina (u St. Peter's Pool nic není)",
+      "done": false
+     },
+     {
+      "id": "4j7ti31h",
+      "text": "Ručník",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "djcd55e6",
+    "name": "Oblečení",
+    "items": [
+     {
+      "id": "7sjy9q0v",
+      "text": "Lehké oblečení",
+      "done": false
+     },
+     {
+      "id": "tkv5dtro",
+      "text": "Šátek do kostelů",
+      "done": false
+     },
+     {
+      "id": "a9p3p606",
+      "text": "Pohodlné boty",
+      "done": false
+     },
+     {
+      "id": "sp7yiv9z",
+      "text": "Sandály do vody",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "45fm11gw",
+    "name": "Lékárnička",
+    "items": [
+     {
+      "id": "1ai54vdh",
+      "text": "Náplasti",
+      "done": false
+     },
+     {
+      "id": "prm1rvox",
+      "text": "Krém po opalování",
+      "done": false
+     },
+     {
+      "id": "icsopoyc",
+      "text": "Paralen a Ibalgin",
+      "done": false
+     },
+     {
+      "id": "dx6wl1h8",
+      "text": "Endiaron / Imodium",
+      "done": false
+     }
+    ]
+   }
+  ]
+ },
+ "updatedAt": 0,
+ "mapUrl": "",
+ "yandex": false,
+ "mapShapes": []
+}

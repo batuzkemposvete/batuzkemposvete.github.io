@@ -171,14 +171,14 @@ const trips=[
  ['city','Londýn','Prodloužený víkend · únor 2025',['Trhy','Muzea','Útrata']],
  ['sea','Balkán','Autem · 13 dní · září 2024',['Sarajevo','Pobřeží','Trasy','Ubytování']],
  ['city','Gdaňsk','Víkend · listopad 2023',['Staré město','Kavárny']],
- ['sea','Řím a Malta','12 dní · srpen–září 2023',['Gozo','Mdina','Katakomby','Pláže']],
+ ['sea','Řím a Malta','12 dní · srpen–září 2023',['Gozo','Mdina','Katakomby','Pláže'],'/itinerare/rim-malta-2023/'],
  ['city','Severní Itálie','7 dní · srpen 2023',['Bergamo','Lago di Como','Turín','Janov']],
  ['city','Riga','5 dní · únor 2023',['Muzea','Kavárny']],
  ['sea','Švédsko','4 dny · leden 2023',['Göteborg','Souostroví','Stockholm']],
  ['city','Kodaň','5 dní · červen 2022',['Copenhagen Card','Tivoli']]
-].map(([k,t,d,tags])=>({k,t:'Next stop: '+t,d,tags,s:'Itinerář připravuju'}));
+].map(([k,t,d,tags,u])=>({k,t:'Next stop: '+t,d,tags,u,s:u?'Otevřít itinerář →':'Itinerář připravuju'})).sort((a,b)=>!!b.u-!!a.u);
 const cardsEl=document.getElementById('cards');let showAll=false;
-const drawCards=()=>{cardsEl.innerHTML=trips.slice(0,showAll?trips.length:3).map(x=>`<article class="trip">${scene(x.k,200)}<div class="b"><span class="k">${esc(x.d)}</span><h3>${esc(x.t)}</h3><ul>${x.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><span class="soon">${esc(x.s)}</span></div></article>`).join('');document.getElementById('moreBtn').textContent=showAll?'Zobrazit méně':'Zobrazit všech '+trips.length+' cest';};
+const drawCards=()=>{cardsEl.innerHTML=trips.slice(0,showAll?trips.length:3).map(x=>{const tag=x.u?'a':'article';return `<${tag} class="trip${x.u?' ready':''}"${x.u?` href="${x.u}"`:''}>${scene(x.k,200)}<div class="b"><span class="k">${esc(x.d)}</span><h3>${esc(x.t)}</h3><ul>${x.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><span class="soon">${esc(x.s)}</span></div></${tag}>`}).join('');document.getElementById('moreBtn').textContent=showAll?'Zobrazit méně':'Zobrazit všech '+trips.length+' cest';};
 drawCards();document.getElementById('moreBtn').addEventListener('click',()=>{showAll=!showAll;drawCards();});
 const posts=[
  {k:'sea',c:'Z cest · Thajsko · srpen–září 2026',t:'Milý deníčku: Thajsko v číslech',p:'Sloni, had na cestě k vodopádu, bouře na moři a želva George. Pár vtipných momentů z cesty.',u:'/clanky/thajsko-mily-denicku/'},
