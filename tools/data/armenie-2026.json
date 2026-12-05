@@ -64,7 +64,13 @@
      "tip": "",
      "web": "",
      "lat": 40.1797,
-     "lng": 44.5106
+     "lng": 44.5106,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-09.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Kaskáda",
@@ -75,7 +81,25 @@
      "tip": "",
      "web": "",
      "lat": 40.1913,
-     "lng": 44.5153
+     "lng": 44.5153,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-06.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-17.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-10.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-02.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Yerevan View Point",
@@ -86,7 +110,25 @@
      "tip": "",
      "web": "",
      "lat": 40.1952,
-     "lng": 44.5163
+     "lng": 44.5163,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-24.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-30.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-01.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-16.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Náměstí Charlese Aznavoura",
@@ -119,7 +161,21 @@
      "tip": "",
      "web": "",
      "lat": 40.1777,
-     "lng": 44.5126
+     "lng": 44.5126,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-11.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-14.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/jerevan-29.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Vernisáž",
@@ -141,7 +197,13 @@
      "tip": "",
      "web": "",
      "lat": 40.1772,
-     "lng": 44.5145
+     "lng": 44.5145,
+     "photos": [
+      {
+       "u": "/assets/armenie/jerevan-25.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Tržnice GUM (Food market)",
@@ -375,5 +437,6 @@
  },
  "packing": {
   "groups": []
- }
+ },
+ "hero": "/assets/armenie/jerevan-06.jpg"
 }
