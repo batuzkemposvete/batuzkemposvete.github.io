@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261205c">
+<link rel="stylesheet" href="/assets/style.css?v=20261205d">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -184,9 +184,10 @@ drawCards();document.getElementById('moreBtn').addEventListener('click',()=>{sho
 const posts=[
  {k:'sea',c:'Z cest · Thajsko · srpen–září 2026',t:'Milý deníčku: Thajsko v číslech',p:'Sloni, had na cestě k vodopádu, bouře na moři a želva George. Pár vtipných momentů z cesty.',u:'/clanky/thajsko-mily-denicku/'},
  {k:'hills',c:'Připravuju · itinerář',t:'Roadtrip Arménií: kláštery a lávaš',p:'Trasa z Jerevanu přes Garni a Geghard až k jezeru Sevan, kde parkovat a kolik stojí vstupy.'},
-  {k:'rice',c:'Z cest · Vietnam · rozpočet',t:'Kolik nás doopravdy stál Vietnam',p:'26 dní, 47 tisíc na osobu i s letenkou a očkováním. Kam šly peníze, kde bych ušetřila a pár historek navíc.',u:'/clanky/kolik-stal-vietnam/'}
+  {k:'sea',c:'Z cest · Malta · koupání',t:'Malta: kde jsme se koupali a šnorchlovali',p:'Skalní bazény, laguny a Blue Hole na Gozu. Sedm míst k vodě a jeden západ slunce.',u:'/clanky/malta-koupani/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-08-07/548229/egja20fiudkq-90526e1c-0999-4acd-9245-2a1a1d2f83d3.jpg'},
+ {k:'rice',c:'Z cest · Vietnam · rozpočet',t:'Kolik nás doopravdy stál Vietnam',p:'26 dní, 47 tisíc na osobu i s letenkou a očkováním. Kam šly peníze, kde bych ušetřila a pár historek navíc.',u:'/clanky/kolik-stal-vietnam/'}
 ];
-document.getElementById('posts').innerHTML=`<a class="post big" href="${posts[0].u}">${scene(posts[0].k,300)}<div class="b"><span class="k">${esc(posts[0].c)}</span><h3>${esc(posts[0].t)}</h3><p>${esc(posts[0].p)}</p></div></a><div class="side">${posts.slice(1).map(x=>{const tg=x.u?'a':'div';return `<${tg} class="post"${x.u?` href="${x.u}"`:''}>${scene(x.k,220)}<div class="b"><span class="k">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div></${tg}>`}).join('')}</div>`;
+document.getElementById('posts').innerHTML=`<a class="post big" href="${posts[0].u}">${scene(posts[0].k,300)}<div class="b"><span class="k">${esc(posts[0].c)}</span><h3>${esc(posts[0].t)}</h3><p>${esc(posts[0].p)}</p></div></a><div class="side">${posts.slice(1).map(x=>{const tg=x.u?'a':'div';return `<${tg} class="post"${x.u?` href="${x.u}"`:''}>${x.ph?`<div class="pimg"><img src="${x.ph}?width=500" alt="" loading="lazy"></div>`:scene(x.k,220)}<div class="b"><span class="k">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div></${tg}>`}).join('')}</div>`;
 const up=[
  ['Květen 2027','Oslo','Prodloužený víkend v Norsku.'],
  ['Srpen–září 2027','Kostarika, Nikaragua, Guatemala','Národní parky, sopky, Tikal a jezera.'],
