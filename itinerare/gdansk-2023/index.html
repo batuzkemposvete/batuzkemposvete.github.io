@@ -137,12 +137,14 @@ const btns=document.getElementById('dayBtns');
 btns.innerHTML='<button type="button" data-i="-1" aria-pressed="true">Celá cesta</button>'+D.map((n,i)=>`<button type="button" data-i="${i}" aria-pressed="false" title="${esc(n)}">Den ${i+1}</button>`).join('');
 if(window.L){
  const map=L.map('map',{scrollWheelZoom:false});
- L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{attribution:'&copy; OpenStreetMap, &copy; CARTO',maxZoom:18}).addTo(map);
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const layer=L.layerGroup().addTo(map);
  const show=i=>{layer.clearLayers();const pts=P.filter(x=>i<0||x[3]===i);
   if(i>=0&&pts.length>1)layer.addLayer(L.polyline(pts.map(x=>[x[0],x[1]]),{color:'#B87E60',weight:2,dashArray:'4 6'}));
   pts.forEach(([la,ln,n,d])=>layer.addLayer(L.circleMarker([la,ln],{radius:6,color:'#3C4A39',weight:1.5,fillColor:'#B87E60',fillOpacity:.9}).bindPopup(`<b>${esc(n)}</b><br>${esc(D[d])}`)));
-  if(pts.length)map.fitBounds(pts.map(x=>[x[0],x[1]]),{padding:[30,30],maxZoom:14});
+  const med=k=>{const s=pts.map(x=>x[k]).sort((a,b)=>a-b);return s[Math.floor(s.length/2)]};
+  let fit=pts;if(i<0&&pts.length>2){const ml=med(0),mg=med(1);fit=pts.filter(x=>Math.abs(x[0]-ml)<3&&Math.abs(x[1]-mg)<4.5);if(fit.length<2)fit=pts;}
+  if(fit.length)map.fitBounds(fit.map(x=>[x[0],x[1]]),{padding:[30,30],maxZoom:14});
   btns.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));};
  // celá cesta: bez letišť v Praze, ať je vidět Řím i Malta
  show(-1);
