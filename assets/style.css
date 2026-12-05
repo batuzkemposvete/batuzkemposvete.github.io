@@ -29,7 +29,7 @@ p{margin:0}
 /* header */
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
-.logo{display:block;width:190px;color:var(--ink);text-decoration:none}
+.logo{display:block;width:230px;color:var(--ink);text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;font-weight:500}
 nav a{text-decoration:none;padding:10px 0}
 nav a:hover{color:var(--terra)}
@@ -125,7 +125,7 @@ input{flex:1 1 220px;min-height:48px;border-radius:999px;border:1.5px solid #CDB
 #ok{font-size:14px;margin-top:10px;min-height:1.4em;color:#F0E2D2}
 footer{padding:36px max(5vw,16px);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--soft)}
-footer .logo{width:150px}
+footer .logo{width:185px}
 footer nav{gap:4px 18px}
 @media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mapbox{grid-template-columns:1fr}.legend{flex-direction:row;flex-wrap:wrap;max-height:none}.up{grid-template-columns:repeat(2,minmax(0,1fr))}.why{grid-template-columns:1fr}.posts{grid-template-columns:1fr}.post.big svg{min-height:200px;height:200px}}
 @media(max-width:720px){.pts{grid-template-columns:1fr}.about{grid-template-columns:1fr}.photo{max-width:320px}.join .wrap{grid-template-columns:1fr}}

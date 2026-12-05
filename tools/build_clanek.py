@@ -35,7 +35,7 @@ def build(spec_path):
         elif t == "quote": out.append(f'<p class="quote">{b[1]}</p>')
     src = open(os.path.join(ROOT, "clanky/thajsko-mily-denicku/index.html"), encoding="utf-8").read()
     head, foot = src[:src.index("<main>")], src[src.index("</main>"):]
-    head = re.sub(r"<title>.*?</title>", f"<title>{E(A['title'])} | Po vlastní ose</title>", head)
+    head = re.sub(r"<title>.*?</title>", f"<title>{E(A['title'])} | Batůžkem po světě</title>", head)
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{E(A["desc"])}">', head)
     head = head.replace('href="/#pin"', 'href="#pin"').replace('href="/#plane"', 'href="#plane"')
     foot = foot.replace('href="/#pin"', 'href="#pin"').replace('href="/#plane"', 'href="#plane"')
