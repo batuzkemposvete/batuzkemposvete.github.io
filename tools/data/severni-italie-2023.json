@@ -48,7 +48,21 @@
      "tip": "",
      "lat": 50.1008,
      "lng": 14.26,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-07/625060/hc5oa6rcfxer-3-4185-8727-f07ba3e84ccc-1699345889540.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/16twdykecy9x-20230803-064438.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/625060/a9qfdnl9fhrc-img-0015.JPEG",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "pizo2rg2",
@@ -78,7 +92,21 @@
      "tip": "",
      "lat": 45.7017,
      "lng": 9.668,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/pkgeqykw1hqn-1699625162872.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/y1z9oi5gjd9r-20230803-082946.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/942rbggqi09g-20230803-084826.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "fglam21o",
@@ -93,7 +121,17 @@
      "tip": "",
      "lat": 45.703,
      "lng": 9.666,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/j8fqwodrkv5i-20230803-133737.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/7m2dsita2l1q-d-468c-ac7f-011c883b4ba4-1699624997819.jpeg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "y3pbmcb6",
@@ -108,7 +146,21 @@
      "tip": "",
      "lat": 45.704,
      "lng": 9.665,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/0r9tpipzrz17-4-4837-86b6-f623ab2650b1-1699625161330.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/8ixniwva8fdm-1699625163284.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/glye96c7vj14-3-41d5-9fb2-9558c33fb0d0-1699624997658.jpeg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "v8y7oaxa",
@@ -123,7 +175,21 @@
      "tip": "",
      "lat": 45.7036,
      "lng": 9.6625,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/0g66ae0bdgxp-f-48bd-a6fd-605a53236fec-1699624997784.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/zp8vy0v05x0s-20230803-090410.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/qi5n34rqn54l-20230803-150114.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "5gcmpkc2",
@@ -138,7 +204,13 @@
      "tip": "",
      "lat": 45.7033,
      "lng": 9.662,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/kh35potkd3y2-4-4b26-ac0c-64a9206f51f2-1699624997837.jpeg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "9ni2neqq",
@@ -153,7 +225,13 @@
      "tip": "",
      "lat": 45.7032,
      "lng": 9.6622,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/47q25v6crq59-e-4cc4-a291-5f09d57aa5e3-1699624997641.jpeg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "5dr0811p",
@@ -168,7 +246,17 @@
      "tip": "",
      "lat": 45.704,
      "lng": 9.66,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/f5k84z2q28pk-0-427d-9a29-f1b24f6903c9-1699624997766.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/625060/s5wetpwvqlwx-img-0035.JPEG",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "j0r1h2xc",
@@ -183,7 +271,17 @@
      "tip": "",
      "lat": 45.7038,
      "lng": 9.6595,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/rkdoq2aql8uy-8-4a86-b9cf-cf985d935b32-1699624997433.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/65kkbmaig5xt-8-4f48-ad86-1faf30ab21ea-1699625161312.jpeg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "l71rz9a2",
@@ -198,7 +296,21 @@
      "tip": "",
      "lat": 45.7055,
      "lng": 9.658,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/1zzk4v0hvg3r-20230803-112432.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/yewbhn88j3zt-20230803-092107.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/73b4a02mqxyi-20230803-084432.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "kfmgt873",
@@ -213,7 +325,13 @@
      "tip": "",
      "lat": 45.701,
      "lng": 9.661,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/yt6whw6c312l-20230803-115536.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "7bs1a341",
@@ -228,7 +346,17 @@
      "tip": "",
      "lat": 45.696,
      "lng": 9.6705,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/7835imt7ws7q-20230803-133630.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/9qsyhop1scqc-20230803-141727.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "9yk8ihh8",
@@ -243,7 +371,21 @@
      "tip": "",
      "lat": 45.695,
      "lng": 9.67,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/8fp1878sno9e-20230803-133308.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/er7pep59erm7-20230803-133314.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/2hjx81sqln1t-20230803-141758.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "4n8eorhz",
@@ -258,7 +400,21 @@
      "tip": "",
      "lat": 45.6945,
      "lng": 9.6695,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/9sk17gdr70mp-20230803-150110.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/9jbyh998xn0p-20230803-133005.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/qc48frul5e1h-20230803-133000.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "bz9qa97k",
@@ -273,7 +429,13 @@
      "tip": "",
      "lat": 45.6915,
      "lng": 9.672,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/4bw8hg0khp7l-20230803-150200.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "jeg3247q",
@@ -288,7 +450,21 @@
      "tip": "",
      "lat": 45.6955,
      "lng": 9.665,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/j10niwfwgpyj-20230803-122339.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/w13ky98ez2ep-20230803-122336.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/o5g4i2fh5apb-20230803-143014.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "1fn7zt6h",
@@ -303,7 +479,17 @@
      "tip": "",
      "lat": 45.6905,
      "lng": 9.675,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/fb0h9g91c6r9-20230803-125251.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/625060/h5yfgqkoxo41-img-0054.JPEG",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "u38t71zj",
@@ -318,7 +504,21 @@
      "tip": "",
      "lat": 45.4859,
      "lng": 9.2043,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/pmhszrmu39ra-20230804-181308.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/g7wq9tiihm5d-20230804-195614.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/it9ak6sm5qah-20230804-181321.jpg",
+       "o": "L"
+      }
+     ]
     }
    ],
    "intro": "Cesta tam: Ráno jsme letěli z Prahy do Bergama a rozhodli jsme se, že když už tam jsme, tak si to tam taky projdeme.\nA udělali jsme dobře, Bergamo nás mile překvapilo, je to tam opravdu moc pěkné a stojí alespoň za jednodenní výlet.\nTipy na jídlo a pití v Bergamu: PIZZA: Panificio Tresoldi, Bella Napoli, Kindness, Minuscoli · KAVÁRNA: Cafe delo Tazzo · ZMRZLINA: Carmen Gelato Colleoni\nUbytování jsme sehnali přes Airbnb, hledali jsme tak, aby bylo na metru a co nejblíže centru a vlakovému nádraží. Chvilku nám trvalo, než jsme to našli, a dům byl trošku děsivý. Pokojíček i koupelna byly malinké, ale pro přespání nám to úplně stačilo. Zastávky: Metro 1, Loreto – Turro, cca 22 min cesty. Ubytování 2 osoby/noc: 2 014 Kč.",
@@ -349,7 +549,13 @@
      "tip": "",
      "lat": 45.4859,
      "lng": 9.2043,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/625060/8cl6z46wznus-img-0062.JPEG",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "kaf6re5e",
@@ -364,7 +570,21 @@
      "tip": "",
      "lat": 46.0105,
      "lng": 9.286,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/expuqrz0s9yh-7-4f62-bc01-37baa18bbca9-1699625161367.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/g9180za12jnq-6-4660-bacb-7b39acd7f494-1699624996754.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/15mdgjts2dv3-4-4324-8a38-43e501935fb1-1699624997213.jpeg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "qr672txz",
@@ -379,7 +599,21 @@
      "tip": "",
      "lat": 46.011,
      "lng": 9.284,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/lryua54lgmsa-c-4e0d-81a8-ee60607b5d6b-1699624997520.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/q4hu0p5r682g-8-43b7-ba4c-5be9a9c1bf1e-1699624997451.jpeg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/krflstslsahg-a-4571-9d64-e7126d99f369-1699624997232.jpeg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "ohdymu3l",
@@ -394,7 +628,21 @@
      "tip": "",
      "lat": 46.014,
      "lng": 9.283,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/t27hmavtpo11-d-411e-a8fd-4fbe671970ee-1699624997304.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/00ap4rmj7h9o-3-4f59-86a1-f829688d3c2f-1699624997144.jpeg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/ho8yjse2ap3c-a-4fff-8fd7-ead7141ac721-1699624997099.jpeg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "pb0d2yv2",
@@ -409,7 +657,21 @@
      "tip": "",
      "lat": 46.01,
      "lng": 9.285,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/yrjxofw51i9o-20230804-102305.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/a6v1mc0xtbhw-20230804-143338.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/vt71y46er4jq-20230804-145506.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "4n8k4o9h",
@@ -439,7 +701,21 @@
      "tip": "",
      "lat": 45.986,
      "lng": 9.261,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/g1zj1dlgazui-20230804-104807.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/bhjmlspaet57-20230804-104646.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/lvp6g4ozfjuo-20230804-104933.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "gqseo25p",
@@ -454,7 +730,17 @@
      "tip": "",
      "lat": 45.9858,
      "lng": 9.2612,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/sfbaxjpjb2go-20230804-104915.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/6muftesa5l3e-20230804-104956.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "2cwio20y",
@@ -469,7 +755,13 @@
      "tip": "",
      "lat": 45.9862,
      "lng": 9.2605,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/t37qebldafo4-13-41-bellagio.JPEG",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "sarslr3w",
@@ -484,7 +776,21 @@
      "tip": "",
      "lat": 45.9855,
      "lng": 9.26,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/d5cd9wn2nnoj-20230804-104259.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/jefoxllqgq7u-20230804-105137.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/w1s3o70qi7sc-20230804-105152.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "mivqq9gq",
@@ -499,7 +805,21 @@
      "tip": "",
      "lat": 45.984,
      "lng": 9.259,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/ww32j0c94tbu-20230804-112205.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/ztgckbbp0xzd-20230804-112653.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/toa5indekxye-20230804-114542.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "qqd8xnx4",
@@ -514,7 +834,21 @@
      "tip": "",
      "lat": 45.98,
      "lng": 9.255,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/esiel8pezbpg-20230804-103950.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/dsvit23hut1s-20230804-104001.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/54w85f3liqbf-20230804-103831.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "6zatpfro",
@@ -529,7 +863,13 @@
      "tip": "",
      "lat": 45.979,
      "lng": 9.265,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/76br82k4hjdu-20230804-122105.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "i9lc0khx",
@@ -544,7 +884,17 @@
      "tip": "",
      "lat": 45.974,
      "lng": 9.26,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/95kmq9wbqyu8-20230804-124823.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/eu5jox5ow10u-20230804-124922.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "fuh7v1km",
@@ -559,7 +909,21 @@
      "tip": "",
      "lat": 45.985,
      "lng": 9.258,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/64fc1jelpvoe-20230804-131129.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/nuf43x0wir2a-20230804-130828.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/vlg2d7irb6wr-20230804-130757.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "3e7qwbmb",
@@ -574,7 +938,21 @@
      "tip": "",
      "lat": 45.987,
      "lng": 9.231,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/r856xk99cjrn-20230804-153906.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/lb8h2na19nkz-20230804-153847.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/jxhwpnhieudh-20230804-153900.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "uwujh9fv",
@@ -589,7 +967,17 @@
      "tip": "",
      "lat": 45.985,
      "lng": 9.23,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/0ix5byrei3bg-20230804-151949.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/igqemft8fmoi-20230804-152008.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "tx12tohz",
@@ -619,7 +1007,13 @@
      "tip": "",
      "lat": 45.97,
      "lng": 9.195,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/26zvi21oitkf-20230804-152013.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "81d6linq",
@@ -678,7 +1072,13 @@
      "tip": "",
      "lat": 45.472,
      "lng": 9.2,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/geplo8np8e5s-20230805-104420.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "km4nhs0z",
@@ -693,7 +1093,17 @@
      "tip": "",
      "lat": 45.473,
      "lng": 9.202,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/kv3rrtlpqnw1-20230805-103301.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/5wpi13c5gzo8-20230805-103112.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "snvb48xa",
@@ -708,7 +1118,21 @@
      "tip": "",
      "lat": 45.469,
      "lng": 9.195,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/zmg0ia3gerfh-20230805-111916.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/qhfj2dm0fr8f-20230805-111551.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/4kvlh43ksjj4-20230805-112056.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "t0afao33",
@@ -723,7 +1147,17 @@
      "tip": "",
      "lat": 45.467,
      "lng": 9.191,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/wfjs375pen1d-20230805-112610.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/o1qxi930vmm5-20230805-112607.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "3hf92g48",
@@ -738,7 +1172,17 @@
      "tip": "",
      "lat": 45.4674,
      "lng": 9.1895,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/mtoc7lvgv8y5-20230805-113406.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/pd430itc194r-20230805-113445.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "d91cr7r7",
@@ -753,7 +1197,17 @@
      "tip": "",
      "lat": 45.467,
      "lng": 9.1898,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/uffasso1cx1c-20230805-113504.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/cm2rnlgeo8tw-20230805-113501.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "jwf32cyn",
@@ -768,7 +1222,21 @@
      "tip": "",
      "lat": 45.4658,
      "lng": 9.19,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/st1jhvh6qjua-20230805-115221.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/rm9mvm8bt6ey-20230805-114643.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/dh8b67spvymt-20230805-113851.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "elz8pk2m",
@@ -783,7 +1251,21 @@
      "tip": "",
      "lat": 45.4642,
      "lng": 9.1916,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/0nwpe699ymou-1699625163876.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/vjjiw6q0tbfs-20230805-114546.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/v1dqvvbauhcp-20230805-114451.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "b10lx6q2",
@@ -798,7 +1280,17 @@
      "tip": "",
      "lat": 45.4719,
      "lng": 9.188,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/gt3ah6u025uq-20230805-124748.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ycq7t1o74uf2-20230805-124807.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "octl0fyr",
@@ -813,7 +1305,21 @@
      "tip": "",
      "lat": 45.4705,
      "lng": 9.1795,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/qfanddak2fmc-20230805-130604.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/s1fiufxwdl6h-20230805-131642.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/6wah077yuhch-20230805-131648.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "uqn33ojs",
@@ -828,7 +1334,21 @@
      "tip": "",
      "lat": 45.473,
      "lng": 9.173,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/dprz98ann807-20230805-153821.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/1b5974xldfob-20230805-153823.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/jobryey8zakj-20230805-154146.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "fs81m56o",
@@ -843,7 +1363,17 @@
      "tip": "",
      "lat": 45.466,
      "lng": 9.171,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/kijo22nyg10u-20230805-144556.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/watlkbsdtsu0-20230805-144606.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "vsxb44ay",
@@ -858,7 +1388,21 @@
      "tip": "",
      "lat": 45.4623,
      "lng": 9.1757,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/3a4dug1drxgj-20230805-145554.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ly18v0f5jusd-20230805-145712.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/nv75n4wtikkd-20230805-145910.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "f8dclu4l",
@@ -918,7 +1462,17 @@
      "tip": "",
      "lat": 45.077,
      "lng": 7.684,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/3bgckoaprr9g-20230806-141211.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/v5iij72xnt3x-20230806-140606.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "4gthnbsw",
@@ -933,7 +1487,21 @@
      "tip": "",
      "lat": 45.074,
      "lng": 7.684,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/817b8e7avw0z-20230806-124059.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/5f6l7n0ura4o-20230806-124203.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/xa4qmcxs8qkz-515885322-1077443947647702-5011411132559047242-n.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "t31j19k8",
@@ -948,7 +1516,13 @@
      "tip": "",
      "lat": 45.0725,
      "lng": 7.683,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ovxxo419kqbs-20230806-123052.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "8jdx8zog",
@@ -963,7 +1537,21 @@
      "tip": "",
      "lat": 45.0733,
      "lng": 7.6855,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/38tdoqgt182l-20230806-145112.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ezbis4qkimmu-20230806-145025.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/le9ltlsg8uis-20230806-144902.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "vx8ayxpl",
@@ -978,7 +1566,21 @@
      "tip": "",
      "lat": 45.0727,
      "lng": 7.6863,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/wv23znr2k66e-20230806-122142.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/g2t5ecm23qn4-20230806-150229.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/0jpm2tmw6s1v-20230806-150607.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "kfe9jx3l",
@@ -993,7 +1595,21 @@
      "tip": "Vstupenky online",
      "lat": 45.0684,
      "lng": 7.6844,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/3aj1gxme20on-20230806-095902.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/pygev27iehkq-20230806-100754.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/gmk7oymoj28b-20230806-100807.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "0zc3gzw7",
@@ -1008,7 +1624,21 @@
      "tip": "",
      "lat": 45.0676,
      "lng": 7.6829,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/sg7knlsg72hi-12-06-torino.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/mt31ngow0wm3-12-28-torino.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/5x8qyj6df6u8-20230806-115542.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "o0nciwx6",
@@ -1023,7 +1653,21 @@
      "tip": "",
      "lat": 45.0672,
      "lng": 7.6826,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/xr3kdg8056ay-20230806-115345.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/gy4zolxvcf6a-20230806-120304.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-22/625060/fatyla3p3fp0-de0fb2c1-7791-4f04-b653-fc1f0174ce35.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "q3uydkzh",
@@ -1038,7 +1682,21 @@
      "tip": "",
      "lat": 45.068,
      "lng": 7.6855,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/max8k5f2a03o-20230806-093756.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/olov3b0vu9wy-20230806-114906.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/326y5qwb693t-20230806-114928.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "e0qe00pi",
@@ -1053,7 +1711,17 @@
      "tip": "",
      "lat": 45.069,
      "lng": 7.6932,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/bw9dfnimczna-20230808-155704.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/4j9uy7igrvz7-20230806-162648.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "wl8v19el",
@@ -1068,7 +1736,21 @@
      "tip": "",
      "lat": 45.0627,
      "lng": 7.699,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/quzarrfcm4sc-20230806-165139.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/1l5g65dwq2tm-20230806-164749.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ofl2rmgyeshb-20230806-164803.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "7tso6fwi",
@@ -1083,7 +1765,13 @@
      "tip": "",
      "lat": 45.0597,
      "lng": 7.6967,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/67b1xvr85mdb-20230806-180654.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "znu23ngc",
@@ -1098,7 +1786,21 @@
      "tip": "",
      "lat": 45.064,
      "lng": 7.693,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/tgt4lelenvkj-20230806-174310.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/503drd4ukfci-20230806-174906.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/749rsmppape3-20230806-174931.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "s0kro7zx",
@@ -1144,7 +1846,13 @@
      "tip": "",
      "lat": 45.062,
      "lng": 7.678,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/yzt0yq7i2czu-1699624939331.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "0qdf2dsm",
@@ -1159,7 +1867,21 @@
      "tip": "",
      "lat": 44.417,
      "lng": 8.921,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/a95e9lbyzx1q-8-s1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/u6uc7bpmxr56-3-s2.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/psua118q0d7j-1699624939666.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "zh8sel1e",
@@ -1174,7 +1896,21 @@
      "tip": "",
      "lat": 44.415,
      "lng": 8.926,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/1zkh3hj2tgnl-4-s1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/63gnq0848m6o-5-s1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/s1zikyzhmsnr-4-s2.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "kecz36rf",
@@ -1189,7 +1925,13 @@
      "tip": "",
      "lat": 44.414,
      "lng": 8.927,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/d4x4r8ol8saa-1-v2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "hxtix78t",
@@ -1204,7 +1946,21 @@
      "tip": "",
      "lat": 44.4115,
      "lng": 8.9335,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/1f9o7knr3n7t-9-v3.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/gdbr5xrakt73-3-v2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/3xhrv9s9o1d6-20230807-121311.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "b9hp9f3f",
@@ -1219,7 +1975,13 @@
      "tip": "",
      "lat": 44.411,
      "lng": 8.9345,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/904eegyiag2g-7-v3.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "jizkjqoj",
@@ -1234,7 +1996,17 @@
      "tip": "",
      "lat": 44.41,
      "lng": 8.936,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ltqm1ytdz4gf-8-v1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/4q14kolbahqg-5-s2.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "4t8f36dc",
@@ -1249,7 +2021,13 @@
      "tip": "",
      "lat": 44.4065,
      "lng": 8.946,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/mxdgb5gz7ywy-2-s2.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "o74otst0",
@@ -1264,7 +2042,13 @@
      "tip": "",
      "lat": 44.404,
      "lng": 8.942,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/rasc889qg894-9-v2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "e3pcdpvf",
@@ -1279,7 +2063,13 @@
      "tip": "",
      "lat": 44.407,
      "lng": 8.9345,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/4qas90nni215-3-s1.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "cxt59x6x",
@@ -1294,7 +2084,21 @@
      "tip": "",
      "lat": 44.4072,
      "lng": 8.934,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/42u5118hoqyp-4-v2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/sxhbhgvm69iu-5-v1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/5qbbt9s6hjxf-5-v2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "gudf2gy1",
@@ -1309,7 +2113,17 @@
      "tip": "",
      "lat": 44.4085,
      "lng": 8.9355,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/30rsgxj0zkrc-7-v2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/x68cln6z5ihb-4-v1.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "ysts12cf",
@@ -1324,7 +2138,13 @@
      "tip": "",
      "lat": 44.4075,
      "lng": 8.931,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/pguz4o5vhdoz-8-v2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "3n416zoh",
@@ -1339,7 +2159,21 @@
      "tip": "",
      "lat": 44.41,
      "lng": 8.926,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2023-11-10/625060/ycj1ga8wmi6n-1699624939990.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/hp751qzeyg8s-1-s2.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/fyblaj2os5da-9-s1.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "77oinsjh",
@@ -1354,7 +2188,21 @@
      "tip": "",
      "lat": 44.39,
      "lng": 8.974,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/xpbmr6hnl58x-1-v1.JPEG",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/nxhh7fbqwrt1-1-s1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/uxunazyynadg-6-v1.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "b3quwfmb",
@@ -1411,7 +2259,21 @@
      "tip": "",
      "lat": 44.897,
      "lng": 8.207,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/r8jsiamlxdqe-1-v1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/j7sdtttg75jx-3-v1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/q5qjmc55gzte-3-v3.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "z495s238",
@@ -1426,7 +2288,13 @@
      "tip": "",
      "lat": 44.9,
      "lng": 8.206,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/0iy42s1c152v-0-v1.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "95yyty2q",
@@ -1441,7 +2309,13 @@
      "tip": "",
      "lat": 44.899,
      "lng": 8.207,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/iwuqscw6ajct-1-s2.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "b58c14jn",
@@ -1456,7 +2330,13 @@
      "tip": "",
      "lat": 44.901,
      "lng": 8.204,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/lm80lh7xhjm2-1-s1.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "rfv2by8r",
@@ -1471,7 +2351,17 @@
      "tip": "",
      "lat": 44.902,
      "lng": 8.201,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/r6lhv564wy0s-2-s1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/qnguq80a6xr4-2-s2.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "9x6mkfog",
@@ -1486,7 +2376,13 @@
      "tip": "",
      "lat": 44.9015,
      "lng": 8.2,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/ubg21isor6jn-0-s1.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "4xoqrfb5",
@@ -1501,7 +2397,17 @@
      "tip": "",
      "lat": 44.9005,
      "lng": 8.199,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/5ivnqst7ihlf-2-v2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/xdj7r6ki4l6g-3-v2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "bks8v45c",
@@ -1516,7 +2422,13 @@
      "tip": "",
      "lat": 44.903,
      "lng": 8.197,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/z89x6hjo7y89-2-v1.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "id": "xbzv05lm",
@@ -1546,7 +2458,17 @@
      "tip": "",
      "lat": 45.07,
      "lng": 7.66,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/dufgizckthwm-20230808-141634.jpg",
+       "o": "P"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/5d2pspudkldy-8-8-14-46-torino.JPEG",
+       "o": "L"
+      }
+     ]
     }
    ],
    "intro": "Lístek na vlak jsme kupovali od 7:30 a zpět jsme jeli už v 16:30.\nAsti bylo pěkné, koupili jsme si vstupenku a více atrakcí najednou, ale zabavili jsme se jen na dopoledne.\nV muzeu měli fotky z různých festivalů a na ty bych se určitě ráda jela podívat.",
@@ -1576,7 +2498,17 @@
      "tip": "",
      "lat": 45.2008,
      "lng": 7.6496,
-     "done": false
+     "done": false,
+     "photos": [
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/0eanxmsgrf2a-20230809-121525.jpg",
+       "o": "L"
+      },
+      {
+       "u": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-02/625060/rrirc0ekv2q8-20230809-114643.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "id": "sa96i8n1",
@@ -2252,5 +3184,6 @@
  "updatedAt": 0,
  "mapUrl": "",
  "yandex": false,
- "mapShapes": []
+ "mapShapes": [],
+ "hero": "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-01/625060/yrjxofw51i9o-20230804-102305.jpg"
 }
