@@ -188,7 +188,6 @@ const posts=[
 ];
 document.getElementById('posts').innerHTML=`<a class="post big" href="${posts[0].u}">${scene(posts[0].k,300)}<div class="b"><span class="k">${esc(posts[0].c)}</span><h3>${esc(posts[0].t)}</h3><p>${esc(posts[0].p)}</p></div></a><div class="side">${posts.slice(1).map(x=>`<div class="post">${scene(x.k,220)}<div class="b"><span class="k">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div></div>`).join('')}</div>`;
 const up=[
- ['Vánoce 2026','Někam do tepla','Vybíráme mezi Maledivami, Zanzibarem, Mauriciem a Srí Lankou.'],
  ['Květen 2027','Oslo','Prodloužený víkend v Norsku.'],
  ['Srpen–září 2027','Kostarika, Nikaragua, Guatemala','Národní parky, sopky, Tikal a jezera.'],
  ['Listopad 2027','Filipíny','Celý měsíc mezi ostrovy.']
