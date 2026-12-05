@@ -258,3 +258,8 @@ a.trip:hover .tphoto img{transform:scale(1.05)}
 .side .post .pimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
 a.post:hover .pimg img{transform:scale(1.05)}
 @media(max-width:600px){.side .post .pimg{width:100%;height:160px}}
+.art h2.num{display:flex;gap:14px;align-items:baseline}
+.art h2.num span{font-family:Allura,cursive;font-weight:400;font-size:1.5em;color:var(--terra);line-height:.8;min-width:34px}
+.art .quote{font-family:"Playfair Display",serif;font-style:italic;font-size:22px;line-height:1.45;border-left:3px solid var(--terra);padding:4px 0 4px 18px;margin:26px 0;color:var(--ink)}
+.art-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.art-links .back{margin:0}
