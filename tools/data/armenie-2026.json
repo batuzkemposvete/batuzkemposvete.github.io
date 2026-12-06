@@ -43,7 +43,13 @@
      "tip": "",
      "web": "",
      "lat": 40.1831522,
-     "lng": 44.5160174
+     "lng": 44.5160174,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c000.jpg",
+       "o": "P"
+      }
+     ]
     }
    ],
    "mapLinks": []
@@ -67,6 +73,10 @@
      "lng": 44.5106,
      "photos": [
       {
+       "u": "/assets/armenie/arm-c005.jpg",
+       "o": "L"
+      },
+      {
        "u": "/assets/armenie/jerevan-09.jpg",
        "o": "P"
       }
@@ -88,15 +98,15 @@
        "o": "P"
       },
       {
-       "u": "/assets/armenie/jerevan-06.jpg",
-       "o": "L"
+       "u": "/assets/armenie/arm-c016.jpg",
+       "o": "P"
       },
       {
-       "u": "/assets/armenie/jerevan-b23.jpg",
-       "o": "L"
+       "u": "/assets/armenie/arm-c018.jpg",
+       "o": "P"
       },
       {
-       "u": "/assets/armenie/jerevan-02.jpg",
+       "u": "/assets/armenie/arm-c017.jpg",
        "o": "P"
       }
      ]
@@ -113,20 +123,20 @@
      "lng": 44.5163,
      "photos": [
       {
+       "u": "/assets/armenie/arm-c031.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c029.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c033.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/armenie/jerevan-24.jpg",
        "o": "L"
-      },
-      {
-       "u": "/assets/armenie/jerevan-30.jpg",
-       "o": "L"
-      },
-      {
-       "u": "/assets/armenie/jerevan-b29.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/jerevan-16.jpg",
-       "o": "P"
       }
      ]
     },
@@ -142,12 +152,16 @@
      "lng": 44.515,
      "photos": [
       {
-       "u": "/assets/armenie/jerevan-35.jpg",
-       "o": "L"
+       "u": "/assets/armenie/arm-c007.jpg",
+       "o": "P"
       },
       {
-       "u": "/assets/armenie/jerevan-03.jpg",
+       "u": "/assets/armenie/arm-c002.jpg",
        "o": "P"
+      },
+      {
+       "u": "/assets/armenie/jerevan-35.jpg",
+       "o": "L"
       }
      ]
     },
@@ -163,15 +177,15 @@
      "lng": 44.5148,
      "photos": [
       {
+       "u": "/assets/armenie/arm-c036.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/armenie/jerevan-b06.jpg",
        "o": "P"
       },
       {
-       "u": "/assets/armenie/jerevan-b32.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/jerevan-b03.jpg",
+       "u": "/assets/armenie/arm-c035.jpg",
        "o": "P"
       }
      ]
@@ -239,15 +253,19 @@
      "lng": 44.5067,
      "photos": [
       {
+       "u": "/assets/armenie/arm-c050.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c052.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c047.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/armenie/jerevan-20.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/jerevan-08.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/jerevan-26.jpg",
        "o": "P"
       }
      ]
@@ -263,6 +281,10 @@
      "lat": 40.179,
      "lng": 44.5073,
      "photos": [
+      {
+       "u": "/assets/armenie/arm-c046.jpg",
+       "o": "P"
+      },
       {
        "u": "/assets/armenie/jerevan-b17.jpg",
        "o": "P"
@@ -317,20 +339,20 @@
      "lng": 44.5169,
      "photos": [
       {
+       "u": "/assets/armenie/arm-c062.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c064.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c058.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/armenie/jerevan-b01.jpg",
        "o": "L"
-      },
-      {
-       "u": "/assets/armenie/jerevan-b02.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/jerevan-b10.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/jerevan-b20.jpg",
-       "o": "P"
       }
      ]
     },
@@ -346,7 +368,7 @@
      "lng": 44.516,
      "photos": [
       {
-       "u": "/assets/armenie/jerevan-b26.jpg",
+       "u": "/assets/armenie/arm-c066.jpg",
        "o": "P"
       }
      ]
@@ -384,11 +406,11 @@
      "lng": 44.5132,
      "photos": [
       {
-       "u": "/assets/armenie/jerevan-b22.jpg",
-       "o": "L"
+       "u": "/assets/armenie/arm-c037.jpg",
+       "o": "P"
       },
       {
-       "u": "/assets/armenie/jerevan-b27.jpg",
+       "u": "/assets/armenie/jerevan-b22.jpg",
        "o": "L"
       }
      ]
@@ -412,7 +434,25 @@
      "tip": "",
      "web": "",
      "lat": 40.565,
-     "lng": 45.011
+     "lng": 45.011,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c082.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/arm-c078.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c083.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c089.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Matosavank",
@@ -434,7 +474,17 @@
      "tip": "",
      "web": "",
      "lat": 40.797,
-     "lng": 44.887
+     "lng": 44.887,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c099.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c101.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Klášter Haghartsin",
@@ -445,7 +495,17 @@
      "tip": "",
      "web": "",
      "lat": 40.8017,
-     "lng": 44.8903
+     "lng": 44.8903,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c096.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c097.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Starý Dilidžan",
@@ -456,7 +516,17 @@
      "tip": "",
      "web": "",
      "lat": 40.742,
-     "lng": 44.864
+     "lng": 44.864,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c104.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c091.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Pevnost Hatis",
@@ -467,7 +537,21 @@
      "tip": "",
      "web": "",
      "lat": 40.336,
-     "lng": 44.637
+     "lng": 44.637,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c109.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c113.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c111.jpg",
+       "o": "P"
+      }
+     ]
     }
    ],
    "mapLinks": []
@@ -554,7 +638,25 @@
      "tip": "",
      "web": "",
      "lat": 39.8784,
-     "lng": 44.5762
+     "lng": 44.5762,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-c116.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c121.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-c124.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/arm-c120.jpg",
+       "o": "P"
+      }
+     ]
     }
    ],
    "mapLinks": []
