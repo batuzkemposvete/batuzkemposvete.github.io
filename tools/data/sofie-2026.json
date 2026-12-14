@@ -1,0 +1,283 @@
+{
+ "title": "Sofie 2026",
+ "dates": "26.–29. 12. 2026",
+ "planned": true,
+ "flights": "Čtyři dny po Vánocích: centrum, vánoční trhy, Rilský klášter a Bojana",
+ "intro": "Hned po Vánocích letíme na čtyři dny do Sofie. Letenky máme koupené, apartmán v centru zbývá zarezervovat. Program je bez dlouhých přesunů: dva večery na vánočních trzích, jeden den centrum pěšky, jeden celodenní výlet do Rilského kláštera a poslední den Bojana a Vitoša.",
+ "notes": "Letenky: Wizz Air, tarif Basic. Tam v sobotu 26. 12. ve 12:50 z Prahy (W6 4450), v Sofii v 15:55. Zpátky v úterý 29. 12. v 18:20 (W6 4449), v Praze v 19:30. Za oba jsme zaplatili 3 618 Kč.\nZavazadla: v ceně je jen malé zavazadlo pod sedadlo, 40 × 30 × 20 cm. Pokud nám nebude stačit, přidáme Priority, dokud je to levnější.\nOdbavení: online, jakmile to Wizz umožní, obvykle den před odletem.\nUbytování: Cozy apartment in the historical center of Sofia, 55 m² s kuchyní, asi 1 km od centra, hodnocení 9,3. Za 3 noci pro oba 4 040 Kč, rezervace je nevratná.\nRilský klášter: výlet zarezervovat předem. Bojanský kostel: lístky se kupují jen na místě.\nVánoční trh v Městském parku má být otevřený asi do 28. 12., zatím to ale není potvrzené.",
+ "hero": "",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "So 26. 12. 2026",
+   "title": "Přílet a vánoční trh",
+   "stay": "Apartmán v historickém centru, Sofie",
+   "intro": "V 15:55 přistáváme a metrem jedeme do centra. Večer se projdeme po bulváru Vitoša a zajdeme na německý vánoční trh v Městském parku, otevřeno je 18–22 h.",
+   "places": [
+    {
+     "name": "Letiště Sofie",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6952,
+     "lng": 23.4062
+    },
+    {
+     "name": "Bulvár Vitoša",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6905,
+     "lng": 23.3195
+    },
+    {
+     "name": "Německý vánoční trh v Městském parku",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "Otevřeno 18–22 h, asi do 28. 12. (zatím nepotvrzeno)",
+     "web": "",
+     "lat": 42.6946,
+     "lng": 23.3262
+    }
+   ]
+  },
+  {
+   "label": "Den 2",
+   "date": "Ne 27. 12. 2026",
+   "title": "Centrum pěšky",
+   "stay": "Apartmán v historickém centru, Sofie",
+   "intro": "Celý den v centru: katedrála Alexandra Něvského, rotunda sv. Jiří a římská Serdika, mešita Banja Baši a Centrální hala. Večer druhý vánoční trh, Sofia Christmas Fest u NDK.",
+   "places": [
+    {
+     "name": "Katedrála Alexandra Něvského",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6959,
+     "lng": 23.3328
+    },
+    {
+     "name": "Rotunda sv. Jiří",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6968,
+     "lng": 23.3217
+    },
+    {
+     "name": "Římská Serdika",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6977,
+     "lng": 23.3222
+    },
+    {
+     "name": "Mešita Banja Baši",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6996,
+     "lng": 23.3226
+    },
+    {
+     "name": "Centrální hala",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6994,
+     "lng": 23.3218
+    },
+    {
+     "name": "Vánoční trh u NDK (Sofia Christmas Fest)",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6847,
+     "lng": 23.319
+    }
+   ]
+  },
+  {
+   "label": "Den 3",
+   "date": "Po 28. 12. 2026",
+   "title": "Rilský klášter",
+   "stay": "Apartmán v historickém centru, Sofie",
+   "intro": "Celodenní výlet do Rilského kláštera. Autobus jede z centra asi 2 hodiny tam a 2 hodiny zpátky, na místě budeme zhruba 4 hodiny. Výlet stojí od €24 na osobu, muzeum kláštera se platí zvlášť.",
+   "places": [
+    {
+     "name": "Rilský klášter",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "výlet od €24 na osobu",
+     "tip": "Zarezervovat předem",
+     "web": "",
+     "lat": 42.1333,
+     "lng": 23.3403
+    }
+   ]
+  },
+  {
+   "label": "Den 4",
+   "date": "Út 29. 12. 2026",
+   "title": "Bojana, Vitoša a odlet",
+   "stay": "",
+   "intro": "Ráno taxíkem k Bojanskému kostelu, lístky jsou jen na místě. Pak procházka pod Vitošou k Dragalevskému klášteru, poslední oběd a v 16 h metrem na letiště.",
+   "places": [
+    {
+     "name": "Bojanský kostel",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "asi €5",
+     "tip": "Lístky jen na místě",
+     "web": "",
+     "lat": 42.6447,
+     "lng": 23.2667
+    },
+    {
+     "name": "Dragalevský klášter",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6203,
+     "lng": 23.3053
+    },
+    {
+     "name": "Letiště Sofie",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6952,
+     "lng": 23.4062
+    }
+   ]
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "CZK": 1,
+   "EUR": 25
+  },
+  "nights": 3,
+  "days": 4,
+  "actual": [
+   {
+    "name": "Letenky Wizz Air",
+    "cat": "Letenky",
+    "amount": "3618",
+    "cur": "CZK"
+   },
+   {
+    "name": "Apartmán 3 noci",
+    "cat": "Ubytování",
+    "amount": "4040",
+    "cur": "CZK"
+   },
+   {
+    "name": "Jídlo",
+    "cat": "Jídlo a pití",
+    "amount": "5600",
+    "cur": "CZK"
+   },
+   {
+    "name": "Rilský klášter",
+    "cat": "Atrakce a vstupy",
+    "amount": "1400",
+    "cur": "CZK"
+   },
+   {
+    "name": "Bojana, taxi, metro",
+    "cat": "Doprava",
+    "amount": "1100",
+    "cur": "CZK"
+   }
+  ]
+ },
+ "budgetNote": "Je to odhad, letenky jsou skutečná cena. Bojanský kostel, taxi a metro jsou dohromady v dopravě.",
+ "packing": {
+  "groups": [
+   {
+    "id": "wjp19o83",
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "id": "3rnf18pn",
+      "text": "Koupit letenky",
+      "done": true
+     },
+     {
+      "id": "eydclprr",
+      "text": "Zarezervovat apartmán na 26.–29. 12.",
+      "done": false
+     },
+     {
+      "id": "f5vd22br",
+      "text": "Rozhodnout, jestli stačí malá zavazadla, případně přidat Priority",
+      "done": false
+     },
+     {
+      "id": "g43s0feo",
+      "text": "Zarezervovat výlet do Rilského kláštera",
+      "done": false
+     },
+     {
+      "id": "2fo51nzj",
+      "text": "Online odbavení, den před odletem",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "dqqhjo1r",
+    "name": "Sbalit",
+    "items": [
+     {
+      "id": "0njodpg4",
+      "text": "Teplé oblečení na zimu v horách",
+      "done": false
+     },
+     {
+      "id": "avzktfx0",
+      "text": "Věci se vejdou do 40 × 30 × 20 cm",
+      "done": false
+     }
+    ]
+   }
+  ]
+ }
+}

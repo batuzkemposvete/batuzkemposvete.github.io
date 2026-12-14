@@ -81,7 +81,7 @@ for i, day in enumerate(days):
 
 # ---------- balení ----------
 pack = "".join(
-    f'<div class="pg"><h4>{E(g["name"])}</h4><ul>{"".join(f"<li><label><input type=checkbox> {E(it["text"])}</label></li>" for it in g["items"])}</ul></div>'
+    f'<div class="pg"><h4>{E(g["name"])}</h4><ul>{"".join(f"<li><label><input type=checkbox{" checked" if d.get("planned") and it.get("done") else ""}> {E(it["text"])}</label></li>" for it in g["items"])}</ul></div>'
     for g in d.get("packing", {}).get("groups", []))
 
 pts = [[round(p["lat"], 5), round(p["lng"], 5), p["name"], i] for p, i in places if p.get("lat")]
@@ -148,7 +148,7 @@ page = f'''<!DOCTYPE html>
 
 <section class="band">
  <div class="art">
-  <span class="hand">Jak to celé bylo</span>
+  <span class="hand">{"Co plánujeme" if d.get("planned") else "Jak to celé bylo"}</span>
   {paras(d.get("intro"))}
   <h2>Trasa a přespání</h2>
   <ol class="route">{route}</ol>
@@ -174,11 +174,11 @@ page = f'''<!DOCTYPE html>
 
 <section class="band tips">
  <div class="art">
-  <span class="hand">Co bych chtěla vědět předem</span>
+  <span class="hand">{"Co už víme" if d.get("planned") else "Co bych chtěla vědět předem"}</span>
   <h2 style="margin-top:0">Praktické tipy</h2>
   {paras(d.get("notes"))}
-  {'' if not total else f"""<h2>Kolik nás to stálo</h2>
-  <p>Skutečná útrata na jednu osobu (byli jsme dva), přepočteno kurzem {rate_txt}.</p>
+  {'' if not total else f"""<h2>{"Kolik to bude stát" if d.get("planned") else "Kolik nás to stálo"}</h2>
+  <p>{"Odhad na jednu osobu (jedeme dva)" if d.get("planned") else "Skutečná útrata na jednu osobu (byli jsme dva)"}, přepočteno kurzem {rate_txt}.</p>
   <div class="budget">{budget_rows}<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div></div>
   {f'<p class="small">{E(d["budgetNote"])}</p>' if d.get("budgetNote") else ""}"""}
   <h2>Co sbalit a zařídit</h2>
