@@ -209,6 +209,17 @@
      "lng": 23.3267
     },
     {
+     "name": "Přírodovědné muzeum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Nejstarší muzeum v Bulharsku, vycpaná zvířata, minerály a hmyz na několika patrech. Plán B, kdybychom mrzli: jako jedno z mála muzeí má otevřeno i v pondělí.",
+     "fee": "€6,50",
+     "tip": "Denně 10–18 h, poslední vstup 17:30",
+     "web": "",
+     "lat": 42.6957,
+     "lng": 23.3285
+    },
+    {
      "name": "Národní divadlo Ivana Vazova a Městský park",
      "cat": "Město",
      "time": "",
@@ -270,8 +281,41 @@
    "date": "Út 29. 12. 2026",
    "title": "Parky, socialistické umění a odlet",
    "stay": "",
-   "intro": "Poslední dopoledne v klidu: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
+   "intro": "Poslední dopoledne v klidu, a kdyby mrzlo, místo parků jedno z muzeí v centru, která jsou v pondělí zavřená: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
    "places": [
+    {
+     "name": "Národní archeologické muzeum",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Sbírky v bývalé velké mešitě naproti prezidentskému paláci, thrácké zlato a římské sochy. Plán B na zimu, v pondělí je v zimě zavřeno, proto až v úterý.",
+     "fee": "",
+     "tip": "V zimě út–ne 10–17 h",
+     "web": "",
+     "lat": 42.6963,
+     "lng": 23.3246
+    },
+    {
+     "name": "Národní galerie – Palác",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Bulharské umění v bývalém královském paláci naproti Národnímu divadlu.",
+     "fee": "",
+     "tip": "Út–ne 10–18 h, v pondělí zavřeno",
+     "web": "",
+     "lat": 42.695,
+     "lng": 23.3255
+    },
+    {
+     "name": "Národní galerie – Kvadrat 500",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Druhá část Národní galerie hned u Alexandra Něvského, včetně zahraničního umění.",
+     "fee": "",
+     "tip": "Út–ne 10–18 h, kombinovaná vstupenka s Palácem",
+     "web": "",
+     "lat": 42.6955,
+     "lng": 23.3343
+    },
     {
      "name": "Doktorska gradina",
      "cat": "Město",
