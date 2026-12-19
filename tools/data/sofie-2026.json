@@ -2,17 +2,17 @@
  "title": "Sofie 2026",
  "dates": "26.–29. 12. 2026",
  "planned": true,
- "flights": "Čtyři dny po Vánocích: vánoční trh u NDK, centrum s průvodcem, Rilský klášter a Bojana",
- "intro": "Hned po Vánocích letíme na čtyři dny do Sofie. Program je bez dlouhých přesunů: tři večery na vánočním trhu u NDK, jeden den centrum s průvodcem, jeden celodenní výlet do Rilského kláštera a poslední den Bojana a historické muzeum.",
- "notes": "Letenky: Wizz Air, tarif Basic. Tam v sobotu 26. 12. ve 12:50 z Prahy (W6 4450), v Sofii v 15:55. Zpátky v úterý 29. 12. v 18:20 (W6 4449), v Praze v 19:30. Za oba jsme zaplatili 3 618 Kč.\nZavazadla: v ceně je jen malé zavazadlo pod sedadlo, 40 × 30 × 20 cm. Pokud nám nebude stačit, přidáme Priority, dokud je to levnější.\nOdbavení: online, jakmile to Wizz umožní, obvykle den před odletem.\nUbytování: Cozy apartment in the historical center of Sofia, 55 m² s kuchyní, asi 1 km od centra, hodnocení 9,3. Za 3 noci pro oba 4 040 Kč, rezervace je nevratná.\nRilský klášter: výlet zarezervovat předem. Bojanský kostel: lístky se kupují jen na místě.\nVánoční trhy: německý trh v Městském parku letos končí 21. 12. Sofia Christmas Fest u NDK je otevřený do 28. 12., každý den 11–22 h, takže stihneme tři večery.\nMetro a tramvaj: jízdenka stojí 0,80 €, Bulharsko už platí eurem. Taxi se dá zavolat přes Bolt.\nPočasí: v prosinci bývá přes den kolem 5 °C a v noci pod nulou.",
+ "flights": "Čtyři dny po Vánocích: trh u NDK, Bojana a Vitoša, centrum pěšky a parky",
+ "intro": "Hned po Vánocích letíme na čtyři dny do Sofie. Místo dlouhého výletu do Rilského kláštera, kde bychom čtyři hodiny proseděli v autobuse, jedeme na Vitošu, která začíná přímo za městem. Jeden den hory, jeden den centrum pěšky, večery na vánočním trhu u NDK a poslední dopoledne parky a socialistické umění.",
+ "notes": "Letenky: Wizz Air, tarif Basic. Tam v sobotu 26. 12. ve 12:50 z Prahy (W6 4450), v Sofii v 15:55. Zpátky v úterý 29. 12. v 18:20 (W6 4449), v Praze v 19:30. Za oba jsme zaplatili 3 618 Kč.\nZavazadla: v ceně je jen malé zavazadlo pod sedadlo, 40 × 30 × 20 cm. Pokud nám nebude stačit, přidáme Priority, dokud je to levnější.\nOdbavení: online, jakmile to Wizz umožní, obvykle den před odletem.\nUbytování: Cozy apartment in the historical center of Sofia, 55 m² s kuchyní, asi 1 km od centra, hodnocení 9,3. Za 3 noci pro oba 4 040 Kč, rezervace je nevratná.\nBojanský kostel: lístky se kupují jen na místě, v zimě otevřeno 9:00–17:30.\nVitoša: autobus 66 z metra Vitoša jezdí hlavně o víkendech, proto jedeme v neděli. Do hor teplé a nepromokavé boty.\nVánoční trhy: německý trh v Městském parku letos končí 21. 12. Sofia Christmas Fest u NDK je otevřený do 28. 12., každý den 11–22 h, takže stihneme tři večery.\nMetro a tramvaj: jízdenka stojí 0,80 €, Bulharsko už platí eurem. Taxi se dá zavolat přes Bolt.\nPočasí: v prosinci bývá přes den kolem 5 °C a v noci pod nulou.",
  "hero": "",
  "days": [
   {
    "label": "Den 1",
    "date": "So 26. 12. 2026",
-   "title": "Přílet a vánoční trh u NDK",
+   "title": "Přílet, bulvár Vitoša a trh u NDK",
    "stay": "Apartmán v historickém centru, Sofie",
-   "intro": "V 15:55 přistáváme a metrem jedeme do centra, jízdenka stojí 0,80 €. Ubytujeme se, projdeme se po bulváru Vitoša a večer zajdeme na vánoční trh před NDK. Německý trh v Městském parku letos končí už 21. 12., takže ten nestihneme.",
+   "intro": "V 15:55 přistáváme a metrem M2 jsme za zhruba 20 minut v centru, jízdenka stojí 0,80 €. Hodíme věci do apartmánu a vyrazíme dolů po bulváru Vitoša, hlavní pěší třídě s kavárnami a výhledem na hory, až k NDK, kde je vánoční trh.",
    "places": [
     {
      "name": "Letiště Sofie",
@@ -20,7 +20,7 @@
      "time": "",
      "desc": "",
      "fee": "",
-     "tip": "Metro do centra, jízdenka 0,80 €",
+     "tip": "Metro M2 do centra, jízdenka 0,80 €",
      "web": "",
      "lat": 42.6952,
      "lng": 23.4062
@@ -29,7 +29,7 @@
      "name": "Bulvár Vitoša",
      "cat": "Město",
      "time": "",
-     "desc": "",
+     "desc": "Přes kilometr dlouhá pěší a nákupní ulice. Na konci se otevře výhled přímo na Vitošu, kam se chystáme další den.",
      "fee": "",
      "tip": "",
      "web": "",
@@ -40,9 +40,9 @@
      "name": "Sofia Christmas Fest u NDK",
      "cat": "Jídlo",
      "time": "",
-     "desc": "Největší vánoční městečko v Sofii v parku před Národním palácem kultury: přes 90 stánků, svařák, farmářský trh a kluziště.",
+     "desc": "Vánoční městečko v parku před obří budovou Národního paláce kultury z roku 1981: přes 90 stánků, svařák, farmářské domečky a kluziště.",
      "fee": "zdarma",
-     "tip": "Otevřeno denně 11–22 h, letos do 28. 12. Bruslení radši koupit na konkrétní čas.",
+     "tip": "Otevřeno denně 11–22 h, letos do 28. 12.",
      "web": "",
      "lat": 42.6847,
      "lng": 23.319
@@ -52,48 +52,68 @@
   {
    "label": "Den 2",
    "date": "Ne 27. 12. 2026",
-   "title": "Centrum s průvodcem",
+   "title": "Bojana a zasněžená Vitoša",
    "stay": "Apartmán v historickém centru, Sofie",
-   "intro": "Den začneme free walking tour, která prochází hlavní památky centra za dvě hodiny a končí u katedrály Alexandra Něvského. Odpoledne si projdeme, co nás na prohlídce zaujalo: Serdiku, rotundu sv. Jiří, mešitu Banja Baši s pítkem minerální vody, Centrální halu a na jídlo Ženský trh nebo banici na ulici Pirotska.",
+   "intro": "Neděle patří horám. Ráno Boltem k Bojanskému kostelu, pak metrem na konečnou Vitoša a autobusem 66 nahoru k chatě Aleko, kam jezdí hlavně o víkendech. Nahoře se projdeme kolem Aleka a hotelu Moreni podle počasí a sil, na Černý vrch je to dvě hodiny jedním směrem, takže to necháme na jindy. Zpátky klidně přes Dragalevský klášter. Večer už jen pohodová procházka po centru.",
    "places": [
     {
-     "name": "Free Sofia Tour (Justiční palác)",
-     "cat": "Město",
+     "name": "Bojanský kostel",
+     "cat": "Památka",
      "time": "",
-     "desc": "Dvouhodinová prohlídka centra s místním průvodcem, platí se dobrovolně podle spokojenosti. Končí u katedrály Alexandra Něvského.",
-     "fee": "dobrovolný příspěvek",
-     "tip": "V neděli v 11:00 a ve 14:30, sraz před Justičním palácem",
+     "desc": "Nenápadný cihlový kostelík pod Vitošou, uvnitř ale fresky ze 13. století, kvůli kterým je na seznamu UNESCO. Dovnitř se chodí po malých skupinkách na pár minut a fotit se nesmí.",
+     "fee": "asi €6",
+     "tip": "V zimě 9:00–17:30, lístky jen na místě, přijet hned ráno",
      "web": "",
-     "lat": 42.6966,
-     "lng": 23.321
+     "lat": 42.6447,
+     "lng": 23.2667
     },
     {
-     "name": "Katedrála Alexandra Něvského",
-     "cat": "Památka",
+     "name": "Metro Vitoša → bus 66",
+     "cat": "Doprava",
      "time": "",
      "desc": "",
      "fee": "",
-     "tip": "",
+     "tip": "Bus 66 jezdí hlavně o víkendech, jízdenka 0,80 €. Jízdní řád ověřit předem.",
      "web": "",
-     "lat": 42.6959,
-     "lng": 23.3328
+     "lat": 42.6615,
+     "lng": 23.3022
     },
     {
-     "name": "Rotunda sv. Jiří",
+     "name": "Chata Aleko a hotel Moreni",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Konečná autobusu a centrum zimního střediska. Po pár minutách chůze je člověk nad lesem a za dobrého počasí vidí celou Sofii dole v kotlině.",
+     "fee": "",
+     "tip": "Teplé boty, rukavice, čaj do termosky",
+     "web": "",
+     "lat": 42.5807,
+     "lng": 23.2913
+    },
+    {
+     "name": "Dragalevský klášter",
      "cat": "Památka",
      "time": "",
-     "desc": "",
+     "desc": "Malý klášter ze 14. století schovaný v lese na úpatí Vitoši.",
      "fee": "",
-     "tip": "",
+     "tip": "Autobus 68 z metra Vitoša",
      "web": "",
-     "lat": 42.6968,
-     "lng": 23.3217
-    },
+     "lat": 42.6203,
+     "lng": 23.3053
+    }
+   ]
+  },
+  {
+   "label": "Den 3",
+   "date": "Po 28. 12. 2026",
+   "title": "Centrum pěšky a poslední večer na trhu",
+   "stay": "Apartmán v historickém centru, Sofie",
+   "intro": "Celý den po svých, nic dalšího než boty nepotřebujeme. Sofie je kompaktní: římské vykopávky, pravoslavné chrámy, mešita, synagoga a katolická katedrála jsou pár minut od sebe. Kdo chce průvodce, free walking tour začíná u Justičního paláce, pondělní časy ověřit na freesofiatour.com. Večer naposledy na trh u NDK, 28. 12. je jeho poslední den.",
+   "places": [
     {
      "name": "Římská Serdika",
      "cat": "Památka",
      "time": "",
-     "desc": "",
+     "desc": "Zbytky antického města přímo mezi vládními budovami a ve vestibulu metra Serdika. Část je pod širým nebem, část pod náměstím.",
      "fee": "zdarma",
      "tip": "",
      "web": "",
@@ -101,10 +121,21 @@
      "lng": 23.3222
     },
     {
-     "name": "Mešita Banja Baši a minerální pítko",
+     "name": "Katedrála sv. Josefa",
      "cat": "Památka",
      "time": "",
-     "desc": "Mešita stojí naproti Centrální hale a před budovou starých městských lázní, kde je dnes Muzeum Sofie. Vedle teče z pítek teplá minerální voda, kterou si místní nabírají do lahví.",
+     "desc": "Moderní katolická katedrála postavená znovu na místě kostela zničeného za války. Vstup zdarma.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6986,
+     "lng": 23.3206
+    },
+    {
+     "name": "Mešita Banja Baši",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Osmanská mešita z 16. století, která slouží věřícím dodnes.",
      "fee": "",
      "tip": "",
      "web": "",
@@ -112,63 +143,120 @@
      "lng": 23.3226
     },
     {
-     "name": "Centrální hala",
-     "cat": "Jídlo",
+     "name": "Centrální minerální lázně a pítka",
+     "cat": "Památka",
      "time": "",
-     "desc": "",
+     "desc": "Budova bývalých městských lázní s pruhovanou fasádou, dnes Muzeum Sofie. Před ní z pítek teče teplá minerální voda, místní si ji nosí v kanystrech.",
      "fee": "",
      "tip": "",
      "web": "",
-     "lat": 42.6994,
-     "lng": 23.3218
+     "lat": 42.6992,
+     "lng": 23.324
     },
     {
-     "name": "Ženský trh",
+     "name": "Synagoga",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Největší synagoga v jihovýchodní Evropě, otevřená v roce 1909.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6987,
+     "lng": 23.3205
+    },
+    {
+     "name": "Ženský trh a Centrální hala",
      "cat": "Jídlo",
      "time": "",
-     "desc": "Největší tržnice v Sofii s čerstvou zeleninou, sýry a levným jídlem.",
+     "desc": "Tržnice s ovocem, sýry, nakládanou zeleninou a levným jídlem. O kus dál stojí Centrální hala z roku 1911.",
      "fee": "",
      "tip": "Pozor na kapsáře",
      "web": "",
-     "lat": 42.703,
-     "lng": 23.318
+     "lat": 42.701,
+     "lng": 23.3195
     },
     {
-     "name": "Sofia Christmas Fest u NDK",
-     "cat": "Jídlo",
-     "time": "",
-     "desc": "Největší vánoční městečko v Sofii v parku před Národním palácem kultury: přes 90 stánků, svařák, farmářský trh a kluziště.",
-     "fee": "zdarma",
-     "tip": "Druhý večer na trhu, nebo bruslení",
-     "web": "",
-     "lat": 42.6847,
-     "lng": 23.319
-    }
-   ]
-  },
-  {
-   "label": "Den 3",
-   "date": "Po 28. 12. 2026",
-   "title": "Rilský klášter",
-   "stay": "Apartmán v historickém centru, Sofie",
-   "intro": "Celodenní výlet do Rilského kláštera. Autobus jede z centra asi 2 hodiny tam a 2 hodiny zpátky, na místě budeme zhruba 4 hodiny. Výlet stojí od €24 na osobu, muzeum kláštera se platí zvlášť. Večer ještě naposledy na trh u NDK, 28. 12. je jeho poslední den.",
-   "places": [
-    {
-     "name": "Rilský klášter",
+     "name": "Katedrála Sveta Nedelja",
      "cat": "Památka",
      "time": "",
-     "desc": "",
-     "fee": "výlet od €24 na osobu",
-     "tip": "Zarezervovat předem. Ramena a kolena zakrytá.",
+     "desc": "Velká pravoslavná katedrála na začátku bulváru Vitoša, uvnitř celá pomalovaná.",
+     "fee": "",
+     "tip": "",
      "web": "",
-     "lat": 42.1333,
-     "lng": 23.3403
+     "lat": 42.6968,
+     "lng": 23.3211
+    },
+    {
+     "name": "Largo a rotunda sv. Jiří",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Tři mohutné budovy ze socialistických let kolem náměstí Nezávislosti. Za nimi, ve vnitrobloku mezi hotelem a prezidentským palácem, je schovaná cihlová rotunda ze 4. století, nejstarší stavba ve městě. Před palácem se mění stráž.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6976,
+     "lng": 23.3236
+    },
+    {
+     "name": "Ruský kostel sv. Mikuláše",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Malý kostel se zlatými cibulovitými kopulemi, jeden z nejfotogeničtějších v Sofii.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.695,
+     "lng": 23.3267
+    },
+    {
+     "name": "Národní divadlo Ivana Vazova a Městský park",
+     "cat": "Město",
+     "time": "",
+     "desc": "Červenobílá budova divadla z roku 1907 s parkem a fontánou před ní.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6941,
+     "lng": 23.326
+    },
+    {
+     "name": "Kostel sv. Sofie",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Raně křesťanská bazilika, podle které dostalo město jméno. Pod ní jsou přístupné staré hroby.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6965,
+     "lng": 23.3315
+    },
+    {
+     "name": "Katedrála Alexandra Něvského",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Symbol Sofie se zlatými kupolemi, postavená na konci 19. století na památku ruských vojáků. Uvnitř je tma, svíčky a obrovské lustry.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 42.6959,
+     "lng": 23.3328
+    },
+    {
+     "name": "Kostel Sedmi svatých",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Bývalá mešita přestavěná na pravoslavný kostel, zasvěcený Cyrilovi, Metodějovi a jejich žákům.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6913,
+     "lng": 23.3291
     },
     {
      "name": "Sofia Christmas Fest u NDK",
      "cat": "Jídlo",
      "time": "",
-     "desc": "Největší vánoční městečko v Sofii v parku před Národním palácem kultury: přes 90 stánků, svařák, farmářský trh a kluziště.",
+     "desc": "Vánoční městečko v parku před obří budovou Národního paláce kultury z roku 1981: přes 90 stánků, svařák, farmářské domečky a kluziště.",
      "fee": "zdarma",
      "tip": "Poslední večer trhu, 28. 12. končí",
      "web": "",
@@ -180,31 +268,53 @@
   {
    "label": "Den 4",
    "date": "Út 29. 12. 2026",
-   "title": "Bojana, historické muzeum a odlet",
+   "title": "Parky, socialistické umění a odlet",
    "stay": "",
-   "intro": "Ráno taxíkem nebo Boltem k Bojanskému kostelu, v zimě otevírá v 9:00 a lístky se kupují jen na místě. Uvnitř se smí být jen 10 minut. Pak asi 2,5 km do Národního historického muzea, kde jsou thrácké poklady a s výhledem na Vitošu. Odpoledne zpátky do centra na poslední banici a v 16 h metrem na letiště.",
+   "intro": "Poslední dopoledne v klidu: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
    "places": [
     {
-     "name": "Bojanský kostel",
-     "cat": "Památka",
+     "name": "Doktorska gradina",
+     "cat": "Město",
      "time": "",
-     "desc": "Středověké fresky z 13. století na seznamu UNESCO. Uvnitř najednou jen pár lidí a nejvýš 10 minut, fotit se nesmí.",
-     "fee": "asi €6, s muzeem kombinovaná vstupenka",
-     "tip": "V zimě 9:00–17:30, lístky jen na místě",
+     "desc": "Malý park za Národní knihovnou s pomníkem lékařům z rusko-turecké války a kamennými fragmenty z antiky.",
+     "fee": "",
+     "tip": "",
      "web": "",
-     "lat": 42.6447,
-     "lng": 23.2667
+     "lat": 42.6941,
+     "lng": 23.337
     },
     {
-     "name": "Národní historické muzeum",
+     "name": "Borisova gradina",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "Největší park v Sofii s alejemi, jezírkem a výhledy na Vitošu.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.682,
+     "lng": 23.34
+    },
+    {
+     "name": "Muzeum socialistického umění",
      "cat": "Muzeum",
      "time": "",
-     "desc": "Největší muzeum v Bulharsku v bývalé vládní rezidenci pod Vitošou. Thrácké zlaté poklady, středověké umění a výhled na hory z velkých oken.",
+     "desc": "Sochy Lenina, Dimitrova a dělníků v zahradě a obrazy z doby socialismu uvnitř. Rudá hvězda z budovy Larga je tu taky.",
      "fee": "",
-     "tip": "Kombinovaná vstupenka s Bojanou",
+     "tip": "Kousek od metra G. M. Dimitrov",
      "web": "",
-     "lat": 42.6531,
-     "lng": 23.2706
+     "lat": 42.6669,
+     "lng": 23.3492
+    },
+    {
+     "name": "Banice na Pirotské",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Pěší ulice s pekárnami, kde je ranní banice se sýrem a ajran ta nejlevnější snídaně.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.7003,
+     "lng": 23.318
     },
     {
      "name": "Letiště Sofie",
@@ -248,20 +358,20 @@
     "cur": "CZK"
    },
    {
-    "name": "Rilský klášter",
-    "cat": "Atrakce a vstupy",
-    "amount": "1400",
-    "cur": "CZK"
-   },
-   {
     "name": "Bojana, taxi, metro",
     "cat": "Doprava",
     "amount": "1100",
     "cur": "CZK"
+   },
+   {
+    "name": "Bojana, muzeum, vstupy",
+    "cat": "Atrakce a vstupy",
+    "amount": "600",
+    "cur": "CZK"
    }
   ]
  },
- "budgetNote": "Je to odhad, letenky jsou skutečná cena. Bojanský kostel, taxi a metro jsou dohromady v dopravě.",
+ "budgetNote": "Je to odhad, letenky jsou skutečná cena. Do dopravy patří metro, autobusy na Vitošu a Bolt k Bojaně.",
  "packing": {
   "groups": [
    {
@@ -281,11 +391,6 @@
      {
       "id": "f5vd22br",
       "text": "Rozhodnout, jestli stačí malá zavazadla, případně přidat Priority",
-      "done": false
-     },
-     {
-      "id": "g43s0feo",
-      "text": "Zarezervovat výlet do Rilského kláštera",
       "done": false
      },
      {
