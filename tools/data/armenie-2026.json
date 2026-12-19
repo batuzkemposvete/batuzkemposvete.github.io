@@ -437,20 +437,20 @@
      "lng": 45.011,
      "photos": [
       {
-       "u": "/assets/armenie/arm-c082.jpg",
+       "u": "/assets/armenie/arm-d4133.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4161.jpg",
        "o": "L"
       },
       {
-       "u": "/assets/armenie/arm-c078.jpg",
+       "u": "/assets/armenie/arm-d4160.jpg",
        "o": "P"
       },
       {
-       "u": "/assets/armenie/arm-c083.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/arm-c089.jpg",
-       "o": "P"
+       "u": "/assets/armenie/arm-c082.jpg",
+       "o": "L"
       }
      ]
     },
@@ -497,6 +497,10 @@
      "lat": 40.8017,
      "lng": 44.8903,
      "photos": [
+      {
+       "u": "/assets/armenie/arm-d4115.jpg",
+       "o": "P"
+      },
       {
        "u": "/assets/armenie/arm-c096.jpg",
        "o": "P"
@@ -548,7 +552,7 @@
        "o": "P"
       },
       {
-       "u": "/assets/armenie/arm-c111.jpg",
+       "u": "/assets/armenie/arm-d4009.jpg",
        "o": "P"
       }
      ]
@@ -583,7 +587,17 @@
      "tip": "",
      "web": "",
      "lat": 40.1123,
-     "lng": 44.7302
+     "lng": 44.7302,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-d4832.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4807.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "name": "Symfonie kamenů",
@@ -594,7 +608,25 @@
      "tip": "",
      "web": "",
      "lat": 40.1088,
-     "lng": 44.7344
+     "lng": 44.7344,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-d4331.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4680.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4783.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4372.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Klášter Havuts Tar",
@@ -627,7 +659,17 @@
      "tip": "",
      "web": "",
      "lat": 40.062,
-     "lng": 44.623
+     "lng": 44.623,
+     "photos": [
+      {
+       "u": "/assets/armenie/arm-d4871.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/armenie/arm-d4903.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Chor Virap",
@@ -641,19 +683,19 @@
      "lng": 44.5762,
      "photos": [
       {
+       "u": "/assets/armenie/arm-d4919.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4977.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/armenie/arm-d4920.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/armenie/arm-c116.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/arm-c121.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/armenie/arm-c124.jpg",
-       "o": "L"
-      },
-      {
-       "u": "/assets/armenie/arm-c120.jpg",
        "o": "P"
       }
      ]
@@ -696,5 +738,5 @@
  "packing": {
   "groups": []
  },
- "hero": "/assets/armenie/jerevan-06.jpg"
+ "hero": "/assets/armenie/arm-d4977.jpg"
 }
