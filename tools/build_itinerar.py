@@ -104,7 +104,7 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261206a">
+<link rel="stylesheet" href="/assets/style.css?v=20261219p">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -143,6 +143,8 @@ page = f'''<!DOCTYPE html>
    <div><b>{len(places)}</b><span>míst</span></div>
    {f'<div><b>{fmt(total/people)}</b><span>na osobu včetně letenek</span></div>' if total else ''}
   </div>
+  <button type="button" class="btn print-btn" onclick="window.print()">⬇ Stáhnout itinerář do PDF</button>
+  <p class="print-hint">V okně tisku zvol „Uložit jako PDF“. Mapa ani fotky se do souboru nedávají, jen program, tipy a seznam věcí.</p>
  </div>
 </section>
 
@@ -155,7 +157,7 @@ page = f'''<!DOCTYPE html>
  </div>
 </section>
 
-<section class="band mapband">
+<section class="band mapband noprint">
  <div class="wrap">
   <div class="maphead"><h2>Mapa všech míst</h2><p>Klikni na den a mapa ukáže jen jeho místa.</p></div>
   <div class="daybtns" id="dayBtns"></div>

@@ -275,3 +275,29 @@ a.post:hover .pimg img{transform:scale(1.05)}
 .pola img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .pola figcaption{font-family:var(--hand,Georgia,serif);text-align:center;font-size:17px;color:#5a4a3f;padding:3px 0 1px}
 @media(max-width:720px){.photo-wrap{max-width:300px}.pola{right:-14px}}
+.print-btn{margin-top:26px;border:0;cursor:pointer;font:inherit;background:#FFFDF8;color:#2B3329}
+.print-btn:hover{background:#F2E6D8}
+.print-hint{font-size:13px;opacity:.75;margin-top:10px}
+.print-only{display:none}
+@media print{
+ @page{margin:14mm 12mm}
+ body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ header,footer,.noprint,.mapband,.toc,.daybtns,.ph-g,#lb,.print-btn,.print-hint,.back,.btn,.skip{display:none!important}
+ .band,.art-hero,.art-hero.has-photo{background:none!important;padding:6mm 0!important;color:#111!important}
+ .art-hero *{color:#111!important}
+ .art-hero .kf div{border:1px solid #ccc!important;background:none!important}
+ .itin-grid{display:block!important}
+ .pl>li,.brow,.pg{break-inside:avoid;box-shadow:none!important}
+ .pl{break-inside:auto!important;border:0!important;padding:0!important;background:none!important}
+ .day{break-inside:auto!important;page-break-inside:auto!important;margin:0 0 4mm!important;padding:0!important;border:0!important}
+ .showmap{display:none!important}
+ .art-hero .kf{grid-template-columns:repeat(4,1fr)!important;gap:3mm!important}
+ .art-hero .kf div{padding:2mm 3mm!important}
+ .pl>li{padding:2.5mm 4mm!important;margin:0 0 2.5mm!important}
+ .band{padding:3mm 0!important}
+ h1{font-size:24pt!important} h2{font-size:15pt!important;margin-top:5mm!important}
+ p{margin:0 0 2mm!important;line-height:1.45!important}
+ .pl>li{border:1px solid #ddd!important;background:none!important}
+ a{color:#111!important;text-decoration:none!important}
+ .budget,.pack .pg{background:none!important;border:1px solid #ddd!important}
+}
