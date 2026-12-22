@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261219p">
+<link rel="stylesheet" href="/assets/style.css?v=20261222h">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -47,7 +47,7 @@
   <p class="tag">Více zážitků. Méně plánování.</p>
   <div class="cta"><a class="btn" href="#itinerare">Prohlédnout itineráře</a><a class="btn ghost" href="#blog">Číst blog</a></div>
  </div>
- <svg class="scene" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <svg class="scene" viewBox="0 0 1200 760" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
   <defs>
    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E7DA"/><stop offset=".55" stop-color="#EBCDB2"/><stop offset="1" stop-color="#D99C79"/></linearGradient>
    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA08E"/><stop offset="1" stop-color="#5E6A58"/></linearGradient>
@@ -62,11 +62,11 @@
   <path d="M1200 360 C1120 370 1060 420 1020 470 C990 510 960 540 930 570 L1200 600z" fill="#5A4A3E"/>
   <path d="M1200 360 C1150 366 1110 392 1080 420 L1200 440z" fill="#6E5A4A"/>
   <g id="town"></g>
-  <!-- foreground headland -->
-  <path d="M0 640 C120 600 260 610 380 650 C460 676 520 720 560 760 H0z" fill="#3C4A39"/>
-  <path d="M0 668 C140 640 280 650 400 690 L470 760 H0z" fill="#2F3A2D"/>
-  <use href="#palm" x="250" y="430" width="140" height="240" style="color:#2F3A2D"/>
-  <use href="#palm" x="330" y="500" width="100" height="170" style="color:#3C4A39" transform="scale(-1 1) translate(-760 0)"/>
+  <!-- small island with palms, right of the text -->
+  <path d="M600 600 C650 572 760 568 830 590 C850 597 862 604 870 612 C800 620 680 622 600 600z" fill="#3C4A39"/>
+  <path d="M630 604 C690 590 770 590 830 604 C770 612 690 613 630 604z" fill="#2F3A2D"/>
+  <use href="#palm" x="660" y="420" width="105" height="180" style="color:#2F3A2D"/>
+  <use href="#palm" x="730" y="470" width="78" height="134" style="color:#3C4A39" transform="scale(-1 1) translate(-1538 0)"/>
   <!-- route -->
   <path id="route" d="M640 330 C760 220 900 300 980 230 S1110 120 1160 150" fill="none" stroke="#3C4A39" stroke-width="2.4" stroke-dasharray="7 9" stroke-linecap="round" opacity=".75"/>
   <use href="#pin" x="626" y="300" width="28" height="35" style="color:#B87E60"/>
@@ -167,6 +167,7 @@ const scene=(k,h)=>{
 };
 const trips=[
  ['city','Sofie','Připravujeme · 4 dny · prosinec 2026',['Trh u NDK','Vitoša','Bojana'],'/itinerare/sofie-2026/'],
+ ['city','New York','Připravujeme · 7 dní · únor 2027',['Lisabon','Brooklyn Bridge','High Line'],'/itinerare/new-york-2027/'],
  ['hills','Arménie','Roadtrip autem · 6 dní · listopad 2026',['Kláštery','Garni a Geghard','Sevan','Kurz vaření']],
  ['rice','Vietnam','26 dní · srpen–září 2025',['Saigon','Da Lat','Hội An','Sa Pa','Cát Bà'],'/itinerare/vietnam-2025/'],
  ['hills','Polské Krkonoše','4 dny · červenec 2025',['Vodopády','Szrenica','Wellness'],'/itinerare/polsko-2025/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vzfnnc2me9m6-img-0075.JPEG'],

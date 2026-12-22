@@ -41,7 +41,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .hero .lead{font-size:18px;margin:18px 0 6px;max-width:470px}
 .hero .tag{font:600 13px Montserrat,sans-serif;letter-spacing:.04em;color:#3C4A39;margin-top:20px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.hero .btn.ghost{color:#3C4A39;border-color:#3C4A39}
+.hero .btn.ghost{color:#3C4A39;border-color:#3C4A39;background:rgba(255,253,248,.85)}
 /* why */
 .why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px);align-items:start}
 .why .intro p{color:var(--soft);margin-top:16px;max-width:440px}

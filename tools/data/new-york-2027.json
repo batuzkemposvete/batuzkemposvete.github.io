@@ -1,0 +1,510 @@
+{
+ "title": "New York 2027",
+ "dates": "12.–18. 2. 2027",
+ "planned": true,
+ "hero": "",
+ "flights": "Dva dny v Lisabonu cestou tam a čtyři noci v New Yorku, než Vítek odletí na soutěž do Dallasu",
+ "intro": "V únoru letíme s TAP do New Yorku a cestou si zdarma uděláme dvoudenní zastávku v Lisabonu. Pak čtyři noci v New Yorku, každý den jedna část města pěšky: Downtown a Brooklyn, Midtown, West Side s trhy a nakonec Central Park. Vítek pak letí na soutěž do Dallasu a já domů. Low cost, takže hodně chůze, metro a věci zdarma, a peníze radši za jídlo.",
+ "notes": "Letenky (zatím nekoupené): TAP Praha – New York, odlet pá 12. 2. ve 12:30, zastávka v Lisabonu 2 noci přes Add Stopover na flytap.com, z Lisabonu ne 14. 2. v 16:35, v New Yorku (JFK) ve 20:05. Zpátky Marie čt 18. 2. večer, Vítek út 23. 2. po soutěži. Podle Google Flights asi 12 000 Kč na osobu, přesnou cenu se zastávkou ukáže až flytap.com.\nVítek: New York → Dallas 18. 2. a zpět 23. 2. se kupuje zvlášť.\nESTA: oba si ji musíme vyřídit před cestou do USA.\nZ letiště JFK: AirTrain do Jamaica a odtud metro, dohromady 11,75 $. AirTrain stojí 8,75 $ a platí se při výstupu na Jamaica.\nMetro v New Yorku: jízda stojí 3 $, platí se pípnutím karty nebo mobilu (OMNY). Po 12 jízdách za 7 dní jsou další zdarma, takže víc než 35 $ za týden nezaplatíme.\nUbytování: Lisabon 12.–14. 2. a New York 14.–18. 2., vždy jeden pokoj pro dva, zatím nehledané.\nPočasí: v únoru je v New Yorku zima a může sněžit, v Lisabonu kolem 15 °C.",
+ "days": [
+  {
+   "label": "Den 1",
+   "date": "Pá 12. 2. 2027",
+   "title": "Přílet do Lisabonu a Alfama",
+   "stay": "Lisabon (zastávka TAP)",
+   "intro": "V 15:10 přistáváme v Lisabonu, metrem do centra a hned na procházku do Alfamy, nejstarší čtvrti s křivolakými uličkami. Na západ slunce na vyhlídku Santa Luzia, večer pastel de nata a večeře v Baixa.",
+   "places": [
+    {
+     "name": "Letiště Lisabon",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "Metro červenou linkou do centra",
+     "web": "",
+     "lat": 38.7742,
+     "lng": -9.1342
+    },
+    {
+     "name": "Praça do Comércio",
+     "cat": "Město",
+     "time": "",
+     "desc": "Velké náměstí u řeky, brána do centra.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.7075,
+     "lng": -9.1364
+    },
+    {
+     "name": "Alfama",
+     "cat": "Město",
+     "time": "",
+     "desc": "Nejstarší čtvrť Lisabonu, schody, prádlo na šňůrách a tramvaje.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.7118,
+     "lng": -9.1302
+    },
+    {
+     "name": "Miradouro de Santa Luzia",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Vyhlídka s azulejos přes střechy Alfamy na řeku.",
+     "fee": "",
+     "tip": "Na západ slunce",
+     "web": "",
+     "lat": 38.7118,
+     "lng": -9.1302
+    }
+   ]
+  },
+  {
+   "label": "Den 2",
+   "date": "So 13. 2. 2027",
+   "title": "Belém a LX Factory",
+   "stay": "Lisabon (zastávka TAP)",
+   "intro": "Dopoledne tramvají 15 do Belému: klášter Jerónimos, věž Belém u řeky a originální pastéis de Belém, na které se stojí fronta. Cestou zpátky LX Factory, bývalá továrna plná obchůdků a kaváren, a večer hrad sv. Jiří.",
+   "places": [
+    {
+     "name": "Klášter Jerónimos",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.6979,
+     "lng": -9.2068
+    },
+    {
+     "name": "Věž Belém",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.6916,
+     "lng": -9.216
+    },
+    {
+     "name": "Pastéis de Belém",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Cukrárna, kde se pastéis de nata pečou od roku 1837.",
+     "fee": "",
+     "tip": "Fronta jde rychle, nebo si sednout dovnitř",
+     "web": "",
+     "lat": 38.6975,
+     "lng": -9.2032
+    },
+    {
+     "name": "LX Factory",
+     "cat": "Město",
+     "time": "",
+     "desc": "Bývalý tovární areál s knihkupectvím, street artem a jídlem.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.7034,
+     "lng": -9.1789
+    },
+    {
+     "name": "Hrad sv. Jiří",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.7139,
+     "lng": -9.1335
+    }
+   ]
+  },
+  {
+   "label": "Den 3",
+   "date": "Ne 14. 2. 2027",
+   "title": "Lisabon a let do New Yorku",
+   "stay": "New York",
+   "intro": "Dopoledne ještě centrum: výtah Santa Justa nebo jen vyhlídka nad ním a oběd v Time Out Marketu. V 16:35 letíme do New Yorku, přistáváme ve 20:05, AirTrainem a metrem na ubytování.",
+   "places": [
+    {
+     "name": "Elevador de Santa Justa",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.7121,
+     "lng": -9.1394
+    },
+    {
+     "name": "Time Out Market",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Tržnice se stánky lisabonských kuchařů, dobré na poslední oběd.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 38.7068,
+     "lng": -9.1459
+    },
+    {
+     "name": "Letiště JFK",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "AirTrain + metro, dohromady 11,75 $",
+     "web": "",
+     "lat": 40.6413,
+     "lng": -73.7781
+    }
+   ]
+  },
+  {
+   "label": "Den 4",
+   "date": "Po 15. 2. 2027",
+   "title": "Downtown, socha Svobody a Brooklyn Bridge",
+   "stay": "New York",
+   "intro": "Začneme dole na Manhattanu. Trajekt na Staten Island je zdarma a pluje kolem sochy Svobody, takže nemusíme platit loď k soše. Pak Wall Street, památník 11. září a Oculus a pěšky přes Brooklyn Bridge do DUMBA na tu slavnou fotku s mostem. Na západ slunce promenáda v Brooklyn Heights s výhledem na Manhattan.",
+   "places": [
+    {
+     "name": "Trajekt na Staten Island",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Zdarma, asi 25 minut tam, výhled na sochu Svobody a Manhattan.",
+     "fee": "zdarma",
+     "tip": "Sednout si na pravou stranu cestou tam",
+     "web": "",
+     "lat": 40.7013,
+     "lng": -74.0131
+    },
+    {
+     "name": "Wall Street a Charging Bull",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7056,
+     "lng": -74.0134
+    },
+    {
+     "name": "Památník 11. září a Oculus",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Dvě obří fontány v místě, kde stála dvojčata, a vedle bílá hala Oculus.",
+     "fee": "památník zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 40.7115,
+     "lng": -74.0134
+    },
+    {
+     "name": "Brooklyn Bridge",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Pěšky po dřevěné lávce do Brooklynu, asi 30 minut.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 40.7061,
+     "lng": -73.9969
+    },
+    {
+     "name": "DUMBO",
+     "cat": "Město",
+     "time": "",
+     "desc": "Ulice Washington Street s výhledem na Manhattan Bridge.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7033,
+     "lng": -73.9894
+    },
+    {
+     "name": "Brooklyn Heights Promenade",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "Na západ slunce",
+     "web": "",
+     "lat": 40.6968,
+     "lng": -73.997
+    }
+   ]
+  },
+  {
+   "label": "Den 5",
+   "date": "Út 16. 2. 2027",
+   "title": "Midtown",
+   "stay": "New York",
+   "intro": "Den mrakodrapů. Grand Central se stropem plným hvězd, knihovna New York Public Library, Bryant Park, kde je v zimě kluziště se vstupem zdarma, Rockefeller Center a katedrála sv. Patrika. Večer Times Square, ideálně až po setmění. Na vyhlídku nahoru buď Empire State, nebo Top of the Rock, jen jedna, ať to nestojí majlant.",
+   "places": [
+    {
+     "name": "Grand Central Terminal",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 40.7527,
+     "lng": -73.9772
+    },
+    {
+     "name": "New York Public Library",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Hlavní budova knihovny s čítárnou Rose Main Reading Room.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 40.7532,
+     "lng": -73.9822
+    },
+    {
+     "name": "Bryant Park",
+     "cat": "Město",
+     "time": "",
+     "desc": "V zimě kluziště, vstup zdarma, platí se jen půjčení bruslí.",
+     "fee": "",
+     "tip": "Bruslení zdarma, brusle za poplatek",
+     "web": "",
+     "lat": 40.7536,
+     "lng": -73.9832
+    },
+    {
+     "name": "Rockefeller Center",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "Top of the Rock má výhled i na Empire State Building.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7587,
+     "lng": -73.9787
+    },
+    {
+     "name": "Katedrála sv. Patrika",
+     "cat": "Památka",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7585,
+     "lng": -73.976
+    },
+    {
+     "name": "Times Square",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "Až po setmění",
+     "web": "",
+     "lat": 40.758,
+     "lng": -73.9855
+    }
+   ]
+  },
+  {
+   "label": "Den 6",
+   "date": "St 17. 2. 2027",
+   "title": "High Line, trhy a Village",
+   "stay": "New York",
+   "intro": "Jídelní den. Ráno Chelsea Market, pak po High Line, parku na staré železnici, až k Hudson Yards a Vessel. Odpoledne Greenwich Village a Washington Square Park, večer Chinatown a Little Italy na knedlíčky a pastrami v Katz's.",
+   "places": [
+    {
+     "name": "Chelsea Market",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Tržnice v bývalé sušenkárně, kde vznikly Oreo.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7424,
+     "lng": -74.006
+    },
+    {
+     "name": "High Line",
+     "cat": "Město",
+     "time": "",
+     "desc": "Park na staré nadzemní železnici, asi 2,3 km.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 40.748,
+     "lng": -74.0048
+    },
+    {
+     "name": "Vessel a Hudson Yards",
+     "cat": "Výhled",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7538,
+     "lng": -74.0022
+    },
+    {
+     "name": "Washington Square Park",
+     "cat": "Město",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7308,
+     "lng": -73.9973
+    },
+    {
+     "name": "Chinatown a Little Italy",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7158,
+     "lng": -73.997
+    },
+    {
+     "name": "Katz's Delicatessen",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Legendární pastrami sendvič.",
+     "fee": "",
+     "tip": "Jeden sendvič stačí pro dva",
+     "web": "",
+     "lat": 40.7223,
+     "lng": -73.9874
+    }
+   ]
+  },
+  {
+   "label": "Den 7",
+   "date": "Čt 18. 2. 2027",
+   "title": "Central Park a rozloučení",
+   "stay": "",
+   "intro": "Dopoledne Central Park: Bethesda Terrace, jezero a když bude chuť, Metropolitní muzeum hned u parku. Odpoledne Vítek letí do Dallasu a já večer TAP domů, v Praze jsem v pátek odpoledne.",
+   "places": [
+    {
+     "name": "Central Park a Bethesda Terrace",
+     "cat": "Příroda",
+     "time": "",
+     "desc": "",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 40.774,
+     "lng": -73.9708
+    },
+    {
+     "name": "Metropolitní muzeum umění (Met)",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 40.7794,
+     "lng": -73.9632
+    },
+    {
+     "name": "Letiště JFK",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "",
+     "fee": "",
+     "tip": "Marie večer TAP domů, Vítek odpoledne do Dallasu",
+     "web": "",
+     "lat": 40.6413,
+     "lng": -73.7781
+    }
+   ]
+  }
+ ],
+ "budget": {
+  "people": 2,
+  "rates": {
+   "CZK": 1
+  },
+  "actual": []
+ },
+ "packing": {
+  "groups": [
+   {
+    "id": "pbpwp1nl",
+    "name": "Zařídit před cestou",
+    "items": [
+     {
+      "id": "i4uaw0i8",
+      "text": "Koupit letenky TAP se zastávkou v Lisabonu (oba)",
+      "done": false
+     },
+     {
+      "id": "gj0axt2v",
+      "text": "Vítek: letenky New York – Dallas a zpět",
+      "done": false
+     },
+     {
+      "id": "f1axafve",
+      "text": "ESTA pro oba",
+      "done": false
+     },
+     {
+      "id": "eaki09a2",
+      "text": "Ubytování Lisabon 12.–14. 2.",
+      "done": false
+     },
+     {
+      "id": "f73gy68h",
+      "text": "Ubytování New York 14.–18. 2.",
+      "done": false
+     },
+     {
+      "id": "qj1erdkp",
+      "text": "Cestovní pojištění do USA",
+      "done": false
+     }
+    ]
+   },
+   {
+    "id": "qnjxzyzp",
+    "name": "Sbalit",
+    "items": [
+     {
+      "id": "5noyd4p1",
+      "text": "Teplou bundu, čepici a rukavice do New Yorku",
+      "done": false
+     },
+     {
+      "id": "wr7t3yv0",
+      "text": "Pohodlné boty na celodenní chození",
+      "done": false
+     },
+     {
+      "id": "p01k53wd",
+      "text": "Platební kartu s bezkontaktním placením na metro",
+      "done": false
+     },
+     {
+      "id": "lb1pib5k",
+      "text": "Adaptér na americké zásuvky",
+      "done": false
+     }
+    ]
+   }
+  ]
+ }
+}
