@@ -104,7 +104,7 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261224a">
+<link rel="stylesheet" href="/assets/style.css?v=20261225a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -179,6 +179,7 @@ page = f'''<!DOCTYPE html>
   <span class="hand">{"Co už víme" if d.get("planned") else "Co bych chtěla vědět předem"}</span>
   <h2 style="margin-top:0">Praktické tipy</h2>
   {paras(d.get("notes"))}
+  {'' if not d.get("practical") else '<div class="ptips">'+"".join(f'<div class="ptip"><b>{E(a)}</b><p>{E(t)}</p></div>' for a,t in d["practical"])+'</div>'}
   {'' if not total else f"""<h2>{"Kolik to bude stát" if d.get("planned") else "Kolik nás to stálo"}</h2>
   <p>{"Odhad na jednu osobu (jedeme dva)" if d.get("planned") else "Skutečná útrata na jednu osobu (byli jsme dva)"}, přepočteno kurzem {rate_txt}.</p>
   <div class="budget">{budget_rows}<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div></div>
@@ -192,7 +193,7 @@ page = f'''<!DOCTYPE html>
 
 <footer>
  <div class="wrap">
-  <a class="logo" href="/" aria-label="S batůžkem po světě, úvod"><svg viewBox="0 0 280 64"><use href="#pin" x="10" y="12" width="14" height="17" style="color:var(--terra)"/><path d="M18 24 C 55 2, 135 4, 180 14 S 250 20, 276 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" opacity=".7"/><use href="#plane" x="244" y="0" width="20" height="20"/><text x="0" y="52" font-family="Playfair Display, Georgia, serif" font-size="30" fill="currentColor" textLength="304" lengthAdjust="spacingAndGlyphs">s batůžkem po světě.</text></svg></a>
+  <a class="logo" href="/" aria-label="S batůžkem po světě, úvod"><svg viewBox="0 0 312 64"><use href="#pin" x="10" y="12" width="14" height="17" style="color:var(--terra)"/><path d="M18 24 C 55 2, 135 4, 180 14 S 250 20, 276 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" opacity=".7"/><use href="#plane" x="272" y="0" width="20" height="20"/><text x="0" y="52" font-family="Playfair Display, Georgia, serif" font-size="30" fill="currentColor" textLength="304" lengthAdjust="spacingAndGlyphs">s batůžkem po světě.</text></svg></a>
   <nav aria-label="Patička"><a href="/#itinerare">Itineráře</a><a href="/#blog">Blog</a><a href="/#mista">Navštívená místa</a><a href="/#o-mne">O mně</a><a href="https://www.instagram.com/m_pankovaa/">Instagram</a></nav>
   <span>© 2026 S batůžkem po světě · Více zážitků. Méně plánování.</span>
  </div>
