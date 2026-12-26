@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261226b">
+<link rel="stylesheet" href="/assets/style.css?v=20261226c">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -167,7 +167,7 @@ const scene=(k,h)=>{
 };
 const trips=[
  ['city','New York','Připravujeme · 7 dní · únor 2027',['Lisabon','Brooklyn Bridge','High Line'],'/itinerare/new-york-2027/'],
- ['city','Sofie','Připravujeme · 4 dny · prosinec 2026',['Trh u NDK','Vitoša','Bojana'],'/itinerare/sofie-2026/'],
+ ['city','Sofie','Právě na cestě · 4 dny · prosinec 2026',['Trh u NDK','Vitoša','Bojana'],'/itinerare/sofie-2026/'],
  ['hills','Arménie','Roadtrip autem · 6 dní · listopad 2026',['Kláštery','Garni a Geghard','Sevan','Kurz vaření']],
  ['rice','Vietnam','26 dní · srpen–září 2025',['Saigon','Da Lat','Hội An','Sa Pa','Cát Bà'],'/itinerare/vietnam-2025/'],
  ['hills','Polské Krkonoše','4 dny · červenec 2025',['Vodopády','Szrenica','Wellness'],'/itinerare/polsko-2025/','https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2025-07-17/758102/vzfnnc2me9m6-img-0075.JPEG'],
@@ -182,7 +182,9 @@ const trips=[
 ].map(([k,t,d,tags,u,ph])=>({k,t,d,tags,u,ph,s:u?'Otevřít itinerář →':'Itinerář připravuju'}));
 const photoScene=(src,alt)=>`<div class="tphoto"><img src="${src}?width=700" alt="${esc(alt.replace('Next stop: ',''))}" loading="lazy" decoding="async"><svg viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M30 48 C120 12 220 60 360 24" fill="none" stroke="#FFFDF8" stroke-width="1.8" stroke-dasharray="4 6" opacity=".9"/></svg><svg class="tplane" viewBox="0 0 24 24" aria-hidden="true"><use href="#plane"/></svg></div>`;
 const cardsEl=document.getElementById('cards');let showAll=false;
-const drawCards=()=>{cardsEl.innerHTML=trips.slice(0,showAll?trips.length:3).map(x=>{const tag=x.u?'a':'article';return `<${tag} class="trip${x.u?' ready':''}"${x.u?` href="${x.u}"`:''}>${x.ph?photoScene(x.ph,x.t):scene(x.k,200)}<div class="b"><span class="k">${esc(x.d)}</span><h3>${esc(x.t)}</h3><ul>${x.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><span class="soon">${esc(x.s)}</span></div></${tag}>`}).join('');document.getElementById('moreBtn').textContent=showAll?'Zobrazit méně':'Zobrazit všech '+trips.length+' cest';};
+const st=x=>x.d.startsWith('Právě')?'live':x.d.startsWith('Připravujeme')?'plan':'past';
+const card=x=>{const tag=x.u?'a':'article';const live=st(x)==='live';return `<${tag} class="trip${x.u?' ready':''}${live?' live':''}"${x.u?` href="${x.u}"`:''}>${live?'<span class="livebadge"><i></i>Právě teď</span>':''}${x.ph?photoScene(x.ph,x.t):scene(x.k,200)}<div class="b"><span class="k">${esc(x.d)}</span><h3>${esc(x.t)}</h3><ul>${x.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><span class="soon">${esc(x.s)}</span></div></${tag}>`};
+const drawCards=()=>{const G=[['live','Právě probíhající dobrodružství'],['plan','Připravujeme'],['past','Kde jsme už byli']];const past=trips.filter(x=>st(x)==='past');cardsEl.innerHTML=G.map(([g,h])=>{let L=trips.filter(x=>st(x)===g);if(g==='past'&&!showAll)L=L.slice(0,3);return L.length?`<h3 class="cgroup">${h}</h3>`+L.map(card).join(''):''}).join('');const btn=document.getElementById('moreBtn');btn.textContent=showAll?'Zobrazit méně':'Zobrazit všech '+past.length+' cest, kde jsme byli';btn.parentElement.style.display=past.length>3?'':'none';};
 drawCards();document.getElementById('moreBtn').addEventListener('click',()=>{showAll=!showAll;drawCards();});
 const posts=[
  {k:'sea',c:'Z cest · Balkán · září 2024',t:'Balkán autem: lehátka za 20 €, plameňáci a policista ze suvenýrů',p:'13 dní, 5 000 km a devět zemí. Osm historek, které se do itineráře nevešly, a co bych příště udělala jinak.',u:'/clanky/balkan-lehatka-a-policista/',ph:'https://wrld-wa-ec1-prod.b-cdn.net/accounts/2d6d4320c82a53280ea74c33b279b937/trips/2024-11-18/693036/vffjj57atdka-r-5edc85c7-bd55-494b-9c61-f772afe452f0-1910-000000bfe8dc773b.jpg'},

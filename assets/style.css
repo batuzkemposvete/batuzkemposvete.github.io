@@ -306,3 +306,6 @@ a.post:hover .pimg img{transform:scale(1.05)}
  a{color:#111!important;text-decoration:none!important}
  .budget,.pack .pg{background:none!important;border:1px solid #ddd!important}
 }
+
+.cards .cgroup{grid-column:1/-1;margin:18px 0 -4px;font-family:'Playfair Display',Georgia,serif;font-size:1.35rem;color:#FFFDF8;font-weight:600}.cards .cgroup:first-child{margin-top:0}
+.trip.live{position:relative;box-shadow:0 0 0 3px #B87E60}.livebadge{position:absolute;top:12px;left:12px;z-index:3;display:flex;align-items:center;gap:7px;background:#B87E60;color:#FFFDF8;font-size:.8rem;font-weight:600;padding:5px 11px;border-radius:999px}.livebadge i{width:8px;height:8px;border-radius:50%;background:#FFFDF8;animation:livep 1.4s infinite}@keyframes livep{0%,100%{opacity:1}50%{opacity:.25}}
