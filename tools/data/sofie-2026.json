@@ -11,7 +11,7 @@
    "label": "Den 1",
    "date": "So 26. 12. 2026",
    "title": "Přílet, bulvár Vitoša a trh u NDK",
-   "stay": "Apartmán v historickém centru, Sofie",
+   "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
    "intro": "V 15:55 přistáváme a metrem M2 jsme za zhruba 20 minut v centru, jízdenka stojí 0,80 €. Hodíme věci do apartmánu a vyrazíme dolů po bulváru Vitoša, hlavní pěší třídě s kavárnami a výhledem na hory, až k NDK, kde je vánoční trh.",
    "places": [
     {
@@ -89,7 +89,7 @@
    "label": "Den 2",
    "date": "Ne 27. 12. 2026",
    "title": "Bojana a zasněžená Vitoša",
-   "stay": "Apartmán v historickém centru, Sofie",
+   "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
    "intro": "Neděle patří horám. Ráno Boltem k Bojanskému kostelu, pak metrem na konečnou Vitoša a autobusem 66 nahoru k chatě Aleko, kam jezdí hlavně o víkendech. Nahoře se projdeme kolem Aleka a hotelu Moreni podle počasí a sil, na Černý vrch je to dvě hodiny jedním směrem, takže to necháme na jindy. Zpátky klidně přes Dragalevský klášter. Večer už jen pohodová procházka po centru.",
    "places": [
     {
@@ -153,7 +153,7 @@
    "label": "Den 3",
    "date": "Po 28. 12. 2026",
    "title": "Centrum pěšky a poslední večer na trhu",
-   "stay": "Apartmán v historickém centru, Sofie",
+   "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
    "intro": "Celý den po svých, nic dalšího než boty nepotřebujeme. Sofie je kompaktní: římské vykopávky, pravoslavné chrámy, mešita, synagoga a katolická katedrála jsou pár minut od sebe. Kdo chce průvodce, free walking tour začíná u Justičního paláce, pondělní časy ověřit na freesofiatour.com. Večer naposledy na trh u NDK, 28. 12. je jeho poslední den.",
    "places": [
     {
@@ -489,9 +489,9 @@
     "cur": "CZK"
    },
    {
-    "name": "Apartmán 3 noci",
+    "name": "Aviva Living by Flat Manager, 3 noci",
     "cat": "Ubytování",
-    "amount": "4040",
+    "amount": "3518",
     "cur": "CZK"
    },
    {
@@ -528,8 +528,8 @@
      },
      {
       "id": "eydclprr",
-      "text": "Zarezervovat apartmán na 26.–29. 12.",
-      "done": false
+      "text": "Zarezervovat apartmán na 26.–29. 12. (Aviva Living, check-in od 15:00, odjezd do 11:00)",
+      "done": true
      },
      {
       "id": "f5vd22br",
