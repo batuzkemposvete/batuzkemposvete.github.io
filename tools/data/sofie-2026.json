@@ -47,6 +47,24 @@
      "lat": 42.6847,
      "lng": 23.319
     }
+   ],
+   "routes": [
+    {
+     "label": "Z letiště metrem na bulvár Vitoša",
+     "stops": [
+      0,
+      1
+     ],
+     "mode": "transit"
+    },
+    {
+     "label": "Pěšky z bulváru Vitoša k trhu u NDK",
+     "stops": [
+      1,
+      2
+     ],
+     "mode": "walk"
+    }
    ]
   },
   {
@@ -99,6 +117,17 @@
      "web": "",
      "lat": 42.6203,
      "lng": 23.3053
+    }
+   ],
+   "routes": [
+    {
+     "label": "Trasa v Google Mapách: Bojana → Vitoša → Dragalevci (MHD / Bolt)",
+     "stops": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -274,6 +303,36 @@
      "lat": 42.6847,
      "lng": 23.319
     }
+   ],
+   "routes": [
+    {
+     "label": "Trasa pěšky, 1. část: Serdika → rotunda sv. Jiří",
+     "stops": [
+      0,
+      1,
+      4,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "mode": "walk"
+    },
+    {
+     "label": "Trasa pěšky, 2. část: rotunda → Alexandr Něvský → NDK",
+     "stops": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "mode": "walk"
+    }
    ]
   },
   {
@@ -370,6 +429,28 @@
      "web": "",
      "lat": 42.6952,
      "lng": 23.4062
+    }
+   ],
+   "routes": [
+    {
+     "label": "Trasa pěšky: muzea → parky → Muzeum socialistického umění",
+     "stops": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mode": "walk"
+    },
+    {
+     "label": "Trasa: banice na Pirotské → letiště (metrem)",
+     "stops": [
+      6,
+      7
+     ],
+     "mode": "transit"
     }
    ]
   }

@@ -70,11 +70,23 @@ for i, day in enumerate(days):
         items.append(
             f'<li><div class="ph"><h4>{E(p["name"])}</h4><span class="cat">{E(p.get("cat",""))}</span></div>'
             f'{desc}{tip}{gal}{"<div class=meta>"+"".join(meta)+"</div>" if meta else ""}</li>')
+    rts = ""
+    if day.get("routes"):
+        MODE = {"walk": "!3e2", "transit": "!3e3", "car": "!3e0"}
+        links = []
+        for r in day["routes"]:
+            pp = [day["places"][k] for k in r["stops"]]
+            path = "/".join(f'{x["lat"]},{x["lng"]}' for x in pp)
+            url = f'https://www.google.com/maps/dir/{path}/'
+            if r.get("mode") in MODE: url += f'data=!4m2!4m1{MODE[r["mode"]]}'
+            links.append(f'<a class="groute" href="{E(url)}" target="_blank" rel="noopener">🧭 {E(r["label"])}</a>')
+        rts = '<div class="groutes">' + "".join(links) + '</div>'
     stay = f'<span class="stay">Spíme: {E(day["stay"])}</span>' if day.get("stay") else ""
     day_html.append(f'''<section class="day" id="den-{i+1}">
  <div class="dh"><span class="dn">{E(day["label"])}</span><span class="dd">{E(day["date"])}</span>{stay}</div>
  <h3>{E(day["title"])}</h3>
  <div class="dintro">{paras(day.get("intro"))}</div>
+ {rts}
  <button class="showmap" type="button" data-day="{i}">Ukázat den na mapě</button>
  <ol class="pl">{"".join(items)}</ol>
 </section>''')
@@ -104,7 +116,7 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261226a">
+<link rel="stylesheet" href="/assets/style.css?v=20261226b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
