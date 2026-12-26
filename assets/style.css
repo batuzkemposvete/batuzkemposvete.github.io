@@ -280,7 +280,9 @@ a.post:hover .pimg img{transform:scale(1.05)}
 .print-hint{font-size:13px;opacity:.75;margin-top:10px}
 .print-only{display:none}
 .ptips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:22px 0 8px}.ptip{background:#fffdf8;border:1px solid rgba(60,74,57,.15);border-radius:14px;padding:14px 16px}.ptip b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.1rem;margin-bottom:4px;color:var(--terra)}.ptip p{margin:0;font-size:.95rem;line-height:1.5}
-@media print{.ptips{grid-template-columns:1fr 1fr}.ptip{break-inside:avoid}}
+.print-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.print-btns .print-btn{margin:0}
+.print-btn.ghost{background:transparent;color:#FFFDF8;border:1.5px solid rgba(255,253,248,.7)}
+@media print{body.print-days .tips,body.print-days .print-hint,body.print-days .kf{display:none!important}.ptips{grid-template-columns:1fr 1fr}.ptip{break-inside:avoid}}
 @media print{
  @page{margin:14mm 12mm}
  body{background:#fff!important;color:#111!important;font-size:10.5pt}

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261225a">
+<link rel="stylesheet" href="/assets/style.css?v=20261226a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -50,8 +50,9 @@
    <div><b>44</b><span>míst</span></div>
    <div><b>2 805 Kč</b><span>na osobu včetně letenek</span></div>
   </div>
-  <button type="button" class="btn print-btn" onclick="window.print()">⬇ Stáhnout itinerář do PDF</button>
-  <p class="print-hint">V okně tisku zvol „Uložit jako PDF“. Mapa ani fotky se do souboru nedávají, jen program, tipy a seznam věcí.</p>
+  <div class="print-btns"><button type="button" class="btn print-btn" onclick="document.body.classList.add('print-days');window.print()">⬇ PDF jen s programem po dnech</button><button type="button" class="btn ghost print-btn" onclick="document.body.classList.remove('print-days');window.print()">⬇ PDF celé (i tipy a seznam věcí)</button></div>
+  <p class="print-hint">V okně tisku zvol „Uložit jako PDF“. Mapa ani fotky se do souboru nedávají. „Jen s programem“ obsahuje jen dny a místa, podle kterých můžeš chodit.</p>
+  <script>addEventListener('afterprint',()=>document.body.classList.remove('print-days'))</script>
  </div>
 </section>
 
