@@ -18,12 +18,30 @@
      "name": "Letiště Sofie",
      "cat": "Doprava",
      "time": "",
-     "desc": "",
+     "desc": "Wizz Air nás vysadil u malého Terminálu 1. Hned před příletovou halou stál shuttle bus na Terminál 2, jezdí zhruba každou půlhodinu. U T2 jsou cedule k metru všude, takže se nedá zabloudit.",
      "fee": "",
-     "tip": "Metro M2 do centra, jízdenka 0,80 €",
+     "tip": "U turniketu metra stačí přiložit mobil nebo kartu, jízdenka stojí 0,80 €. Linka M4 jede do centra (stanice Serdika).",
      "web": "",
      "lat": 42.6952,
-     "lng": 23.4062
+     "lng": 23.4062,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-t1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-shuttle.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-metro.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-nastupiste.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Bulvár Vitoša",
